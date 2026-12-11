@@ -3,7 +3,7 @@
         window.__firebase_config = firebaseConfig;
         window.__initial_auth_token = initialAuthToken;
         window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC04NTAifSwiZXhwIjoxNzk2OTkxMzI5LCJpYXQiOjE3OTY5ODc3MjksImFsZyI6IlJTMjU2In0.Jz24Do9fmEXp4kEdtA81DaJAPc6UXWaFWNy43oe0rapKAQxxY-rymIhPdAGSXqQJqHdwvWLikyEsn3be0bBxlXzE5nhvfuFFn-BeNgPimaC8plstaxBHavA0eZAQwjDL9NtyeZKHlDW43q5F6osUXVznSTODjwYY32ai7VgT19zsu_ZupJs6_B4rSiglbmp2zlj-Sdld_TdF5bjZprbJkm2JqE-bPlGGWxwWUU6p_yLzrKiyXmhjnGYt6dH7QDswElJPq1EjBneEhTVUcyjyCpbTndCfAaNbnjcaVPLydy1YKNmy9aELVO-ombJX2ecxQtRuXmHfn9x8aXItEzi2Qg","c_760a28704882b0b1_index.html-850")</script><script data-bard-client-injected="true">
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC04NTAifSwiZXhwIjoxNzk2OTkyMjc3LCJpYXQiOjE3OTY5ODg2NzcsImFsZyI6IlJTMjU2In0.HzncsNYLo9OGcVeZ1ls52sTbl57Eu4rX8dJiMKVZoI5VD-_gvP7xZKkMJl5jfX76gYdNkMY4Vln7wGrJItltoz1ZdewzXv7efsxu5Qf0lWPLESBbeC1gFu09rfIS-yufJ6nJ-P3W2wce9rQHGJYAqLEc5zwKKuuHPG49HJqzJMWjdUfGkuC4PbUKPBbGPDeIYn9ieLbLbvLksF_bGGI7MGN_hvuPH75RmoQ7QhDwuBHGDR52ZngJQF-m7qO3ONMnb6hM_q65Da4lxZwPogIrACq874USQPrqmS7HOdrI2jCD-XzK4LTa-dFuW4lcrfo-Aef4sl2Ge4WmgvRkHAYvWQ","c_760a28704882b0b1_index.html-850")</script><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -1589,7 +1589,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <section class="stats-bar" aria-label="플레이어 현황">
             <div class="stat-card">
                 <div class="stat-label">보유 자산</div>
-                <div id="balanceDisplay" class="stat-value">₩5,000</div>
+                <div id="balanceDisplay" class="stat-value">₩0</div>
             </div>
             <div class="stat-card">
                 <div class="stat-label">보유 쿠키</div>
@@ -1618,7 +1618,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <section class="ticket-shell" aria-label="스크래치 복권">
             <div class="ticket-meta">
                 <span>복권 등급 <span id="ticketTierBadge" class="ticket-serial">Lv.1 일반 복권 (1배)</span> · 번호 <span id="ticketNoDisplay" class="ticket-serial">#0001</span></span>
-                <span>긁힌 면적 <strong id="scratchPercentDisplay">0%</strong></span>
+                <span>긁힌 면적 <strong id="scratchPercentDisplay">4%</strong></span>
             </div>
 
             <div class="canvas-stage" id="canvasStage">
@@ -1765,7 +1765,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <span>🚧</span>
                     <span>5초 막노동 출근하기</span>
                 </button>
-                <button type="button" id="upgradeWorkBtn" class="game-btn btn-emerald" onclick="upgradeWorkTier()">
+                <button type="button" id="upgradeWorkBtn" class="game-btn btn-emerald" onclick="upgradeWorkTier()" disabled="">
                     <span>⚒️</span>
                     <span id="upgradeWorkBtnLabel">노가다 강화 (₩5,000 · 일당 5,000원)</span>
                 </button>
@@ -1786,7 +1786,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
             <div class="empire-progress-box">
                 <div class="empire-progress-head">
-                    <span id="empireProgressText">보유 5,000원 / 목표 1조 원</span>
+                    <span id="empireProgressText">보유 0원 / 목표 1조 원</span>
                     <span id="empireProgressPct">0.0%</span>
                 </div>
                 <div class="empire-track">
@@ -1918,7 +1918,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">💾 나만의 저장 코드 만들기 &amp; 불러오기</h2>
                     <p class="empire-sub">원하는 저장 코드 이름(예: <strong>내세이브1</strong>)을 직접 만들어 저장하고, 나중에 그 코드 이름만 입력해 불러오세요!</p>
                 </div>
-                <span id="lastSavedBadge" class="empire-tag built">자동 저장 활성</span>
+                <span id="lastSavedBadge" class="empire-tag built">저장됨 20:31:36</span>
             </div>
 
             <div class="found-form">
@@ -2018,7 +2018,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </div>
     </div>
 
-    <div id="toastNotice" class="toast-notice show" role="status" aria-live="polite">🛡️ 관리자 모드 활성화!</div>
+    <div id="toastNotice" class="toast-notice show" role="status" aria-live="polite">📋 전체 HTML 코드가 복사되었습니다!</div>
 
     <script>
         const STORAGE_KEY = 'lottery_simulator_state_v3';
