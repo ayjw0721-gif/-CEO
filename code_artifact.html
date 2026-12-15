@@ -3,7 +3,7 @@
         window.__firebase_config = firebaseConfig;
         window.__initial_auth_token = initialAuthToken;
         window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC05OTUifSwiZXhwIjoxNzk3MjUwNjA4LCJpYXQiOjE3OTcyNDcwMDgsImFsZyI6IlJTMjU2In0.E5mgmxD5ZVebGDu_0LJ6o3uGu1kocRszPjOFqDGanfQ7ecdVJEe-X-4J5v3nsz3o9M6p9LvdUsv5kh6yO03eZojGEINxBYPgSX3a4M47tdk0480gjawakYUCtW3GPJvu3KH-ekHgS_FbivBPFrSieBij779hI5JmzZPYn3jo1k5n_bqevig76Wi9HIsiwoluadXMVPYc03kdbFJkhZ8XHUlmBXnTVbdMlRr4EyDhwxuHgk86_0ni61pbMoVyE_qwxlDfo4ZtBT7SC-oIdHwd4sq31QOoeiNmlqvKJkhhma5utqF9d4wMbWIpU44JZXwkC4VnaNoO5-eDpIhOOZVeug","c_760a28704882b0b1_index.html-995")</script><script data-bard-client-injected="true">
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC02OTEifSwiZXhwIjoxNzk3MzQzMzc5LCJpYXQiOjE3OTczMzk3NzksImFsZyI6IlJTMjU2In0.MNsQBwuaI1mFU0xPk5ZL8-p-kDTDASJBAiV8ILdx0yV60fH38yVw8tGkUdAbcqE3KBW1_vx2n4pXd5z5kCt6HRdf8Cjg-6nJSVv0eX7rSg5HOYmvFH8HmDHFTJ4fdfxHtJNt8Js3su-rhCqgZvudU1k24Imiwmzg228GSa5VDPtkHgnYS_RX4cWet2HDQyZFih2-xV0EQJtdmH1_p99ptJIkVBDm5WfLp99K08YNHT9etK4NC_twchaS3-NGEDpqraC2ZwQ-Rqj3VjMXJZQmEG8H2DPzWIiycOe6iFXE052oLtrALIrDzvtAVUuJet9Zxkv0C2bIbvTT0ejZYVPWNQ","c_760a28704882b0b1_index.html-691")</script><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -1589,7 +1589,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <section class="stats-bar" aria-label="플레이어 현황">
             <div class="stat-card">
                 <div class="stat-label">보유 자산</div>
-                <div id="balanceDisplay" class="stat-value">₩3,000,048,825,000</div>
+                <div id="balanceDisplay" class="stat-value">₩0</div>
             </div>
             <div class="stat-card">
                 <div class="stat-label">보유 쿠키</div>
@@ -1645,7 +1645,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             </div>
 
             <div style="margin-top:10px;">
-                <button type="button" id="upgradeTicketBtn" class="game-btn btn-emerald" style="width:100%;" onclick="upgradeLotteryTier()">
+                <button type="button" id="upgradeTicketBtn" class="game-btn btn-emerald" style="width:100%;" onclick="upgradeLotteryTier()" disabled="">
                     <span>🔥</span>
                     <span id="upgradeTicketBtnLabel">더 비싼 복권으로 강화 (₩10,000 · 상금 10배)</span>
                 </button>
@@ -1718,7 +1718,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             </div>
 
             <div style="margin-top:10px;">
-                <button type="button" id="upgradeSantaBtn" class="game-btn btn-emerald" style="width:100%;" onclick="upgradeSantaTier()">
+                <button type="button" id="upgradeSantaBtn" class="game-btn btn-emerald" style="width:100%;" onclick="upgradeSantaTier()" disabled="">
                     <span>🎄</span>
                     <span id="upgradeSantaBtnLabel">산타 복권 강화 (₩50,000 · 상금 10배)</span>
                 </button>
@@ -1755,19 +1755,19 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <div>
                     <h2 class="empire-title">⛏️ 공사장 막노동 (노가다 등급 강화 가능)</h2>
                     <p class="empire-sub">
-                        잔액이 부족할 때 출근하세요! <strong id="workDurationHint">0.5초</strong> 작업을 마치면 일당 <strong id="workRewardHint">₩10,000,000</strong>을 지급합니다.
+                        잔액이 부족할 때 출근하세요! <strong id="workDurationHint">5.0초</strong> 작업을 마치면 일당 <strong id="workRewardHint">₩10,000</strong>을 지급합니다.
                     </p>
                 </div>
-                <span id="workTierBadge" class="empire-tag">노가다 Lv.6 건설 대기업 회장</span>
+                <span id="workTierBadge" class="empire-tag">노가다 Lv.1 견습 인부</span>
             </div>
             <div class="action-row" style="margin-top:12px;">
                 <button type="button" id="startWorkBtn" class="game-btn btn-work" onclick="startConstructionCutscene()">
                     <span>🚧</span>
-                    <span id="startWorkBtnLabel">0.5초 막노동 출근하기</span>
+                    <span id="startWorkBtnLabel">5.0초 막노동 출근하기</span>
                 </button>
                 <button type="button" id="upgradeWorkBtn" class="game-btn btn-emerald" onclick="upgradeWorkTier()" disabled="">
                     <span>⚒️</span>
-                    <span id="upgradeWorkBtnLabel">최고 노가다 등급 달성</span>
+                    <span id="upgradeWorkBtnLabel">노가다 강화 (₩20,000 · 10만원/3.8초)</span>
                 </button>
             </div>
         </section>
@@ -1786,11 +1786,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
             <div class="empire-progress-box">
                 <div class="empire-progress-head">
-                    <span id="empireProgressText">보유 3조원 / 목표 1조 원</span>
-                    <span id="empireProgressPct">100.0%</span>
+                    <span id="empireProgressText">보유 0원 / 목표 1조 원</span>
+                    <span id="empireProgressPct">0.0%</span>
                 </div>
                 <div class="empire-track">
-                    <div id="empireProgressFill" class="empire-fill" style="width: 100%;"></div>
+                    <div id="empireProgressFill" class="empire-fill" style="width: 0%;"></div>
                 </div>
             </div>
 
@@ -1845,7 +1845,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 </div>
             </div>
 
-            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip done">✅ 첫 막노동 출근</span><span class="achieve-chip ">🔒 복권 강화 달성</span><span class="achieve-chip ">🔒 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 1조 회사 설립</span></div>
+            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip ">🔒 첫 막노동 출근</span><span class="achieve-chip ">🔒 복권 강화 달성</span><span class="achieve-chip ">🔒 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 1조 회사 설립</span></div>
         </section>
 
         <!-- 황금 만물상점 & 지하 비밀 카지노 -->
@@ -1864,21 +1864,21 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         <div class="shop-item-name">🪙 순금 스크래치 코인</div>
                         <div class="shop-item-desc">긁기 반경 약 1.5배 확대</div>
                     </div>
-                    <button type="button" id="buyItemCoinBtn" class="game-btn btn-secondary" onclick="buyShopItem('coin')">구매 (₩10,000)</button>
+                    <button type="button" id="buyItemCoinBtn" class="game-btn btn-secondary" onclick="buyShopItem('coin')" disabled="">구매 (₩10,000)</button>
                 </div>
                 <div class="shop-item">
                     <div>
                         <div class="shop-item-name">⛑️ 특급 안전모</div>
-                        <div class="shop-item-desc">막노동 일당 +₩2,000 추가</div>
+                        <div class="shop-item-desc">막노동 일당 +10% 영구 증가</div>
                     </div>
-                    <button type="button" id="buyItemHelmetBtn" class="game-btn btn-secondary" onclick="buyShopItem('helmet')">구매 (₩15,000)</button>
+                    <button type="button" id="buyItemHelmetBtn" class="game-btn btn-secondary" onclick="buyShopItem('helmet')" disabled="">구매 (₩15,000)</button>
                 </div>
                 <div class="shop-item">
                     <div>
                         <div class="shop-item-name">🍀 황금 네잎클로버</div>
                         <div class="shop-item-desc">복권 당첨금 +10%</div>
                     </div>
-                    <button type="button" id="buyItemCloverBtn" class="game-btn btn-secondary" onclick="buyShopItem('clover')">구매 (₩100,000)</button>
+                    <button type="button" id="buyItemCloverBtn" class="game-btn btn-secondary" onclick="buyShopItem('clover')" disabled="">구매 (₩100,000)</button>
                 </div>
             </div>
 
@@ -1918,7 +1918,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">💾 나만의 저장 코드 만들기 &amp; 불러오기</h2>
                     <p class="empire-sub">원하는 저장 코드 이름(예: <strong>내세이브1</strong>)을 직접 만들어 저장하고, 나중에 그 코드 이름만 입력해 불러오세요!</p>
                 </div>
-                <span id="lastSavedBadge" class="empire-tag built">저장됨 20:17:21</span>
+                <span id="lastSavedBadge" class="empire-tag built">저장됨 22:03:13</span>
             </div>
 
             <div class="found-form">
@@ -2003,22 +2003,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     <div id="cutsceneOverlay" class="cutscene-overlay" role="dialog" aria-modal="true" aria-label="공사장 작업 컷씬">
         <div class="cutscene-top">
             <div class="badge-pill">🚧 공사장 현장 작업 중</div>
-            <div id="cutsceneTimer" class="cutscene-timer">0.0s</div>
+            <div id="cutsceneTimer" class="cutscene-timer">5.0s</div>
         </div>
         <div class="cutscene-stage">
-            <div id="cutsceneActor" class="cutscene-actor">✨ 💰 👷‍♂️</div>
-            <div id="cutsceneCaption" style="font-size:17px;font-weight:900;color:#fde68a;">4단계: 현장 마감 및 일당 정산 대기</div>
-            <div id="cutsceneStepDesc" style="font-size:12.5px;color:#cbd5e1;font-weight:700;">작업 완료 직전! 현장 소장님이 일당 봉투를 준비 중!</div>
+            <div id="cutsceneActor" class="cutscene-actor">👷‍♂️ ⛏️ 🏗️</div>
+            <div id="cutsceneCaption" style="font-size:17px;font-weight:900;color:#fde68a;">현장에 투입되었습니다!</div>
+            <div id="cutsceneStepDesc" style="font-size:12.5px;color:#cbd5e1;font-weight:700;">안전모를 착용하고 작업을 준비하는 중...</div>
         </div>
         <div class="cutscene-bottom">
-            <div id="cutsceneSub" style="font-size:12px;color:#fed7aa;margin-bottom:10px;">0.5초 완료 시 일당 ₩10,000,000이 즉시 지급됩니다.</div>
+            <div id="cutsceneSub" style="font-size:12px;color:#fed7aa;margin-bottom:10px;">5초 완료 시 일당이 지급됩니다.</div>
             <div class="cutscene-bar-track">
-                <div id="cutsceneBarFill" class="cutscene-bar-fill" style="width: 100%;"></div>
+                <div id="cutsceneBarFill" class="cutscene-bar-fill"></div>
             </div>
         </div>
     </div>
 
-    <div id="toastNotice" class="toast-notice" role="status" aria-live="polite">👷 막노동 완료! +₩10,000,000</div>
+    <div id="toastNotice" class="toast-notice show" role="status" aria-live="polite">📋 전체 HTML 코드가 복사되었습니다!</div>
 
     <script>
         const STORAGE_KEY = 'lottery_simulator_state_v3';
@@ -2072,12 +2072,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         ];
 
         const WORK_TIERS = [
-            { level: 1, title: '견습 인부', reward: 1000, durationMs: 5000, upgradeCost: 5000 },
-            { level: 2, title: '숙련 철근공', reward: 5000, durationMs: 3800, upgradeCost: 25000 },
-            { level: 3, title: '굴착기 기사', reward: 25000, durationMs: 2700, upgradeCost: 150000 },
-            { level: 4, title: '타워크레인 반장', reward: 150000, durationMs: 1800, upgradeCost: 1000000 },
-            { level: 5, title: '현장 총괄 소장', reward: 1000000, durationMs: 1000, upgradeCost: 10000000 },
-            { level: 6, title: '건설 대기업 회장', reward: 10000000, durationMs: 500, upgradeCost: null }
+            { level: 1, title: '견습 인부', reward: 10000, durationMs: 5000, upgradeCost: 20000 },
+            { level: 2, title: '숙련 철근공', reward: 100000, durationMs: 3800, upgradeCost: 200000 },
+            { level: 3, title: '굴착기 기사', reward: 1000000, durationMs: 2700, upgradeCost: 2000000 },
+            { level: 4, title: '타워크레인 반장', reward: 10000000, durationMs: 1800, upgradeCost: 20000000 },
+            { level: 5, title: '현장 총괄 소장', reward: 100000000, durationMs: 1000, upgradeCost: 200000000 },
+            { level: 6, title: '건설 대기업 회장', reward: 1000000000, durationMs: 500, upgradeCost: null }
         ];
 
         const CASINO_ROULETTE_REWARDS = [
@@ -2351,79 +2351,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             }
         }
 
-        function manualSaveGame() {
-            const ok = saveState();
-            if (ok) {
-                showToast('💾 현재 진행 상황이 안전하게 저장되었습니다!');
-            } else {
-                showToast('⚠️ 브라우저 저장소가 제한되어 있어 [저장 코드 내보내기]를 이용해 주세요.');
-            }
-        }
-
-        function exportSaveCode() {
-            saveState();
-            const payload = {
-                balance: gameState.balance,
-                cookies: gameState.cookies,
-                totalWon: gameState.totalWon,
-                ticketNumber: gameState.ticketNumber,
-                lotteryLevel: gameState.lotteryLevel,
-                workCount: gameState.workCount,
-                casinoUnlocked: gameState.casinoUnlocked,
-                shopItems: gameState.shopItems,
-                cookieItems: gameState.cookieItems,
-                company: gameState.company
-            };
-            const jsonStr = JSON.stringify(payload);
-            const encoded = btoa(unescape(encodeURIComponent(jsonStr)));
-            const input = document.getElementById('saveCodeInput');
-            if (input) {
-                input.value = encoded;
-                input.focus();
-                input.select();
-                try {
-                    document.execCommand('copy');
-                } catch {
-                    // 무시
-                }
-            }
-            showToast('📤 저장 코드가 생성 및 복사되었습니다! 안전한 곳에 보관하세요.');
-        }
-
-        function importSaveCode() {
-            const input = document.getElementById('saveCodeInput');
-            const rawCode = (input ? input.value : '').trim();
-            if (!rawCode) {
-                showToast('붙여넣을 저장 코드를 먼저 입력해 주세요.');
-                return;
-            }
-            try {
-                const decoded = rawCode.startsWith('{')
-                    ? rawCode
-                    : decodeURIComponent(escape(atob(rawCode)));
-                const p = JSON.parse(decoded);
-                if (!p || typeof p !== 'object') throw new Error('invalid');
-
-                if (typeof p.balance === 'number') gameState.balance = Math.max(0, Math.floor(p.balance));
-                if (typeof p.cookies === 'number') gameState.cookies = Math.max(0, Math.floor(p.cookies));
-                if (typeof p.totalWon === 'number') gameState.totalWon = Math.max(0, Math.floor(p.totalWon));
-                if (typeof p.ticketNumber === 'number') gameState.ticketNumber = Math.max(1, Math.floor(p.ticketNumber));
-                if (typeof p.lotteryLevel === 'number') gameState.lotteryLevel = Math.max(1, Math.min(LOTTERY_TIERS.length, Math.floor(p.lotteryLevel)));
-                if (typeof p.workCount === 'number') gameState.workCount = Math.max(0, Math.floor(p.workCount));
-                if (typeof p.casinoUnlocked === 'boolean') gameState.casinoUnlocked = p.casinoUnlocked;
-                if (p.shopItems) gameState.shopItems = { coin: false, helmet: false, clover: false, ...p.shopItems };
-                if (p.cookieItems) gameState.cookieItems = { cane: false, scarf: false, sleigh: false, ...p.cookieItems };
-                gameState.company = p.company && p.company.name ? p.company : null;
-
-                saveState();
-                createNewTicket();
-                updateUI();
-                showToast('📥 저장 데이터를 성공적으로 불러왔습니다!');
-            } catch {
-                showToast('❌ 올바르지 않은 저장 코드입니다.');
-            }
-        }
-
         function resetGameSaveData() {
             const label = document.getElementById('resetSaveBtnLabel');
             if (!resetConfirmArmed) {
@@ -2516,7 +2443,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
         function getWorkReward() {
             const wTier = getCurrentWorkTier();
-            return wTier.reward + (gameState.shopItems.helmet ? 2000 * wTier.level : 0);
+            const helmetMult = gameState.shopItems.helmet ? 1.1 : 1;
+            return Math.floor(wTier.reward * helmetMult);
         }
 
         function getWorkDurationMs() {
