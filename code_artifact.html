@@ -3,7 +3,7 @@
         window.__firebase_config = firebaseConfig;
         window.__initial_auth_token = initialAuthToken;
         window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC02OTEifSwiZXhwIjoxNzk3MzQzMzc5LCJpYXQiOjE3OTczMzk3NzksImFsZyI6IlJTMjU2In0.MNsQBwuaI1mFU0xPk5ZL8-p-kDTDASJBAiV8ILdx0yV60fH38yVw8tGkUdAbcqE3KBW1_vx2n4pXd5z5kCt6HRdf8Cjg-6nJSVv0eX7rSg5HOYmvFH8HmDHFTJ4fdfxHtJNt8Js3su-rhCqgZvudU1k24Imiwmzg228GSa5VDPtkHgnYS_RX4cWet2HDQyZFih2-xV0EQJtdmH1_p99ptJIkVBDm5WfLp99K08YNHT9etK4NC_twchaS3-NGEDpqraC2ZwQ-Rqj3VjMXJZQmEG8H2DPzWIiycOe6iFXE052oLtrALIrDzvtAVUuJet9Zxkv0C2bIbvTT0ejZYVPWNQ","c_760a28704882b0b1_index.html-691")</script><script data-bard-client-injected="true">
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC0zNTkifSwiZXhwIjoxNzk3MzQ0NTMzLCJpYXQiOjE3OTczNDA5MzMsImFsZyI6IlJTMjU2In0.cEzCCOHJIkluIPHqeT3UIKomDqhcAvr53hkhs0CNm9A6orUsMT7aPhm0uaEPNvVEsqrHWyUgkDB7gI-RTbsTKbrv2HWhKfnXj4WOo7ON5lA0s5YjlZuLusz-1d6fHA4yfSuOyCrbwbF96bH26e0tOkC26CnUMEDAtxbvpBfRiPKzn3KEny69PM_1VYCuCCg1QerqkHR5J_4jV00jnGt-tXiEL5sSRHJSA8MfhdsgKidlZw04qQ2_7cDF57mFROxLKseQ6fIqbM-FFWB_fiW4yULwQUM5pLXBDFoqLonfqoLsaOVU32g-RZbWhxswXGuxvTbHcYAvaaPZJckKPALhLg","c_760a28704882b0b1_index.html-359")</script><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -1589,7 +1589,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <section class="stats-bar" aria-label="플레이어 현황">
             <div class="stat-card">
                 <div class="stat-label">보유 자산</div>
-                <div id="balanceDisplay" class="stat-value">₩0</div>
+                <div id="balanceDisplay" class="stat-value">₩5,000</div>
             </div>
             <div class="stat-card">
                 <div class="stat-label">보유 쿠키</div>
@@ -1724,138 +1724,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 </button>
             </div>
 
-            <div class="shop-grid">
-                <div class="shop-item">
-                    <div>
-                        <div class="shop-item-name">🍬 페퍼민트 지팡이</div>
-                        <div class="shop-item-desc">모든 복권 당첨금 +15% 영구 증가</div>
-                    </div>
-                    <button type="button" id="buyCookieCaneBtn" class="game-btn btn-emerald" onclick="buyCookieItem('cane')" disabled="">쿠키 50개</button>
-                </div>
-                <div class="shop-item">
-                    <div>
-                        <div class="shop-item-name">🧣 산타 붉은 머플러</div>
-                        <div class="shop-item-desc">회사 5초당 수익 +30% 영구 증가</div>
-                    </div>
-                    <button type="button" id="buyCookieScarfBtn" class="game-btn btn-emerald" onclick="buyCookieItem('scarf')" disabled="">쿠키 150개</button>
-                </div>
-                <div class="shop-item">
-                    <div>
-                        <div class="shop-item-name">🛷 루돌프 황금 썰매</div>
-                        <div class="shop-item-desc">모든 복권 당첨금 +50% 영구 증가</div>
-                    </div>
-                    <button type="button" id="buyCookieSleighBtn" class="game-btn btn-emerald" onclick="buyCookieItem('sleigh')" disabled="">쿠키 400개</button>
-                </div>
-            </div>
-        </section>
-
-        <!-- 공사장 막노동 -->
-        <section class="work-card" aria-label="공사장 막노동">
-            <div class="empire-top">
-                <div>
-                    <h2 class="empire-title">⛏️ 공사장 막노동 (노가다 등급 강화 가능)</h2>
-                    <p class="empire-sub">
-                        잔액이 부족할 때 출근하세요! <strong id="workDurationHint">5.0초</strong> 작업을 마치면 일당 <strong id="workRewardHint">₩10,000</strong>을 지급합니다.
-                    </p>
-                </div>
-                <span id="workTierBadge" class="empire-tag">노가다 Lv.1 견습 인부</span>
-            </div>
-            <div class="action-row" style="margin-top:12px;">
-                <button type="button" id="startWorkBtn" class="game-btn btn-work" onclick="startConstructionCutscene()">
-                    <span>🚧</span>
-                    <span id="startWorkBtnLabel">5.0초 막노동 출근하기</span>
+            <div class="action-row" style="margin-top:10px;">
+                <button type="button" id="sellOneCookieBtn" class="game-btn btn-primary" onclick="sellCookiesForCash(1)" disabled="">
+                    <span>🍪</span>
+                    <span>쿠키 1개 팔기 (+₩1,000,000)</span>
                 </button>
-                <button type="button" id="upgradeWorkBtn" class="game-btn btn-emerald" onclick="upgradeWorkTier()" disabled="">
-                    <span>⚒️</span>
-                    <span id="upgradeWorkBtnLabel">노가다 강화 (₩20,000 · 10만원/3.8초)</span>
+                <button type="button" id="sellAllCookiesBtn" class="game-btn btn-work" onclick="sellCookiesForCash('all')" disabled="">
+                    <span>💰</span>
+                    <span id="sellAllCookiesBtnLabel">쿠키 전부 팔기 (+0원)</span>
                 </button>
-            </div>
-        </section>
-
-        <!-- 1조 원 빌딩 & 회사 설립 · 매각 -->
-        <section class="empire-card" aria-label="1조 빌딩 및 회사 경영">
-            <div class="empire-top">
-                <div>
-                    <h2 class="empire-title">🏙️ 1조 원 빌딩 &amp; 회사 설립 · 매각</h2>
-                    <p class="empire-sub">
-                        ₩1,000,000,000,000(1조 원)을 달성하면 나만의 초대형 랜드마크 사옥과 회사를 설립할 수 있습니다.
-                    </p>
-                </div>
-                <span id="empireStatusBadge" class="empire-tag">설립 준비 중</span>
-            </div>
-
-            <div class="empire-progress-box">
-                <div class="empire-progress-head">
-                    <span id="empireProgressText">보유 0원 / 목표 1조 원</span>
-                    <span id="empireProgressPct">0.0%</span>
-                </div>
-                <div class="empire-track">
-                    <div id="empireProgressFill" class="empire-fill" style="width: 0%;"></div>
-                </div>
-            </div>
-
-            <div id="foundingPanel" class="found-form">
-                <input type="text" id="companyNameInput" maxlength="24" placeholder="회사 이름을 입력하세요 (예: 골든 1조 타워)" class="company-input">
-                <button type="button" id="foundCompanyBtn" class="game-btn btn-primary" onclick="foundThousandBillionCompany()">
-                    <span>🏢</span>
-                    <span>1조 설립</span>
-                </button>
-            </div>
-
-            <div id="companyDashboard" class="company-dashboard" style="display:none;">
-                <div style="display:flex;align-items:center;gap:12px;">
-                    <div style="font-size:34px;">🏙️</div>
-                    <div>
-                        <div id="companyDisplayName" style="font-size:18px;font-weight:900;color:#fde047;">골든 1조 타워</div>
-                        <div id="companyBuildingDesc" style="font-size:12px;color:#cbd5e1;">1조 원 랜드마크 타워 · Lv.1</div>
-                    </div>
-                </div>
-
-                <div class="company-metrics">
-                    <div class="metric-box">
-                        <div class="metric-label">5초당 회사 수익</div>
-                        <div id="companyIncomeDisplay" class="metric-val">+1억 원 / 5초</div>
-                    </div>
-                    <div class="metric-box">
-                        <div class="metric-label">미수령 누적 수익</div>
-                        <div id="companyPendingDisplay" class="metric-val">0원</div>
-                    </div>
-                </div>
-
-                <div class="company-actions">
-                    <button type="button" class="game-btn btn-emerald" onclick="collectCompanyRevenue()">
-                        <span>💰</span>
-                        <span>회사 수익 받기</span>
-                    </button>
-                    <button type="button" id="upgradeCompanyBtn" class="game-btn btn-secondary" onclick="upgradeCompany()">
-                        <span>⬆️</span>
-                        <span id="upgradeCompanyLabel">사옥 강화</span>
-                    </button>
-                </div>
-
-                <div class="company-actions">
-                    <button type="button" class="game-btn btn-work" onclick="sellCompany()">
-                        <span>🤝</span>
-                        <span id="sellCompanyLabel">회사 매각</span>
-                    </button>
-                    <button type="button" class="game-btn btn-secondary" onclick="sellCompanyImmediate()">
-                        <span>⚡</span>
-                        <span id="dumpCompanyLabel">회사 바로 매도</span>
-                    </button>
-                </div>
-            </div>
-
-            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip ">🔒 첫 막노동 출근</span><span class="achieve-chip ">🔒 복권 강화 달성</span><span class="achieve-chip ">🔒 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 1조 회사 설립</span></div>
-        </section>
-
-        <!-- 황금 만물상점 & 지하 비밀 카지노 -->
-        <section class="shop-card" aria-label="황금 만물상점">
-            <div class="empire-top">
-                <div>
-                    <h2 class="empire-title">🛍️ 황금 만물상점 &amp; 지하 비밀 카지노</h2>
-                    <p class="empire-sub">아이템을 구매하거나 비밀번호 <strong>0721</strong>로 비밀 카지노를 열어보세요.</p>
-                </div>
-                <span id="shopOwnedBadge" class="empire-tag">보유 0/3</span>
             </div>
 
             <div class="shop-grid">
@@ -1894,6 +1771,106 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             </div>
         </section>
 
+        <!-- 공사장 막노동 섹션 -->
+        <section class="work-card" aria-label="공사장 막노동">
+            <div class="empire-top">
+                <div>
+                    <h2 class="empire-title">👷‍♂️ 공사장 막노동 현장의 길</h2>
+                    <p class="empire-sub">
+                        잔액이 부족할 때 땀 흘려 일당을 벌어보세요! 현재 일당 <strong id="workRewardHint">₩10,000</strong> · 작업 시간 <strong id="workDurationHint">5.0초</strong>
+                    </p>
+                </div>
+                <span id="workTierBadge" class="empire-tag">노가다 Lv.1 견습 인부</span>
+            </div>
+
+            <div style="margin-top:12px;display:flex;flex-direction:column;gap:10px;">
+                <button type="button" class="game-btn btn-work" onclick="startConstructionCutscene()">
+                    <span>🚧</span>
+                    <span id="startWorkBtnLabel">5.0초 막노동 출근하기</span>
+                </button>
+                <button type="button" id="upgradeWorkBtn" class="game-btn btn-emerald" style="width:100%;" onclick="upgradeWorkTier()" disabled="">
+                    <span>⚒️</span>
+                    <span id="upgradeWorkBtnLabel">노가다 강화 (₩20,000 · 10만원/3.8초)</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 1조 원 회사 설립 & 사옥 강화 섹션 -->
+        <section class="empire-card" aria-label="1조 원 회사 설립 및 사옥 관리">
+            <div class="empire-top">
+                <div>
+                    <h2 class="empire-title">🏢 1조 원 랜드마크 사옥 제국</h2>
+                    <p class="empire-sub">
+                        1조 원을 모아 나만의 회사를 세우고 사옥을 강화하세요! 강화할수록 수익 정산 주기가 <strong>최대 0.1초</strong>까지 단축됩니다.
+                    </p>
+                </div>
+                <span id="empireStatusBadge" class="empire-tag">설립 준비 중</span>
+            </div>
+
+            <div class="empire-progress-box">
+                <div class="empire-progress-head">
+                    <span id="empireProgressText">보유 5,000원 / 목표 1조 원</span>
+                    <span id="empireProgressPct">0.0%</span>
+                </div>
+                <div class="empire-track">
+                    <div id="empireProgressFill" class="empire-fill" style="width: 0%;"></div>
+                </div>
+            </div>
+
+            <div id="foundingPanel" class="found-form">
+                <input type="text" id="companyNameInput" maxlength="20" placeholder="설립할 회사 이름 입력 (예: 골든 1조 컴퍼니)" class="company-input">
+                <button type="button" class="game-btn btn-primary" onclick="foundThousandBillionCompany()">
+                    <span>🏗️</span>
+                    <span>1조 원 회사 설립</span>
+                </button>
+            </div>
+
+            <div id="companyDashboard" class="company-dashboard" style="display:none;">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                    <div>
+                        <div id="companyDisplayName" style="font-size:18px;font-weight:900;color:#fde047;">골든 1조 컴퍼니</div>
+                        <div id="companyBuildingDesc" style="font-size:12px;color:#cbd5e1;margin-top:2px;">1조 원 랜드마크 타워 · Lv.1 (주기 5.0초)</div>
+                    </div>
+                    <span class="empire-tag built">자동 수익 가동 중</span>
+                </div>
+
+                <div class="company-metrics">
+                    <div class="metric-box">
+                        <div class="metric-label">주기당 자동 수익</div>
+                        <div id="companyIncomeDisplay" class="metric-val">+1억 원 / 5.0초</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="metric-label">미정산 누적 수익</div>
+                        <div id="companyPendingDisplay" class="metric-val">₩0</div>
+                    </div>
+                </div>
+
+                <div class="company-actions">
+                    <button type="button" class="game-btn btn-emerald" onclick="collectCompanyRevenue()">
+                        <span>💰</span>
+                        <span>누적 수익 정산하기</span>
+                    </button>
+                    <button type="button" id="upgradeCompanyBtn" class="game-btn btn-primary" onclick="upgradeCompany()">
+                        <span>⬆️</span>
+                        <span id="upgradeCompanyLabel">사옥 강화 (1,000억)</span>
+                    </button>
+                </div>
+
+                <div class="company-actions">
+                    <button type="button" class="game-btn btn-secondary" onclick="sellCompany()">
+                        <span>🤝</span>
+                        <span id="sellCompanyLabel">회사 매각</span>
+                    </button>
+                    <button type="button" class="game-btn btn-work" onclick="sellCompanyImmediate()">
+                        <span>⚡</span>
+                        <span id="dumpCompanyLabel">바로 매도</span>
+                    </button>
+                </div>
+            </div>
+
+            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip ">🔒 첫 막노동 출근</span><span class="achieve-chip ">🔒 복권 강화 달성</span><span class="achieve-chip ">🔒 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 1조 회사 설립</span></div>
+        </section>
+
         <section id="secretCasinoSection" class="casino-card" style="display:none;" aria-label="지하 비밀 카지노">
             <div class="empire-top">
                 <div>
@@ -1918,7 +1895,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">💾 나만의 저장 코드 만들기 &amp; 불러오기</h2>
                     <p class="empire-sub">원하는 저장 코드 이름(예: <strong>내세이브1</strong>)을 직접 만들어 저장하고, 나중에 그 코드 이름만 입력해 불러오세요!</p>
                 </div>
-                <span id="lastSavedBadge" class="empire-tag built">저장됨 22:03:13</span>
+                <span id="lastSavedBadge" class="empire-tag built">자동 저장 활성</span>
             </div>
 
             <div class="found-form">
@@ -2035,7 +2012,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             { level: 2, name: '골드 복권', price: 10000, mult: 10, upgradeCost: 100000 },
             { level: 3, name: '플래티넘 복권', price: 100000, mult: 100, upgradeCost: 1000000 },
             { level: 4, name: '다이아몬드 복권', price: 1000000, mult: 1000, upgradeCost: 10000000 },
-            { level: 5, name: '로열 블랙 복권', price: 10000000, mult: 10000, upgradeCost: null }
+            { level: 5, name: '로열 블랙 복권', price: 10000000, mult: 10000, upgradeCost: 100000000 },
+            { level: 6, name: '미스릴 황제 복권', price: 100000000, mult: 100000, upgradeCost: 1000000000 },
+            { level: 7, name: '갤럭시 스타 복권', price: 1000000000, mult: 1000000, upgradeCost: 10000000000 },
+            { level: 8, name: '유니버스 제왕 복권', price: 10000000000, mult: 10000000, upgradeCost: 100000000000 },
+            { level: 9, name: '인피니티 초월 복권', price: 100000000000, mult: 100000000, upgradeCost: 1000000000000 },
+            { level: 10, name: '태초의 창조주 복권', price: 1000000000000, mult: 1000000000, upgradeCost: null }
         ];
 
         const PRIZE_POOL = [
@@ -2063,6 +2045,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             { emoji: '🎄', label: '크리스마스 트리', prize: 25000, weight: 30 },
             { emoji: '❄️', label: '눈송이', prize: 0, weight: 41 }
         ];
+
+        const COOKIE_SELL_PRICE = 1000000;
 
         const SANTA_TIERS = [
             { level: 1, name: '기본 산타 복권', price: 5000, mult: 1, cookieBonus: 0, upgradeCost: 50000 },
@@ -2436,9 +2420,18 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         function getCompanyTickIncome() {
             if (!gameState.company) return 0;
             const lvl = Math.max(1, Number(gameState.company.level) || 1);
-            const base = 100000000 + (lvl - 1) * 250000000;
+            // 1조 원 사옥 설립/강화 비용에 걸맞게 기본 500억 원 + 레벨당 1,500억 원씩 폭발적 수익 증가
+            const base = 50000000000 + (lvl - 1) * 150000000000;
             const scarfMult = gameState.cookieItems.scarf ? 1.3 : 1;
             return Math.floor(base * scarfMult);
+        }
+
+        function getCompanyTickIntervalMs() {
+            if (!gameState.company) return 5000;
+            const lvl = Math.max(1, Number(gameState.company.level) || 1);
+            // 사옥 Lv.1(5.0초)부터 강화할수록 주기가 점점 줄어 최대 0.1초(100ms)까지 단축
+            const intervalMs = Math.round(5000 * Math.pow(0.75, lvl - 1));
+            return Math.max(100, intervalMs);
         }
 
         function getWorkReward() {
@@ -3280,6 +3273,20 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             showToast(`🍪 "${names[key]}" 구매 완료!`);
         }
 
+        function sellCookiesForCash(mode) {
+            if (gameState.cookies <= 0) {
+                showToast('판매할 쿠키가 없습니다!');
+                return;
+            }
+            const count = mode === 'all' ? gameState.cookies : 1;
+            const earned = count * COOKIE_SELL_PRICE;
+            gameState.cookies -= count;
+            gameState.balance += earned;
+            saveState();
+            updateUI();
+            showToast(`🍪 쿠키 ${count.toLocaleString('ko-KR')}개 판매 완료! +${formatWon(earned)}`);
+        }
+
         function startConstructionCutscene() {
             if (gameState.isWorking) return;
             gameState.isWorking = true;
@@ -3386,9 +3393,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             }
             gameState.balance -= cost;
             gameState.company.level += 1;
+            startCompanyTickLoop();
             saveState();
             updateUI();
-            showToast(`⬆️ 사옥 Lv.${gameState.company.level} 강화!`);
+            const secText = (getCompanyTickIntervalMs() / 1000).toFixed(1);
+            showToast(`⬆️ 사옥 Lv.${gameState.company.level} 강화! 수익 주기 ${secText}초!`);
         }
 
         function sellCompany() {
@@ -3415,12 +3424,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
         function startCompanyTickLoop() {
             if (companyTickTimer) clearInterval(companyTickTimer);
+            const intervalMs = getCompanyTickIntervalMs();
             companyTickTimer = setInterval(() => {
                 if (gameState.company) {
                     gameState.company.pendingRevenue = (Number(gameState.company.pendingRevenue) || 0) + getCompanyTickIncome();
                     updateUI();
                 }
-            }, 5000);
+            }, intervalMs);
         }
 
         function buyShopItem(key) {
@@ -3665,6 +3675,14 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             const caneBtn = document.getElementById('buyCookieCaneBtn');
             const scarfBtn = document.getElementById('buyCookieScarfBtn');
             const sleighBtn = document.getElementById('buyCookieSleighBtn');
+            const sellOneBtn = document.getElementById('sellOneCookieBtn');
+            const sellAllBtn = document.getElementById('sellAllCookiesBtn');
+            const sellAllLabel = document.getElementById('sellAllCookiesBtnLabel');
+            if (sellOneBtn) sellOneBtn.disabled = gameState.cookies < 1;
+            if (sellAllBtn) sellAllBtn.disabled = gameState.cookies < 1;
+            if (sellAllLabel) {
+                sellAllLabel.textContent = `쿠키 전부 팔기 (+${formatCompactKoreanWon(gameState.cookies * COOKIE_SELL_PRICE)}원)`;
+            }
             if (caneBtn) {
                 caneBtn.textContent = gameState.cookieItems.cane ? '보유 중' : '쿠키 50개';
                 caneBtn.disabled = gameState.cookieItems.cane || gameState.cookies < 50;
@@ -3702,13 +3720,20 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 const descEl = document.getElementById('companyBuildingDesc');
                 const incEl = document.getElementById('companyIncomeDisplay');
                 const pendEl = document.getElementById('companyPendingDisplay');
+                const upgCompanyLabel = document.getElementById('upgradeCompanyLabel');
+                const upgCompanyBtn = document.getElementById('upgradeCompanyBtn');
                 const sellEl = document.getElementById('sellCompanyLabel');
                 const dumpEl = document.getElementById('dumpCompanyLabel');
 
+                const tickSec = (getCompanyTickIntervalMs() / 1000).toFixed(1);
+                const upgradeCost = 100000000000 * Math.pow(2, (gameState.company.level || 1) - 1);
+                const nextIntervalSec = (Math.max(100, Math.round(5000 * Math.pow(0.75, gameState.company.level || 1))) / 1000).toFixed(1);
                 if (nameEl) nameEl.textContent = gameState.company.name;
-                if (descEl) descEl.textContent = `1조 원 랜드마크 타워 · Lv.${gameState.company.level || 1}`;
-                if (incEl) incEl.textContent = `+${formatCompactKoreanWon(getCompanyTickIncome())}원 / 5초`;
+                if (descEl) descEl.textContent = `1조 원 랜드마크 타워 · Lv.${gameState.company.level || 1} (주기 ${tickSec}초)`;
+                if (incEl) incEl.textContent = `+${formatCompactKoreanWon(getCompanyTickIncome())}원 / ${tickSec}초`;
                 if (pendEl) pendEl.textContent = formatWon(gameState.company.pendingRevenue || 0);
+                if (upgCompanyLabel) upgCompanyLabel.textContent = `사옥 강화 (${formatCompactKoreanWon(upgradeCost)}원 · ${nextIntervalSec}초)`;
+                if (upgCompanyBtn) upgCompanyBtn.disabled = gameState.balance < upgradeCost;
                 if (sellEl) sellEl.textContent = `회사 매각 (${formatCompactKoreanWon(getCompanyValuation())}원)`;
                 if (dumpEl) dumpEl.textContent = `바로 매도 (${formatCompactKoreanWon(Math.floor(getCompanyValuation() * 0.92))}원)`;
             } else {
