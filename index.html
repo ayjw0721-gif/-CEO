@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+<html lang="ko"><head><script src="https://apis.google.com/_/scs/abc-static/_/js/k=gapi.lb.ko.RTUH1ZiyuXI.O/m=gapi_iframes/rt=j/sv=1/d=1/ed=1/rs=AHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg/cb=gapi.loaded_0?le=scs" async=""></script><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
         window.__firebase_config = firebaseConfig;
         window.__initial_auth_token = initialAuthToken;
         window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC0zNTkifSwiZXhwIjoxNzk3MzQ0NTMzLCJpYXQiOjE3OTczNDA5MzMsImFsZyI6IlJTMjU2In0.cEzCCOHJIkluIPHqeT3UIKomDqhcAvr53hkhs0CNm9A6orUsMT7aPhm0uaEPNvVEsqrHWyUgkDB7gI-RTbsTKbrv2HWhKfnXj4WOo7ON5lA0s5YjlZuLusz-1d6fHA4yfSuOyCrbwbF96bH26e0tOkC26CnUMEDAtxbvpBfRiPKzn3KEny69PM_1VYCuCCg1QerqkHR5J_4jV00jnGt-tXiEL5sSRHJSA8MfhdsgKidlZw04qQ2_7cDF57mFROxLKseQ6fIqbM-FFWB_fiW4yULwQUM5pLXBDFoqLonfqoLsaOVU32g-RZbWhxswXGuxvTbHcYAvaaPZJckKPALhLg","c_760a28704882b0b1_index.html-359")</script><script data-bard-client-injected="true">
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC02NDcifSwiZXhwIjoxNzk3NDIzNDk1LCJpYXQiOjE3OTc0MTk4OTUsImFsZyI6IlJTMjU2In0.mFGsyWQ7nYQquQlQvGU984__yaDc549l3UjbOPuZBaPKEpEbAfd1ng3Y5wNbHvKbJjCvm1JN5rKUecgufli-7M10MzSpmTTaHyfRY_-eTUVSuEJfgi_V6dGT4TqvI3aJBc6FhX39ERVTM7JxTcNekxdF26QLQUQIBDVmWfG_V2j-Y1kMonw4ZP-DahFFo-_XkYKuQEqYLXSKb3aXuOI3HgFzZ6cV5fQ2yqBoE7cXv8Vuurk3QEXoJAdhSOFuNPeTTttMHB94mjPyzAHVqY0poU_jBRYZ86PECmzKpmrLMnicpbTKzbgCCQP8S9_cFSSQ1MvQsRkFKprOteZFWp8N5w","c_760a28704882b0b1_index.html-647")</script><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -1572,9 +1572,26 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             transform: translateX(-50%) translateY(0);
         }
     </style>
-</head>
+<script src="https://apis.google.com/js/api.js?onload=__iframefcb997299" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
 <body>
     <div class="page-wrap">
+        <!-- 최상단 관리자 공지사항 토글 버튼 & 펼침 패널 -->
+        <section id="adminNoticeTopBar" style="width:100%;display:flex;flex-direction:column;align-items:flex-end;gap:8px;" aria-label="공지사항">
+            <button type="button" id="toggleNoticeBtn" onclick="toggleAdminNoticePanel()" style="display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:rgba(15,23,42,0.85);border:1.5px solid #fbbf24;color:#fde047;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,0.3);">
+                <span>📢</span>
+                <span id="toggleNoticeBtnLabel">공지사항 (없음)</span>
+                <span id="noticeNewDot" style="display:none;width:7px;height:7px;border-radius:999px;background:#ef4444;"></span>
+            </button>
+
+            <div id="adminNoticeBanner" style="display:none;width:100%;background:linear-gradient(135deg,#1e1b4b 0%,#312e81 100%);border:2px solid #fbbf24;border-radius:18px;padding:12px 16px;color:#ffffff;box-shadow:0 10px 26px rgba(0,0,0,0.35);">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px;">
+                    <span style="display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:900;color:#fde047;">📢 관리자 공지사항</span>
+                    <span id="adminNoticeDate" style="font-size:10.5px;color:#cbd5e1;font-weight:700;"></span>
+                </div>
+                <div id="adminNoticeBody" style="font-size:13px;font-weight:800;line-height:1.45;color:#f8fafc;word-break:keep-all;"></div>
+            </div>
+        </section>
+
         <header class="top-header">
             <div class="badge-pill">
                 <span>🎟️</span>
@@ -1647,7 +1664,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <div style="margin-top:10px;">
                 <button type="button" id="upgradeTicketBtn" class="game-btn btn-emerald" style="width:100%;" onclick="upgradeLotteryTier()" disabled="">
                     <span>🔥</span>
-                    <span id="upgradeTicketBtnLabel">더 비싼 복권으로 강화 (₩10,000 · 상금 10배)</span>
+                    <span id="upgradeTicketBtnLabel">다음 복권(골드 복권) 강화 · 비용 ₩10,000 (업글 후 복권가 ₩10,000 · 상금 10배)</span>
                 </button>
             </div>
 
@@ -1868,7 +1885,53 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 </div>
             </div>
 
-            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip ">🔒 첫 막노동 출근</span><span class="achieve-chip ">🔒 복권 강화 달성</span><span class="achieve-chip ">🔒 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 1조 회사 설립</span></div>
+            <div style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                <span id="achievementProgressBadge" class="empire-tag">달성 업적 0/16</span>
+                <button type="button" id="toggleClearedAchievementsBtn" class="game-btn btn-secondary" style="padding:7px 13px;font-size:12px;" onclick="toggleClearedAchievementsOnly()">
+                    <span>🏆</span>
+                    <span id="toggleClearedAchievementsLabel">클리어한 업적만 보기 (0)</span>
+                </button>
+            </div>
+
+            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip ">🔒 첫 막노동 출근 (1회)</span><span class="achieve-chip ">🔒 성실한 현장 인부 (10회)</span><span class="achieve-chip ">🔒 건설 대기업 회장 (노가다 Lv.6)</span><span class="achieve-chip ">🔒 복권 강화 입문 (Lv.2)</span><span class="achieve-chip ">🔒 조 단위 복권 부자 (Lv.6)</span><span class="achieve-chip ">🔒 아승기 초월자 (Lv.17)</span><span class="achieve-chip ">🔒 무량대수 창조주 (Lv.22)</span><span class="achieve-chip ">🔒 누적 당첨 10억 원 돌파</span><span class="achieve-chip ">🔒 누적 당첨 1조 원 돌파</span><span class="achieve-chip ">🔒 쿠키 100개 수집</span><span class="achieve-chip ">🔒 산타 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 만물상점 장비 보유</span><span class="achieve-chip ">🔒 0.01% 무량대수의 성배 획득</span><span class="achieve-chip ">🔒 1조 원 회사 설립</span><span class="achieve-chip ">🔒 랜드마크 사옥 Lv.5 달성</span><span class="achieve-chip ">🔒 지하 비밀 카지노 입장</span></div>
+        </section>
+
+        <!-- 30분마다 새로고침되는 만물상점 (0.01% 초희귀 아이템 포함) -->
+        <section class="shop-card" aria-label="30분 갱신 만물상점">
+            <div class="empire-top">
+                <div>
+                    <h2 class="empire-title">🏪 30분 갱신 만물상점</h2>
+                    <p class="empire-sub">
+                        30분마다 진열 상품이 새로고침됩니다! <strong>0.01% 확률</strong>로 [무량대수의 성배]가 입고됩니다.
+                    </p>
+                </div>
+                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 29:45</span>
+            </div>
+
+            <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">📐 초고층 사옥 설계도</div><div class="shop-item-desc">회사 수익 영구 +35% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (🍪 80개)</button></div><div class="shop-item"><div><div class="shop-item-name">🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 영구 +25% 보너스</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (5,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 영구 +25% 보너스</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (5,000만원)</button></div></div>
+
+            <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span id="mythicRelicStatus" style="font-size:11.5px;font-weight:800;color:#4f46e5;">✨ 0.01% 초희귀 유물 미보유</span>
+                <button type="button" id="rerollShopBtn" class="game-btn btn-secondary" style="padding:9px 14px;font-size:12px;" onclick="manualRerollShop()">
+                    <span>🔄</span>
+                    <span>상점 즉시 새로고침 (🍪 30개)</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 글로벌 회사 가치 랭킹 -->
+        <section class="section-card" aria-label="글로벌 회사 랭킹">
+            <div class="empire-top">
+                <div>
+                    <h2 class="empire-title">🏆 실시간 유저 재벌 회사 랭킹</h2>
+                    <p class="empire-sub">
+                        실제로 이 게임을 플레이하는 유저들의 회사 가치(사옥 레벨 + 보유 자산)와 실시간으로 순위를 겨룹니다!
+                    </p>
+                </div>
+                <span id="myCompanyRankBadge" class="empire-tag">실시간 참여 0개사 (내 회사 미설립)</span>
+            </div>
+
+            <div id="companyRankingList" style="margin-top:12px;display:flex;flex-direction:column;gap:8px;"><div style="padding: 14px; border-radius: 14px; background: rgb(248, 250, 252); border: 1px dashed rgb(203, 213, 225); font-size: 12.5px; font-weight: 700; color: rgb(100, 116, 139); text-align: center;">아직 등록된 유저 회사가 없습니다. 1조 원을 모아 최초의 1위 기업을 설립해 보세요!</div></div>
         </section>
 
         <section id="secretCasinoSection" class="casino-card" style="display:none;" aria-label="지하 비밀 카지노">
@@ -1880,7 +1943,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <span id="casinoResultTag" class="empire-tag" style="background:rgba(245,158,11,0.18);color:#fde047;border-color:rgba(251,191,36,0.5);">VIP 입장 완료</span>
             </div>
             <div class="roulette-panel" style="background:rgba(255,255,255,0.04);border-color:rgba(251,191,36,0.35);">
-                <div id="casinoOddsList" class="roulette-odds-list"><div class="roulette-odds-item"><strong>💎 1,000억 잭팟</strong><span>0.5%</span></div><div class="roulette-odds-item"><strong>👑 100억 대박</strong><span>3.5%</span></div><div class="roulette-odds-item"><strong>💰 10억 당첨</strong><span>11.0%</span></div><div class="roulette-odds-item"><strong>💵 5,000만 원</strong><span>25.0%</span></div><div class="roulette-odds-item"><strong>🪙 본전 회수 (1,000만 원)</strong><span>25.0%</span></div><div class="roulette-odds-item"><strong>💀 꽝 (0원)</strong><span>35.0%</span></div></div>
+                <div id="casinoOddsList" class="roulette-odds-list"></div>
                 <button type="button" id="spinCasinoBtn" class="game-btn btn-primary" style="width:100%;" onclick="spinSecretCasinoRoulette()">
                     <span>🎰</span>
                     <span>비밀 슬롯머신 돌리기 (₩10,000,000)</span>
@@ -1895,7 +1958,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">💾 나만의 저장 코드 만들기 &amp; 불러오기</h2>
                     <p class="empire-sub">원하는 저장 코드 이름(예: <strong>내세이브1</strong>)을 직접 만들어 저장하고, 나중에 그 코드 이름만 입력해 불러오세요!</p>
                 </div>
-                <span id="lastSavedBadge" class="empire-tag built">자동 저장 활성</span>
+                <span id="lastSavedBadge" class="empire-tag built">저장됨 20:18:15</span>
             </div>
 
             <div class="found-form">
@@ -1948,7 +2011,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <div class="secret-gate-box">
                 <div>
                     <div style="font-size:13px;font-weight:900;color:#fde047;">🔑 관리자 인증</div>
-                    <div id="adminHintText" style="font-size:11.5px;color:#cbd5e1;margin-top:2px;">관리자 권한이 활성화되었습니다.</div>
+                    <div id="adminHintText" style="font-size:11.5px;color:#cbd5e1;margin-top:2px;">관리자 비밀번호를 입력하세요.</div>
                 </div>
                 <div class="secret-gate-row">
                     <input type="password" id="adminPasswordInput" maxlength="16" placeholder="비밀번호 입력" class="secret-pw-input">
@@ -1959,12 +2022,32 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <div id="adminControlsBox" style="margin-top: 12px;">
                 <div class="company-actions">
                     <button type="button" class="game-btn btn-emerald" onclick="adminGrantMoney(1000000000000)">+1조 원 지급</button>
-                    <button type="button" class="game-btn btn-primary" onclick="adminGrantCookies(500)">+쿠키 500개 지급</button>
+                    <button type="button" class="game-btn btn-emerald" onclick="adminGrantMoney(1e68)">+1무량대수 원 지급</button>
                 </div>
                 <div class="company-actions">
+                    <button type="button" class="game-btn btn-primary" onclick="adminGrantCookies(500)">+쿠키 500개 지급</button>
                     <button type="button" class="game-btn btn-secondary" onclick="adminMaxTierAndCasino()">최고등급 + 카지노 개방</button>
+                </div>
+                <div class="company-actions">
                     <button type="button" class="game-btn btn-work" onclick="adminResetBalance()">잔액 0원 테스트</button>
                 </div>
+
+                <!-- 관리자 공지사항 작성 및 게시 -->
+                <div style="margin-top:14px;padding:12px;border-radius:16px;background:#f8fafc;border:1.5px solid #cbd5e1;">
+                    <div style="font-size:13px;font-weight:900;color:#0f172a;margin-bottom:6px;">📢 공지사항 작성 및 관리</div>
+                    <textarea id="adminNoticeInput" class="code-textarea" rows="3" maxlength="300" placeholder="유저 화면 최상단에 띄울 공지사항 내용을 입력하세요..."></textarea>
+                    <div class="company-actions" style="margin-top:8px;">
+                        <button type="button" class="game-btn btn-primary" onclick="publishAdminNotice()">
+                            <span>📢</span>
+                            <span>공지 게시하기</span>
+                        </button>
+                        <button type="button" class="game-btn btn-work" onclick="clearAdminNotice()">
+                            <span>🗑️</span>
+                            <span>공지 내리기</span>
+                        </button>
+                    </div>
+                </div>
+
                 <div style="margin-top:14px;">
                     <button type="button" class="game-btn btn-secondary" style="width:100%;" onclick="copyFullHtmlCode()">
                         <span>📋</span>
@@ -2006,18 +2089,54 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         const CASINO_ROULETTE_COST = 10000000;
         const CASINO_SECRET_PW = '0721';
         const ADMIN_SECRET_PW = '2580369';
+        const NOTICE_STORAGE_KEY = 'lottery_simulator_admin_notice_v1';
+
+        const KOREAN_BIG_UNITS = [
+            { unit: '무량대수', exp: 68 },
+            { unit: '불가사의', exp: 64 },
+            { unit: '나유타', exp: 60 },
+            { unit: '아승기', exp: 56 },
+            { unit: '항하사', exp: 52 },
+            { unit: '극', exp: 48 },
+            { unit: '재', exp: 44 },
+            { unit: '정', exp: 40 },
+            { unit: '간', exp: 36 },
+            { unit: '구', exp: 32 },
+            { unit: '양', exp: 28 },
+            { unit: '자', exp: 24 },
+            { unit: '해', exp: 20 },
+            { unit: '경', exp: 16 },
+            { unit: '조', exp: 12 },
+            { unit: '억', exp: 8 },
+            { unit: '만', exp: 4 }
+        ];
 
         const LOTTERY_TIERS = [
-            { level: 1, name: '일반 복권', price: 1000, mult: 1, upgradeCost: 10000 },
-            { level: 2, name: '골드 복권', price: 10000, mult: 10, upgradeCost: 100000 },
-            { level: 3, name: '플래티넘 복권', price: 100000, mult: 100, upgradeCost: 1000000 },
-            { level: 4, name: '다이아몬드 복권', price: 1000000, mult: 1000, upgradeCost: 10000000 },
-            { level: 5, name: '로열 블랙 복권', price: 10000000, mult: 10000, upgradeCost: 100000000 },
-            { level: 6, name: '미스릴 황제 복권', price: 100000000, mult: 100000, upgradeCost: 1000000000 },
-            { level: 7, name: '갤럭시 스타 복권', price: 1000000000, mult: 1000000, upgradeCost: 10000000000 },
-            { level: 8, name: '유니버스 제왕 복권', price: 10000000000, mult: 10000000, upgradeCost: 100000000000 },
-            { level: 9, name: '인피니티 초월 복권', price: 100000000000, mult: 100000000, upgradeCost: 1000000000000 },
-            { level: 10, name: '태초의 창조주 복권', price: 1000000000000, mult: 1000000000, upgradeCost: null }
+            { level: 1, name: '일반 복권', price: 1e3, mult: 1, upgradeCost: 1e4 },
+            { level: 2, name: '골드 복권', price: 1e4, mult: 10, upgradeCost: 1e6 },
+            { level: 3, name: '다이아몬드 복권', price: 1e6, mult: 1e3, upgradeCost: 1e8 },
+            { level: 4, name: '로열 블랙 복권', price: 1e8, mult: 1e5, upgradeCost: 1e10 },
+            { level: 5, name: '갤럭시 스타 복권', price: 1e10, mult: 1e7, upgradeCost: 1e12 },
+            { level: 6, name: '1조 랜드마크 복권', price: 1e12, mult: 1e9, upgradeCost: 1e15 },
+            { level: 7, name: '1경 천상계 복권', price: 1e15, mult: 1e12, upgradeCost: 1e18 },
+            { level: 8, name: '1해 심연의 복권', price: 1e18, mult: 1e15, upgradeCost: 1e21 },
+            { level: 9, name: '1자 성운의 복권', price: 1e21, mult: 1e18, upgradeCost: 1e24 },
+            { level: 10, name: '1양 태양신 복권', price: 1e24, mult: 1e21, upgradeCost: 1e27 },
+            { level: 11, name: '1구 은하수 복권', price: 1e27, mult: 1e24, upgradeCost: 1e30 },
+            { level: 12, name: '1간 시공간 복권', price: 1e30, mult: 1e27, upgradeCost: 1e33 },
+            { level: 13, name: '1정 차원문 복권', price: 1e33, mult: 1e30, upgradeCost: 1e36 },
+            { level: 14, name: '1재 영혼의 복권', price: 1e36, mult: 1e33, upgradeCost: 1e39 },
+            { level: 15, name: '1극 절대자 복권', price: 1e39, mult: 1e36, upgradeCost: 1e42 },
+            { level: 16, name: '1항하사 은하 복권', price: 1e42, mult: 1e39, upgradeCost: 1e45 },
+            { level: 17, name: '1아승기 영겁 복권', price: 1e45, mult: 1e42, upgradeCost: 1e48 },
+            { level: 18, name: '1나유타 차원 복권', price: 1e48, mult: 1e45, upgradeCost: 1e51 },
+            { level: 19, name: '1불가사의 신화 복권', price: 1e51, mult: 1e48, upgradeCost: 1e54 },
+            { level: 20, name: '100불가사의 성좌 복권', price: 1e54, mult: 1e51, upgradeCost: 1e57 },
+            { level: 21, name: '10만 불가사의 태초 복권', price: 1e57, mult: 1e54, upgradeCost: 1e60 },
+            { level: 22, name: '1무량대수 시작 복권', price: 1e60, mult: 1e57, upgradeCost: 1e62 },
+            { level: 23, name: '100무량대수 제왕 복권', price: 1e62, mult: 1e59, upgradeCost: 1e64 },
+            { level: 24, name: '1만 무량대수 초월 복권', price: 1e64, mult: 1e61, upgradeCost: 1e66 },
+            { level: 25, name: '1억 무량대수 창조주 복권', price: 1e66, mult: 1e63, upgradeCost: null }
         ];
 
         const PRIZE_POOL = [
@@ -2065,12 +2184,67 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         ];
 
         const CASINO_ROULETTE_REWARDS = [
-            { label: '💎 1,000억 잭팟', cash: 100000000000, weight: 0.5, probText: '0.5%' },
-            { label: '👑 100억 대박', cash: 10000000000, weight: 3.5, probText: '3.5%' },
-            { label: '💰 10억 당첨', cash: 1000000000, weight: 11.0, probText: '11.0%' },
-            { label: '💵 5,000만 원', cash: 50000000, weight: 25.0, probText: '25.0%' },
-            { label: '🪙 본전 회수 (1,000만 원)', cash: 10000000, weight: 25.0, probText: '25.0%' },
-            { label: '💀 꽝 (0원)', cash: 0, weight: 35.0, probText: '35.0%' }
+            { label: '💎 1,000억 초월 잭팟', probText: '0.5%', cash: 100000000000, weight: 0.5 },
+            { label: '👑 100억 다이아 잭팟', probText: '2.5%', cash: 10000000000, weight: 2.5 },
+            { label: '💰 10억 골드 당첨', probText: '12%', cash: 1000000000, weight: 12 },
+            { label: '💵 3,000만 원 보너스', probText: '30%', cash: 30000000, weight: 30 },
+            { label: '🥀 꽝 (다음 기회에)', probText: '55%', cash: 0, weight: 55 }
+        ];
+
+        const SHOP_REFRESH_MS = 30 * 60 * 1000;
+
+        const ROTATING_SHOP_POOL = [
+            {
+                id: 'mythic_grail',
+                name: '🌌 무량대수의 성배 [0.01%]',
+                desc: '전설의 초희귀 유물! 모든 복권 당첨금 +500% 영구 증가',
+                costType: 'cash',
+                cost: 1e12,
+                weight: 0.01,
+                isMythic: true
+            },
+            {
+                id: 'golden_ticket_pack',
+                name: '🎟️ 황금 대박 부적',
+                desc: '복권 당첨금 영구 +25% 보너스',
+                costType: 'cash',
+                cost: 50000000,
+                weight: 29.99
+            },
+            {
+                id: 'cookie_jar_xl',
+                name: '🍪 산타 특대 쿠키 항아리',
+                desc: '즉시 쿠키 +25개 획득',
+                costType: 'cash',
+                cost: 20000000,
+                weight: 30
+            },
+            {
+                id: 'tower_blueprint',
+                name: '📐 초고층 사옥 설계도',
+                desc: '회사 수익 영구 +35% 증가',
+                costType: 'cookies',
+                cost: 80,
+                weight: 20
+            },
+            {
+                id: 'overdrive_drill',
+                name: '⚡ 초전도 착암기',
+                desc: '막노동 일당 영구 +50% 증가',
+                costType: 'cookies',
+                cost: 50,
+                weight: 20
+            }
+        ];
+
+        const RIVAL_COMPANIES = [
+            { name: '아르카디아 무량홀딩스', level: 22, valuation: 1e68 },
+            { name: '크로노스 은하제국', level: 18, valuation: 1e56 },
+            { name: '오메가 항하사그룹', level: 15, valuation: 1e48 },
+            { name: '노바 경해인터내셔널', level: 11, valuation: 5e20 },
+            { name: '제니스 100조그룹', level: 7, valuation: 1e14 },
+            { name: '넥서스 10조테크', level: 4, valuation: 1e13 },
+            { name: '알파 2조벤처스', level: 2, valuation: 2e12 }
         ];
 
         const gameState = {
@@ -2091,6 +2265,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             currentTicket: null,
             shopItems: { coin: false, helmet: false, clover: false },
             cookieItems: { cane: false, scarf: false, sleigh: false },
+            rotatingShop: {
+                nextRefreshAt: Date.now() + SHOP_REFRESH_MS,
+                offers: [],
+                ownedPerm: {
+                    mythic_grail: false,
+                    golden_ticket_pack: false,
+                    tower_blueprint: false,
+                    overdrive_drill: false
+                }
+            },
             company: null
         };
 
@@ -2098,9 +2282,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         let scratchCanvas = null;
         let prizeCtx = null;
         let scratchCtx = null;
-        let audioCtx = null;
-        let lastScratchSoundAt = 0;
-
         let isPointerDown = false;
         let lastPoint = null;
         let pressHoldStart = 0;
@@ -2112,30 +2293,41 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         let toastTimer = null;
         let resetConfirmArmed = false;
         let resetConfirmTimer = null;
+        let audioCtx = null;
+        let lastScratchSoundAt = 0;
 
         function formatWon(amount) {
-            const n = Math.max(0, Math.floor(Number(amount) || 0));
-            return '₩' + n.toLocaleString('ko-KR');
+            const n = Math.max(0, Number(amount) || 0);
+            if (!Number.isFinite(n)) return '₩무한대';
+            if (n >= 1e8) {
+                return '₩' + formatCompactKoreanWon(n) + '원';
+            }
+            return '₩' + Math.floor(n).toLocaleString('ko-KR');
         }
 
         function formatCompactKoreanWon(amount) {
-            const n = Math.max(0, Math.floor(Number(amount) || 0));
-            if (n >= 1000000000000) {
-                const jo = Math.floor(n / 1000000000000);
-                const eok = Math.floor((n % 1000000000000) / 100000000);
-                return eok > 0 ? `${jo.toLocaleString('ko-KR')}조 ${eok.toLocaleString('ko-KR')}억` : `${jo.toLocaleString('ko-KR')}조`;
+            const n = Math.max(0, Number(amount) || 0);
+            if (!Number.isFinite(n)) return '무한대';
+            if (n < 10000) return Math.floor(n).toLocaleString('ko-KR');
+
+            for (let i = 0; i < KOREAN_BIG_UNITS.length; i++) {
+                const { unit, exp } = KOREAN_BIG_UNITS[i];
+                const base = Math.pow(10, exp);
+                if (n >= base) {
+                    const major = Math.floor(n / base + 1e-9);
+                    const remainder = n - major * base;
+                    const next = KOREAN_BIG_UNITS[i + 1];
+                    if (next && remainder > 0) {
+                        const subBase = Math.pow(10, next.exp);
+                        const minor = Math.floor(remainder / subBase + 1e-9);
+                        if (minor > 0 && major < 10000) {
+                            return `${major.toLocaleString('ko-KR')}${unit} ${minor.toLocaleString('ko-KR')}${next.unit}`;
+                        }
+                    }
+                    return `${major.toLocaleString('ko-KR')}${unit}`;
+                }
             }
-            if (n >= 100000000) {
-                const eok = Math.floor(n / 100000000);
-                const man = Math.floor((n % 100000000) / 10000);
-                return man > 0 ? `${eok.toLocaleString('ko-KR')}억 ${man.toLocaleString('ko-KR')}만` : `${eok.toLocaleString('ko-KR')}억`;
-            }
-            if (n >= 10000) {
-                const man = Math.floor(n / 10000);
-                const rest = n % 10000;
-                return rest > 0 ? `${man.toLocaleString('ko-KR')}만 ${rest.toLocaleString('ko-KR')}` : `${man.toLocaleString('ko-KR')}만`;
-            }
-            return n.toLocaleString('ko-KR');
+            return Math.floor(n).toLocaleString('ko-KR');
         }
 
         function showToast(msg) {
@@ -2162,6 +2354,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 casinoUnlocked: gameState.casinoUnlocked,
                 shopItems: { ...gameState.shopItems },
                 cookieItems: { ...gameState.cookieItems },
+                rotatingShop: {
+                    nextRefreshAt: gameState.rotatingShop.nextRefreshAt,
+                    offers: gameState.rotatingShop.offers.map((o) => ({ ...o })),
+                    ownedPerm: { ...gameState.rotatingShop.ownedPerm }
+                },
                 company: gameState.company ? { ...gameState.company } : null,
                 savedAt: Date.now()
             };
@@ -2169,9 +2366,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
         function applySaveSnapshot(p) {
             if (!p || typeof p !== 'object') throw new Error('invalid');
-            if (typeof p.balance === 'number') gameState.balance = Math.max(0, Math.floor(p.balance));
+            if (typeof p.balance === 'number') gameState.balance = Math.max(0, Number(p.balance));
             if (typeof p.cookies === 'number') gameState.cookies = Math.max(0, Math.floor(p.cookies));
-            if (typeof p.totalWon === 'number') gameState.totalWon = Math.max(0, Math.floor(p.totalWon));
+            if (typeof p.totalWon === 'number') gameState.totalWon = Math.max(0, Number(p.totalWon));
             if (typeof p.ticketNumber === 'number') gameState.ticketNumber = Math.max(1, Math.floor(p.ticketNumber));
             if (typeof p.lotteryLevel === 'number') gameState.lotteryLevel = Math.max(1, Math.min(LOTTERY_TIERS.length, Math.floor(p.lotteryLevel)));
             if (typeof p.santaLevel === 'number') gameState.santaLevel = Math.max(1, Math.min(SANTA_TIERS.length, Math.floor(p.santaLevel)));
@@ -2180,6 +2377,17 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             if (typeof p.casinoUnlocked === 'boolean') gameState.casinoUnlocked = p.casinoUnlocked;
             if (p.shopItems) gameState.shopItems = { coin: false, helmet: false, clover: false, ...p.shopItems };
             if (p.cookieItems) gameState.cookieItems = { cane: false, scarf: false, sleigh: false, ...p.cookieItems };
+            if (p.rotatingShop && typeof p.rotatingShop === 'object') {
+                gameState.rotatingShop.nextRefreshAt = Number(p.rotatingShop.nextRefreshAt) || (Date.now() + SHOP_REFRESH_MS);
+                gameState.rotatingShop.offers = Array.isArray(p.rotatingShop.offers) ? p.rotatingShop.offers : [];
+                gameState.rotatingShop.ownedPerm = {
+                    mythic_grail: false,
+                    golden_ticket_pack: false,
+                    tower_blueprint: false,
+                    overdrive_drill: false,
+                    ...(p.rotatingShop.ownedPerm || {})
+                };
+            }
             gameState.company = p.company && p.company.name ? p.company : null;
         }
 
@@ -2363,6 +2571,17 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             gameState.casinoUnlocked = false;
             gameState.shopItems = { coin: false, helmet: false, clover: false };
             gameState.cookieItems = { cane: false, scarf: false, sleigh: false };
+            gameState.rotatingShop = {
+                nextRefreshAt: Date.now() + SHOP_REFRESH_MS,
+                offers: [],
+                ownedPerm: {
+                    mythic_grail: false,
+                    golden_ticket_pack: false,
+                    tower_blueprint: false,
+                    overdrive_drill: false
+                }
+            };
+            rollRotatingShopOffers(true);
             gameState.company = null;
 
             saveState();
@@ -2377,18 +2596,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 if (!raw) return;
                 const p = JSON.parse(raw);
                 if (!p || typeof p !== 'object') return;
-                if (typeof p.balance === 'number') gameState.balance = Math.max(0, Math.floor(p.balance));
-                if (typeof p.cookies === 'number') gameState.cookies = Math.max(0, Math.floor(p.cookies));
-                if (typeof p.totalWon === 'number') gameState.totalWon = Math.max(0, Math.floor(p.totalWon));
-                if (typeof p.ticketNumber === 'number') gameState.ticketNumber = Math.max(1, Math.floor(p.ticketNumber));
-                if (typeof p.lotteryLevel === 'number') gameState.lotteryLevel = Math.max(1, Math.min(LOTTERY_TIERS.length, Math.floor(p.lotteryLevel)));
-                if (typeof p.santaLevel === 'number') gameState.santaLevel = Math.max(1, Math.min(SANTA_TIERS.length, Math.floor(p.santaLevel)));
-                if (typeof p.workLevel === 'number') gameState.workLevel = Math.max(1, Math.min(WORK_TIERS.length, Math.floor(p.workLevel)));
-                if (typeof p.workCount === 'number') gameState.workCount = Math.max(0, Math.floor(p.workCount));
-                if (typeof p.casinoUnlocked === 'boolean') gameState.casinoUnlocked = p.casinoUnlocked;
-                if (p.shopItems) gameState.shopItems = { ...gameState.shopItems, ...p.shopItems };
-                if (p.cookieItems) gameState.cookieItems = { ...gameState.cookieItems, ...p.cookieItems };
-                if (p.company && p.company.name) gameState.company = p.company;
+                applySaveSnapshot(p);
             } catch {
                 // 무시
             }
@@ -2414,6 +2622,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             if (gameState.shopItems.clover) m += 0.1;
             if (gameState.cookieItems.cane) m += 0.15;
             if (gameState.cookieItems.sleigh) m += 0.5;
+            if (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.golden_ticket_pack) m += 0.25;
+            if (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.mythic_grail) m += 5.0;
             return m;
         }
 
@@ -2423,7 +2633,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             // 1조 원 사옥 설립/강화 비용에 걸맞게 기본 500억 원 + 레벨당 1,500억 원씩 폭발적 수익 증가
             const base = 50000000000 + (lvl - 1) * 150000000000;
             const scarfMult = gameState.cookieItems.scarf ? 1.3 : 1;
-            return Math.floor(base * scarfMult);
+            const bpMult = (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.tower_blueprint) ? 1.35 : 1;
+            return Math.floor(base * scarfMult * bpMult);
         }
 
         function getCompanyTickIntervalMs() {
@@ -2437,7 +2648,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         function getWorkReward() {
             const wTier = getCurrentWorkTier();
             const helmetMult = gameState.shopItems.helmet ? 1.1 : 1;
-            return Math.floor(wTier.reward * helmetMult);
+            const drillMult = (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.overdrive_drill) ? 1.5 : 1;
+            return Math.floor(wTier.reward * helmetMult * drillMult);
         }
 
         function getWorkDurationMs() {
@@ -3428,126 +3640,226 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             companyTickTimer = setInterval(() => {
                 if (gameState.company) {
                     gameState.company.pendingRevenue = (Number(gameState.company.pendingRevenue) || 0) + getCompanyTickIncome();
-                    updateUI();
                 }
+                checkRotatingShopTimer();
+                updateUI();
             }, intervalMs);
         }
 
-        function buyShopItem(key) {
-            const prices = { coin: 10000, helmet: 15000, clover: 100000 };
-            if (gameState.shopItems[key]) return;
-            const cost = prices[key];
-            if (gameState.balance < cost) {
-                showToast(`잔액이 부족합니다 (${formatWon(cost)})`);
-                return;
+        function rollRotatingShopOffers(resetTimer = true) {
+            const offers = [];
+            for (let i = 0; i < 3; i++) {
+                const picked = pickWeightedPrize(ROTATING_SHOP_POOL);
+                offers.push({
+                    slot: i,
+                    id: picked.id,
+                    name: picked.name,
+                    desc: picked.desc,
+                    costType: picked.costType,
+                    cost: picked.cost,
+                    isMythic: Boolean(picked.isMythic),
+                    soldOut: false
+                });
             }
-            gameState.balance -= cost;
-            gameState.shopItems[key] = true;
-            saveState();
-            updateUI();
-            showToast('🛍️ 아이템 구매 완료!');
+            gameState.rotatingShop.offers = offers;
+            if (resetTimer) {
+                gameState.rotatingShop.nextRefreshAt = Date.now() + SHOP_REFRESH_MS;
+            }
+            if (offers.some((o) => o.isMythic)) {
+                showToast('🌌 [0.01% 기적] 상점에 무량대수의 성배가 입고되었습니다!!');
+            }
         }
 
-        function unlockSecretCasino() {
-            const input = document.getElementById('casinoPasswordInput');
-            const pw = (input ? input.value : '').trim();
-            if (pw !== CASINO_SECRET_PW) {
-                showToast('❌ 비밀번호 0721이 일치하지 않습니다.');
-                return;
-            }
-            gameState.casinoUnlocked = true;
-            if (input) input.value = '';
-            saveState();
-            updateUI();
-            showToast('🕶️ 지하 비밀 카지노 입장!');
-        }
-
-        function spinSecretCasinoRoulette() {
-            if (!gameState.casinoUnlocked || gameState.isCasinoSpinning) return;
-            if (gameState.balance < CASINO_ROULETTE_COST) {
-                showToast('1,000만 원이 부족합니다.');
-                return;
-            }
-            gameState.balance -= CASINO_ROULETTE_COST;
-            gameState.isCasinoSpinning = true;
-            updateUI();
-
-            setTimeout(() => {
-                const out = pickWeightedPrize(CASINO_ROULETTE_REWARDS);
-                if (out.cash > 0) {
-                    gameState.balance += out.cash;
-                    gameState.totalWon += out.cash;
-                }
-                const tag = document.getElementById('casinoResultTag');
-                if (tag) tag.textContent = out.label;
-                gameState.isCasinoSpinning = false;
+        function checkRotatingShopTimer() {
+            if (!gameState.rotatingShop) return;
+            if (!Array.isArray(gameState.rotatingShop.offers) || gameState.rotatingShop.offers.length === 0) {
+                rollRotatingShopOffers(true);
                 saveState();
-                updateUI();
-                showToast(`🎰 결과: ${out.label}`);
-            }, 600);
-        }
-
-        function unlockAdminPanel() {
-            const input = document.getElementById('adminPasswordInput');
-            const pw = (input ? input.value : '').trim();
-            const hint = document.getElementById('adminHintText');
-            if (pw !== ADMIN_SECRET_PW) {
-                if (hint) hint.textContent = '비밀번호가 일치하지 않습니다.';
-                showToast('❌ 관리자 비밀번호 오류');
                 return;
             }
-            gameState.adminUnlocked = true;
-            if (input) input.value = '';
-            if (hint) hint.textContent = '관리자 권한이 활성화되었습니다.';
-            updateUI();
-            showToast('🛡️ 관리자 모드 활성화!');
-        }
-
-        function adminGrantMoney(amt) {
-            gameState.balance += amt;
-            saveState();
-            updateUI();
-            showToast(`🛡️ +${formatCompactKoreanWon(amt)}원 지급 완료!`);
-        }
-
-        function adminGrantCookies(cnt) {
-            gameState.cookies += cnt;
-            saveState();
-            updateUI();
-            showToast(`🍪 쿠키 +${cnt}개 지급 완료!`);
-        }
-
-        function adminMaxTierAndCasino() {
-            gameState.lotteryLevel = LOTTERY_TIERS.length;
-            gameState.casinoUnlocked = true;
-            saveState();
-            updateUI();
-            createNewTicket();
-            showToast('🛡️ 최고등급 복권 + 비밀 카지노 개방!');
-        }
-
-        function adminResetBalance() {
-            gameState.balance = 0;
-            saveState();
-            updateUI();
-            showToast('🛡️ 잔액을 0원으로 설정했습니다.');
-        }
-
-        function copyFullHtmlCode() {
-            const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-            const area = document.getElementById('fullHtmlCodeArea');
-            if (area) area.value = fullHtml;
-
-            try {
-                if (area) {
-                    area.focus();
-                    area.select();
-                    document.execCommand('copy');
-                }
-                showToast('📋 전체 HTML 코드가 복사되었습니다!');
-            } catch {
-                showToast('📋 아래 칸에 전체 코드가 표시되었습니다. 길게 눌러 복사해 주세요.');
+            if (Date.now() >= gameState.rotatingShop.nextRefreshAt) {
+                rollRotatingShopOffers(true);
+                saveState();
+                showToast('🏪 30분이 지나 만물상점 상품이 새로고침되었습니다!');
             }
+        }
+
+        function manualRerollShop() {
+            if (gameState.cookies < 30) {
+                showToast('상점 즉시 새로고침에는 쿠키 30개가 필요합니다!');
+                return;
+            }
+            gameState.cookies -= 30;
+            rollRotatingShopOffers(true);
+            saveState();
+            updateUI();
+            showToast('🔄 쿠키 30개를 사용해 상점을 새로고침했습니다!');
+        }
+
+        function buyRotatingShopOffer(slotIdx) {
+            const offer = gameState.rotatingShop.offers[slotIdx];
+            if (!offer || offer.soldOut) return;
+
+            if (offer.costType === 'cash') {
+                if (gameState.balance < offer.cost) {
+                    showToast(`잔액이 부족합니다 (${formatWon(offer.cost)})`);
+                    return;
+                }
+                gameState.balance -= offer.cost;
+            } else {
+                if (gameState.cookies < offer.cost) {
+                    showToast(`쿠키가 ${offer.cost}개 필요합니다.`);
+                    return;
+                }
+                gameState.cookies -= offer.cost;
+            }
+
+            if (offer.id === 'cookie_jar_xl') {
+                gameState.cookies += 25;
+            } else {
+                gameState.rotatingShop.ownedPerm[offer.id] = true;
+            }
+            offer.soldOut = true;
+            saveState();
+            updateUI();
+            showToast(`🛍️ [${offer.name}] 구매 완료!`);
+        }
+
+        function renderRotatingShop() {
+            const grid = document.getElementById('rotatingShopGrid');
+            const badge = document.getElementById('rotatingShopTimerBadge');
+            const relicEl = document.getElementById('mythicRelicStatus');
+            if (!grid) return;
+
+            const remMs = Math.max(0, (gameState.rotatingShop.nextRefreshAt || Date.now()) - Date.now());
+            const totalSec = Math.floor(remMs / 1000);
+            const mm = String(Math.floor(totalSec / 60)).padStart(2, '0');
+            const ss = String(totalSec % 60).padStart(2, '0');
+            if (badge) badge.textContent = `갱신까지 ${mm}:${ss}`;
+
+            if (relicEl) {
+                relicEl.textContent = gameState.rotatingShop.ownedPerm.mythic_grail
+                    ? '🌌 [무량대수의 성배] 보유 중! (당첨금 +500%)'
+                    : '✨ 0.01% 초희귀 유물 미보유';
+            }
+
+            grid.textContent = '';
+            gameState.rotatingShop.offers.forEach((offer, idx) => {
+                const alreadyOwned = offer.id !== 'cookie_jar_xl' && Boolean(gameState.rotatingShop.ownedPerm[offer.id]);
+                const card = document.createElement('div');
+                card.className = 'shop-item';
+                if (offer.isMythic) {
+                    card.style.background = 'linear-gradient(135deg, #fefce8 0%, #fae8ff 100%)';
+                    card.style.border = '2px solid #c026d3';
+                }
+
+                const top = document.createElement('div');
+                const title = document.createElement('div');
+                title.className = 'shop-item-name';
+                title.textContent = offer.name;
+
+                const desc = document.createElement('div');
+                desc.className = 'shop-item-desc';
+                desc.textContent = offer.desc;
+
+                top.appendChild(title);
+                top.appendChild(desc);
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = offer.isMythic ? 'game-btn btn-primary' : 'game-btn btn-secondary';
+
+                const priceLabel = offer.costType === 'cash'
+                    ? `${formatCompactKoreanWon(offer.cost)}원`
+                    : `🍪 ${offer.cost}개`;
+
+                if (offer.soldOut || alreadyOwned) {
+                    btn.textContent = alreadyOwned ? '보유 완료' : '품절';
+                    btn.disabled = true;
+                } else {
+                    btn.textContent = `구매 (${priceLabel})`;
+                    btn.disabled = offer.costType === 'cash'
+                        ? gameState.balance < offer.cost
+                        : gameState.cookies < offer.cost;
+                    btn.addEventListener('click', () => buyRotatingShopOffer(idx));
+                }
+
+                card.appendChild(top);
+                card.appendChild(btn);
+                grid.appendChild(card);
+            });
+        }
+
+        function renderCompanyRanking() {
+            const listEl = document.getElementById('companyRankingList');
+            const badgeEl = document.getElementById('myCompanyRankBadge');
+            if (!listEl) return;
+
+            const entries = [];
+
+            // 실시간 클라우드에 등록된 실제 유저들의 회사 목록 합산
+            liveCloudCompanies.forEach((c) => {
+                if (currentUserId && c.userId === currentUserId) return;
+                entries.push({
+                    name: c.companyName || '무명 대기업',
+                    level: Number(c.level) || 1,
+                    valuation: Number(c.valuation) || 0,
+                    isPlayer: false
+                });
+            });
+
+            if (gameState.company) {
+                const playerVal = getCompanyValuation() + gameState.balance;
+                entries.push({
+                    name: `${gameState.company.name} (내 회사)`,
+                    level: gameState.company.level || 1,
+                    valuation: playerVal,
+                    isPlayer: true
+                });
+            }
+
+            entries.sort((a, b) => b.valuation - a.valuation);
+
+            if (badgeEl) {
+                if (!cloudReady) {
+                    badgeEl.textContent = '실시간 서버 연결 중...';
+                    badgeEl.classList.remove('built');
+                } else if (gameState.company) {
+                    const myIdx = entries.findIndex((e) => e.isPlayer);
+                    badgeEl.textContent = `내 회사 ${myIdx + 1}위 / 실제 유저 ${entries.length}개사`;
+                    badgeEl.classList.add('built');
+                } else {
+                    badgeEl.textContent = `실시간 참여 ${entries.length}개사 (내 회사 미설립)`;
+                    badgeEl.classList.remove('built');
+                }
+            }
+
+            listEl.textContent = '';
+            if (entries.length === 0) {
+                const empty = document.createElement('div');
+                empty.style.cssText = 'padding:14px;border-radius:14px;background:#f8fafc;border:1px dashed #cbd5e1;font-size:12.5px;font-weight:700;color:#64748b;text-align:center;';
+                empty.textContent = '아직 등록된 유저 회사가 없습니다. 1조 원을 모아 최초의 1위 기업을 설립해 보세요!';
+                listEl.appendChild(empty);
+                return;
+            }
+
+            entries.slice(0, 30).forEach((item, idx) => {
+                const rank = idx + 1;
+                const medal = rank === 1 ? '🥇' : rank === 2 ? '🥈' : rank === 3 ? '🥉' : `${rank}위`;
+                const row = document.createElement('div');
+                row.style.cssText = `padding:10px 12px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:800;background:${item.isPlayer ? '#ecfdf5' : '#f8fafc'};border:1.5px solid ${item.isPlayer ? '#10b981' : '#e2e8f0'};color:${item.isPlayer ? '#065f46' : '#0f172a'};`;
+
+                const left = document.createElement('span');
+                left.textContent = `${medal} ${item.name} (Lv.${item.level})`;
+
+                const right = document.createElement('span');
+                right.style.color = item.isPlayer ? '#047857' : '#4f46e5';
+                right.textContent = `${formatCompactKoreanWon(item.valuation)}원`;
+
+                row.appendChild(left);
+                row.appendChild(right);
+                listEl.appendChild(row);
+            });
         }
 
         function renderCasinoOddsList() {
@@ -3555,26 +3867,46 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             if (!el) return;
             el.textContent = '';
             CASINO_ROULETTE_REWARDS.forEach((r) => {
-                const row = document.createElement('div');
-                row.className = 'roulette-odds-item';
+                const item = document.createElement('div');
+                item.className = 'roulette-odds-item';
                 const strong = document.createElement('strong');
                 strong.textContent = r.label;
                 const span = document.createElement('span');
                 span.textContent = r.probText;
-                row.appendChild(strong);
-                row.appendChild(span);
-                el.appendChild(row);
+                item.appendChild(strong);
+                item.appendChild(span);
+                el.appendChild(item);
             });
         }
 
         function renderAchievements() {
             const box = document.getElementById('achievementsBox');
             if (!box) return;
+            const hasCookieShopItem = Boolean(
+                gameState.cookieItems && (gameState.cookieItems.cane || gameState.cookieItems.scarf || gameState.cookieItems.sleigh)
+            );
+            const hasGeneralShopItem = Boolean(
+                gameState.shopItems && (gameState.shopItems.coin || gameState.shopItems.helmet || gameState.shopItems.clover)
+            );
+            const companyLevel = gameState.company ? Number(gameState.company.level) || 1 : 0;
+
             const list = [
-                { label: '첫 막노동 출근', done: gameState.workCount >= 1 },
-                { label: '복권 강화 달성', done: gameState.lotteryLevel >= 2 },
-                { label: '쿠키 상점 아이템 보유', done: Boolean(gameState.cookieItems.cane || gameState.cookieItems.scarf || gameState.cookieItems.sleigh) },
-                { label: '1조 회사 설립', done: Boolean(gameState.company) }
+                { label: '첫 막노동 출근 (1회)', done: gameState.workCount >= 1 },
+                { label: '성실한 현장 인부 (10회)', done: gameState.workCount >= 10 },
+                { label: '건설 대기업 회장 (노가다 Lv.6)', done: gameState.workLevel >= 6 },
+                { label: '복권 강화 입문 (Lv.2)', done: gameState.lotteryLevel >= 2 },
+                { label: '조 단위 복권 부자 (Lv.6)', done: gameState.lotteryLevel >= 6 },
+                { label: '아승기 초월자 (Lv.17)', done: gameState.lotteryLevel >= 17 },
+                { label: '무량대수 창조주 (Lv.22)', done: gameState.lotteryLevel >= 22 },
+                { label: '누적 당첨 10억 원 돌파', done: gameState.totalWon >= 1000000000 },
+                { label: '누적 당첨 1조 원 돌파', done: gameState.totalWon >= 1000000000000 },
+                { label: '쿠키 100개 수집', done: gameState.cookies >= 100 },
+                { label: '산타 쿠키 상점 아이템 보유', done: hasCookieShopItem },
+                { label: '만물상점 장비 보유', done: hasGeneralShopItem },
+                { label: '0.01% 무량대수의 성배 획득', done: Boolean(gameState.rotatingShop && gameState.rotatingShop.ownedPerm && gameState.rotatingShop.ownedPerm.mythic_grail) },
+                { label: '1조 원 회사 설립', done: Boolean(gameState.company) },
+                { label: '랜드마크 사옥 Lv.5 달성', done: companyLevel >= 5 },
+                { label: '지하 비밀 카지노 입장', done: Boolean(gameState.casinoUnlocked) }
             ];
             box.textContent = '';
             list.forEach((a) => {
@@ -3614,7 +3946,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             if (upgBtnLabel && upgBtn) {
                 if (tier.upgradeCost) {
                     const nextTier = LOTTERY_TIERS[gameState.lotteryLevel];
-                    upgBtnLabel.textContent = `더 비싼 복권으로 강화 (${formatWon(tier.upgradeCost)} · 상금 ${nextTier.mult}배)`;
+                    upgBtnLabel.textContent = `다음 복권(${nextTier.name}) 강화 · 비용 ${formatWon(tier.upgradeCost)} (업글 후 복권가 ${formatWon(nextTier.price)} · 상금 ${nextTier.mult}배)`;
                     upgBtn.disabled = gameState.balance < tier.upgradeCost;
                 } else {
                     upgBtnLabel.textContent = '최고 등급 복권 달성 완료';
@@ -3776,9 +4108,131 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             }
             if (adminBox) adminBox.style.display = gameState.adminUnlocked ? '' : 'none';
 
-            renderCasinoOddsList();
+            renderRotatingShop();
+            renderCompanyRanking();
             renderAchievements();
             renderCustomSaveSlots();
+        }
+
+        function buyShopItem(key) {
+            const prices = { coin: 10000, helmet: 15000, clover: 100000 };
+            const names = { coin: '순금 스크래치 코인', helmet: '특급 안전모', clover: '황금 네잎클로버' };
+            if (gameState.shopItems[key]) {
+                showToast('이미 보유 중인 아이템입니다.');
+                return;
+            }
+            const cost = prices[key];
+            if (gameState.balance < cost) {
+                showToast(`잔액이 부족합니다 (${formatWon(cost)})`);
+                return;
+            }
+            gameState.balance -= cost;
+            gameState.shopItems[key] = true;
+            saveState();
+            updateUI();
+            showToast(`🛍️ "${names[key]}" 구매 완료!`);
+        }
+
+        function unlockSecretCasino() {
+            const input = document.getElementById('casinoPasswordInput');
+            const pw = (input ? input.value : '').trim();
+            if (pw !== CASINO_SECRET_PW) {
+                showToast('❌ 비밀번호가 올바르지 않습니다.');
+                return;
+            }
+            gameState.casinoUnlocked = true;
+            if (input) input.value = '';
+            renderCasinoOddsList();
+            saveState();
+            updateUI();
+            showToast('🎰 지하 비밀 카지노가 개방되었습니다!');
+        }
+
+        function spinSecretCasinoRoulette() {
+            if (!gameState.casinoUnlocked) return;
+            if (gameState.balance < CASINO_ROULETTE_COST) {
+                showToast(`카지노 1회 비용(${formatWon(CASINO_ROULETTE_COST)})이 부족합니다.`);
+                return;
+            }
+            gameState.balance -= CASINO_ROULETTE_COST;
+            const picked = pickWeightedPrize(CASINO_ROULETTE_REWARDS);
+            if (picked.cash > 0) {
+                gameState.balance += picked.cash;
+                gameState.totalWon += picked.cash;
+            }
+            const tag = document.getElementById('casinoResultTag');
+            if (tag) tag.textContent = `${picked.label} (+${formatCompactKoreanWon(picked.cash)}원)`;
+            playBulkRevealSound(picked.cash > 0, picked.cash >= 10000000000);
+            saveState();
+            updateUI();
+            showToast(`🎰 결과: ${picked.label} (+${formatWon(picked.cash)})`);
+        }
+
+        function unlockAdminPanel() {
+            const input = document.getElementById('adminPasswordInput');
+            const pw = (input ? input.value : '').trim();
+            if (pw !== ADMIN_SECRET_PW) {
+                showToast('❌ 관리자 비밀번호가 일치하지 않습니다.');
+                return;
+            }
+            gameState.adminUnlocked = true;
+            if (input) input.value = '';
+            updateUI();
+            showToast('🛡️ 관리자 패널이 활성화되었습니다.');
+        }
+
+        function adminGrantMoney(amount) {
+            if (!gameState.adminUnlocked) return;
+            gameState.balance += amount;
+            saveState();
+            updateUI();
+            showToast(`🛡️ +${formatWon(amount)} 지급 완료`);
+        }
+
+        function adminGrantCookies(count) {
+            if (!gameState.adminUnlocked) return;
+            gameState.cookies += count;
+            saveState();
+            updateUI();
+            showToast(`🛡️ +쿠키 ${count}개 지급 완료`);
+        }
+
+        function adminMaxTierAndCasino() {
+            if (!gameState.adminUnlocked) return;
+            gameState.lotteryLevel = LOTTERY_TIERS.length;
+            gameState.santaLevel = SANTA_TIERS.length;
+            gameState.workLevel = WORK_TIERS.length;
+            gameState.casinoUnlocked = true;
+            renderCasinoOddsList();
+            saveState();
+            createNewTicket();
+            updateUI();
+            showToast('🛡️ 최고 등급 + 비밀 카지노 개방 완료');
+        }
+
+        function adminResetBalance() {
+            if (!gameState.adminUnlocked) return;
+            gameState.balance = 0;
+            saveState();
+            updateUI();
+            showToast('🛡️ 잔액을 0원으로 설정했습니다.');
+        }
+
+        function copyFullHtmlCode() {
+            if (!gameState.adminUnlocked) return;
+            const area = document.getElementById('fullHtmlCodeArea');
+            const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            if (area) {
+                area.value = fullHtml;
+                area.focus();
+                area.select();
+                try {
+                    document.execCommand('copy');
+                } catch {
+                    // 무시
+                }
+            }
+            showToast('📋 전체 HTML 코드가 복사되었습니다!');
         }
 
         function bindEvents() {
@@ -3831,19 +4285,329 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 if (!gameState.currentTicket) return;
                 resizeCanvases();
                 drawPrizeBoard();
-                if (!gameState.revealed) resetScratchFoil();
+                if (gameState.revealed) {
+                    if (scratchCtx && scratchCanvas) {
+                        scratchCtx.save();
+                        scratchCtx.setTransform(1, 0, 0, 1, 0, 0);
+                        scratchCtx.globalCompositeOperation = 'destination-out';
+                        scratchCtx.clearRect(0, 0, scratchCanvas.width, scratchCanvas.height);
+                        scratchCtx.restore();
+                    }
+                } else {
+                    resetScratchFoil();
+                }
             });
+        }
+
+        let cloudReady = false;
+        let currentUserId = null;
+        window.currentUserId = null;
+        let liveCloudCompanies = [];
+        let liveCloudNotice = null;
+        let isNoticePanelOpen = false;
+        let lastRankingPushAt = 0;
+        let showClearedAchievementsOnly = false;
+
+        function toggleClearedAchievementsOnly() {
+            showClearedAchievementsOnly = !showClearedAchievementsOnly;
+            renderAchievements();
+        }
+        function renderAchievements() {
+            const box = document.getElementById('achievementsBox');
+            const progressBadge = document.getElementById('achievementProgressBadge');
+            const toggleLabel = document.getElementById('toggleClearedAchievementsLabel');
+            if (!box) return;
+            const hasCookieShopItem = Boolean(
+                gameState.cookieItems && (gameState.cookieItems.cane || gameState.cookieItems.scarf || gameState.cookieItems.sleigh)
+            );
+            const hasGeneralShopItem = Boolean(
+                gameState.shopItems && (gameState.shopItems.coin || gameState.shopItems.helmet || gameState.shopItems.clover)
+            );
+            const companyLevel = gameState.company ? Number(gameState.company.level) || 1 : 0;
+
+            const list = [
+                { label: '첫 막노동 출근 (1회)', done: gameState.workCount >= 1 },
+                { label: '성실한 현장 인부 (10회)', done: gameState.workCount >= 10 },
+                { label: '건설 대기업 회장 (노가다 Lv.6)', done: gameState.workLevel >= 6 },
+                { label: '복권 강화 입문 (Lv.2)', done: gameState.lotteryLevel >= 2 },
+                { label: '조 단위 복권 부자 (Lv.6)', done: gameState.lotteryLevel >= 6 },
+                { label: '아승기 초월자 (Lv.17)', done: gameState.lotteryLevel >= 17 },
+                { label: '무량대수 창조주 (Lv.22)', done: gameState.lotteryLevel >= 22 },
+                { label: '누적 당첨 10억 원 돌파', done: gameState.totalWon >= 1000000000 },
+                { label: '누적 당첨 1조 원 돌파', done: gameState.totalWon >= 1000000000000 },
+                { label: '쿠키 100개 수집', done: gameState.cookies >= 100 },
+                { label: '산타 쿠키 상점 아이템 보유', done: hasCookieShopItem },
+                { label: '만물상점 장비 보유', done: hasGeneralShopItem },
+                { label: '0.01% 무량대수의 성배 획득', done: Boolean(gameState.rotatingShop && gameState.rotatingShop.ownedPerm && gameState.rotatingShop.ownedPerm.mythic_grail) },
+                { label: '1조 원 회사 설립', done: Boolean(gameState.company) },
+                { label: '랜드마크 사옥 Lv.5 달성', done: companyLevel >= 5 },
+                { label: '지하 비밀 카지노 입장', done: Boolean(gameState.casinoUnlocked) }
+            ];
+
+            const doneCount = list.filter((a) => a.done).length;
+            if (progressBadge) {
+                progressBadge.textContent = `달성 업적 ${doneCount}/${list.length}`;
+                progressBadge.classList.toggle('built', doneCount > 0);
+            }
+            if (toggleLabel) {
+                toggleLabel.textContent = showClearedAchievementsOnly ? '전체 업적 보기' : `클리어한 업적만 보기 (${doneCount})`;
+            }
+
+            const visibleList = showClearedAchievementsOnly ? list.filter((a) => a.done) : list;
+            box.textContent = '';
+
+            if (visibleList.length === 0) {
+                const empty = document.createElement('span');
+                empty.style.cssText = 'font-size:11.5px;color:#64748b;font-weight:700;';
+                empty.textContent = '아직 클리어한 업적이 없습니다.';
+                box.appendChild(empty);
+                return;
+            }
+
+            visibleList.forEach((a) => {
+                const chip = document.createElement('span');
+                chip.className = `achieve-chip ${a.done ? 'done' : ''}`;
+                chip.textContent = `${a.done ? '✅' : '🔒'} ${a.label}`;
+                box.appendChild(chip);
+            });
+        }
+
+        function toggleAdminNoticePanel() {
+            isNoticePanelOpen = !isNoticePanelOpen;
+            renderAdminNotice();
+        }
+
+        function renderAdminNotice() {
+            const banner = document.getElementById('adminNoticeBanner');
+            const bodyEl = document.getElementById('adminNoticeBody');
+            const dateEl = document.getElementById('adminNoticeDate');
+            const btnLabel = document.getElementById('toggleNoticeBtnLabel');
+            const newDot = document.getElementById('noticeNewDot');
+            const inputEl = document.getElementById('adminNoticeInput');
+            if (!banner || !bodyEl) return;
+
+            let localNotice = null;
+            try {
+                const raw = window.localStorage.getItem(NOTICE_STORAGE_KEY);
+                if (raw) localNotice = JSON.parse(raw);
+            } catch {
+                localNotice = null;
+            }
+
+            const activeNotice = liveCloudNotice || localNotice;
+            const hasNotice = Boolean(activeNotice && activeNotice.text && String(activeNotice.text).trim().length > 0);
+            if (newDot) newDot.style.display = hasNotice && !isNoticePanelOpen ? 'inline-block' : 'none';
+            if (btnLabel) {
+                btnLabel.textContent = isNoticePanelOpen
+                    ? '공지사항 닫기'
+                    : (hasNotice ? '📢 공지사항 보기' : '공지사항 (없음)');
+            }
+
+            if (isNoticePanelOpen) {
+                banner.style.display = '';
+                if (hasNotice) {
+                    bodyEl.textContent = activeNotice.text;
+                    if (dateEl) dateEl.textContent = activeNotice.updatedAt || '';
+                    if (inputEl && !inputEl.value) inputEl.value = activeNotice.text;
+                } else {
+                    bodyEl.textContent = '현재 등록된 공지사항이 없습니다.';
+                    if (dateEl) dateEl.textContent = '';
+                }
+            } else {
+                banner.style.display = 'none';
+            }
+        }
+
+        async function publishAdminNotice() {
+            if (!gameState.adminUnlocked) {
+                showToast('관리자 인증 후 이용할 수 있습니다.');
+                return;
+            }
+            const inputEl = document.getElementById('adminNoticeInput');
+            const text = (inputEl ? inputEl.value : '').trim();
+            if (!text) {
+                showToast('게시할 공지사항 내용을 입력해 주세요!');
+                return;
+            }
+            const now = new Date();
+            const stamp = `${now.getMonth() + 1}/${now.getDate()} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')} 실시간 공지`;
+            const payload = { text, updatedAt: stamp, updatedMs: Date.now() };
+            liveCloudNotice = payload;
+            try {
+                window.localStorage.setItem(NOTICE_STORAGE_KEY, JSON.stringify(payload));
+            } catch {
+                // 무시
+            }
+            if (typeof window.syncCloudNotice === 'function') {
+                await window.syncCloudNotice(payload);
+            }
+            isNoticePanelOpen = true;
+            renderAdminNotice();
+            showToast('📢 모든 접속 유저 화면에 공지사항이 게시되었습니다!');
+        }
+
+        async function clearAdminNotice() {
+            if (!gameState.adminUnlocked) {
+                showToast('관리자 인증 후 이용할 수 있습니다.');
+                return;
+            }
+            liveCloudNotice = null;
+            try {
+                window.localStorage.removeItem(NOTICE_STORAGE_KEY);
+            } catch {
+                // 무시
+            }
+            const inputEl = document.getElementById('adminNoticeInput');
+            if (inputEl) inputEl.value = '';
+            if (typeof window.syncCloudNotice === 'function') {
+                await window.syncCloudNotice(null);
+            }
+            renderAdminNotice();
+            showToast('🗑️ 전체 공지사항이 내려졌습니다.');
         }
 
         function initApp() {
             loadState();
+            renderAdminNotice();
+            checkRotatingShopTimer();
             bindEvents();
             createNewTicket();
             startCompanyTickLoop();
+            setInterval(() => {
+                checkRotatingShopTimer();
+                renderRotatingShop();
+                if (typeof window.pushMyCompanyRanking === 'function') {
+                    window.pushMyCompanyRanking(false);
+                }
+            }, 1000);
             updateUI();
         }
 
         window.addEventListener('DOMContentLoaded', initApp);
     </script>
 
-</body></html>
+    <!-- 실시간 유저 랭킹 & 공용 공지사항 동기화 모듈 -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, setDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        async function setupLiveMultiplayerSync() {
+            try {
+                if (typeof __firebase_config === 'undefined') return;
+                const firebaseConfig = JSON.parse(__firebase_config);
+                const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+
+                const app = initializeApp(firebaseConfig);
+                const auth = getAuth(app);
+                const db = getFirestore(app);
+
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                const user = auth.currentUser;
+                if (!user) return;
+                window.currentUserId = user.uid;
+                currentUserId = user.uid;
+                cloudReady = true;
+
+                const rankingsCol = collection(db, 'artifacts', appId, 'public', 'data', 'company_rankings');
+                const noticeDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'global_notices', 'active_banner');
+
+                // 실시간 전체 유저 회사 랭킹 구독
+                onSnapshot(
+                    rankingsCol,
+                    (snapshot) => {
+                        const list = [];
+                        snapshot.forEach((docSnap) => {
+                            const data = docSnap.data();
+                            if (data && data.companyName) {
+                                list.push({
+                                    userId: docSnap.id,
+                                    companyName: data.companyName,
+                                    level: Number(data.level) || 1,
+                                    valuation: Number(data.valuation) || 0
+                                });
+                            }
+                        });
+                        liveCloudCompanies = list;
+                        renderCompanyRanking();
+                    },
+                    (err) => {
+                        console.error('랭킹 구독 오류:', err);
+                    }
+                );
+
+                // 실시간 공용 공지사항 구독
+                onSnapshot(
+                    noticeDocRef,
+                    (docSnap) => {
+                        if (docSnap.exists()) {
+                            liveCloudNotice = docSnap.data();
+                        } else {
+                            liveCloudNotice = null;
+                        }
+                        renderAdminNotice();
+                    },
+                    (err) => {
+                        console.error('공지사항 구독 오류:', err);
+                    }
+                );
+
+                // 내 회사 가치 서버에 동기화하는 함수 등록
+                window.pushMyCompanyRanking = async (force = false) => {
+                    const uid = window.currentUserId || currentUserId;
+                    if (!cloudReady || !uid) return;
+                    const now = Date.now();
+                    if (!force && now - lastRankingPushAt < 4000) return;
+                    lastRankingPushAt = now;
+
+                    const myDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'company_rankings', uid);
+                    try {
+                        if (gameState.company && gameState.company.name) {
+                            const totalVal = getCompanyValuation() + (Number(gameState.balance) || 0);
+                            await setDoc(myDocRef, {
+                                userId: uid,
+                                companyName: gameState.company.name,
+                                level: Number(gameState.company.level) || 1,
+                                valuation: totalVal,
+                                updatedAt: now
+                            });
+                        } else {
+                            await deleteDoc(myDocRef);
+                        }
+                    } catch (e) {
+                        console.error('랭킹 업로드 오류:', e);
+                    }
+                };
+
+                // 관리자 공지사항 서버 동기화 함수 등록
+                window.syncCloudNotice = async (payload) => {
+                    const uid = window.currentUserId || currentUserId;
+                    if (!cloudReady || !uid) return;
+                    try {
+                        if (payload) {
+                            await setDoc(noticeDocRef, payload);
+                        } else {
+                            await deleteDoc(noticeDocRef);
+                        }
+                    } catch (e) {
+                        console.error('공지사항 저장 오류:', e);
+                    }
+                };
+
+                // 초기 접속 시 즉시 1회 동기화
+                await window.pushMyCompanyRanking(true);
+                renderCompanyRanking();
+            } catch (err) {
+                console.error('실시간 멀티플레이 초기화 실패:', err);
+            }
+        }
+
+        setupLiveMultiplayerSync();
+    </script>
+
+<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797419895813" name="I0_1797419895813" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.ko.RTUH1ZiyuXI.O%2Fd%3D1%2Frs%3DAHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg%2Fm%3D__features__#id=I0_1797419895813&amp;_gfid=I0_1797419895813&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=53249399" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
