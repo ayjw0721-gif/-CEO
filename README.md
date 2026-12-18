@@ -3,7 +3,7 @@
         window.__firebase_config = firebaseConfig;
         window.__initial_auth_token = initialAuthToken;
         window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC00ODkifSwiZXhwIjoxNzk3NjAwNjEyLCJpYXQiOjE3OTc1OTcwMTIsImFsZyI6IlJTMjU2In0.QzZhh2SKegnx43ell8JrGF-w9c1eXbzwAsxYEbxMfTGAcpZrrPcNK6KYq1nCGAsavKDVwg177m3YMye9Ie00zuyh-KCBASsnU89i4esyQ5_xWz_0AsPk2zOsCgk4W1t4kduGt4CCD8d-GKy8xPj-yJlT5dIRYDlOAmHzpjOxIy30aFvmMusG_h9aj5Akl9V_LAk2usz3BUAjMn1htZxdeBNHDrsV4tIODRWN0lLeUgTTFIQ2bzVhHbYiHgZ2yVCIvnyd1HjAqcK_LcjOc-PwgjmdVyDyJqGel17ZRkT9X-pIHf0fuib9bTgNWRJyET--n1-k2O8WSybDS0mv9E631w","c_760a28704882b0b1_index.html-489")</script><script data-bard-client-injected="true">
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC0xOTQifSwiZXhwIjoxNzk3NjAxMTYyLCJpYXQiOjE3OTc1OTc1NjIsImFsZyI6IlJTMjU2In0.lLRBAvOU-QhHkB7apCAmncYz1-FSEDRoH_7UmfwIxx5O6rAOu-r13JGRTllIbgEw5JoZ7J7vMIFynoQM_uhr17eVNs2HDYMUmum3niRr0lkcQEMVVVLPCu2wcyjcgE6eGOlT9Gjv9bFZBI6135n6J_-xJDC-EOpH1AKaJYh-xyKm9lurHNqP63E2gf0vCSbhh1gTgnyyfk1G4A2Lwj7ZOgXByOPsML3ZNctNQCM1Qmx1s_cdvbryZBfHQqRa2mjhkdTSoS3yGOhM8NIjE6eLMNAx5B1Tr0b3b9CBAA9zV-IcZIk8OXOHCu1_wyoybBPvgzRSSXeU8v2R4S80eA4PsQ","c_760a28704882b0b1_index.html-194")</script><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -1889,7 +1889,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             animation: blinkTap 1.4s ease-in-out infinite;
         }
     </style>
-<script src="https://apis.google.com/js/api.js?onload=__iframefcb844924" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
+<script src="https://apis.google.com/js/api.js?onload=__iframefcb691091" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
 <body>
     <!-- 배경 눈 내리기 & 쿠키비 컨테이너 -->
     <div id="snowfallLayer" class="weather-effect-layer" style="display:none;" aria-hidden="true"></div>
@@ -2238,10 +2238,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         30분마다 진열 상품이 새로고침됩니다! <strong>0.01% 확률</strong>로 [무량대수의 성배]가 입고됩니다.
                     </p>
                 </div>
-                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 29:38</span>
+                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 29:48</span>
             </div>
 
-            <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">⚡ 초전도 착암기</div><div class="shop-item-desc">막노동 일당 영구 +50% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (🍪 50개)</button></div><div class="shop-item"><div><div class="shop-item-name">🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 영구 +25% 보너스</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (5,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div></div>
+            <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">👑 황금 왕관</div><div class="shop-item-desc">모든 복권 당첨금 영구 +100% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000억원)</button></div><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div></div>
 
             <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
                 <span id="mythicRelicStatus" style="font-size:11.5px;font-weight:800;color:#4f46e5;">✨ 0.01% 초희귀 유물 미보유</span>
@@ -2303,7 +2303,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">💾 나만의 저장 코드 만들기 &amp; 불러오기</h2>
                     <p class="empire-sub">원하는 저장 코드 이름(예: <strong>내세이브1</strong>)을 직접 만들어 저장하고, 나중에 그 코드 이름만 입력해 불러오세요!</p>
                 </div>
-                <span id="lastSavedBadge" class="empire-tag built">저장됨 21:30:22</span>
+                <span id="lastSavedBadge" class="empire-tag built">저장됨 21:39:30</span>
             </div>
 
             <div class="found-form">
@@ -5359,59 +5359,79 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             const rawImageUrl = customSantaCutsceneGif || ((urlInput && urlInput.value.trim()) || '');
             // Firestore 단일 필드 최대 크기(1,048,487 bytes) 초과 방지: 안전하게 900,000자 이하만 전송
             const isImageTooLarge = rawImageUrl.length > 900000;
-            const cloudImageUrl = isImageTooLarge ? '' : rawImageUrl;
+            const safeImageUrl = isImageTooLarge ? '' : rawImageUrl;
+            if (isImageTooLarge) {
+                showToast('⚠️ GIF 용량이 커서 내 화면에는 재생되지만 서버 전송은 기본 산타 씬으로 대체됩니다.');
+            }
+
             const payload = {
-                id: `SANTA_GIFT_CINE_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+                id: `CUTSCENE_SANTA_${Date.now()}`,
                 type: 'santa',
                 desc: customMsg,
-                imageUrl: cloudImageUrl,
-                createdAt: Date.now()
+                imageUrl: safeImageUrl,
+                updatedAt: new Date().toLocaleTimeString('ko-KR')
             };
             lastSeenCutsceneId = payload.id;
-            // 내 화면에서는 업로드한 원본 GIF를 그대로 재생
             openSantaEventCutscene(customMsg, rawImageUrl);
-
             if (typeof window.syncCloudCutscene === 'function' && window.cloudReady) {
-                const ok = await window.syncCloudCutscene(payload);
-                if (ok) {
-                    if (isImageTooLarge) {
-                        showToast('🎅 전 서버 산타 컷씬 발동! (업로드 GIF가 1MB를 넘어 타 유저에겐 기본 애니메이션 씬으로 전송됨)');
-                    } else {
-                        showToast('🎅 전 서버 접속 유저에게 산타 컷씬을 발동했습니다!');
-                    }
-                } else {
-                    showToast('⚠️ 산타 컷씬을 로컬에 재생했습니다. (서버 전송 실패)');
-                }
-            } else {
-                showToast('🎅 산타 컷씬 발동! (서버 연결 시 전체 유저에게 동시 표시)');
+                await window.syncCloudCutscene(payload);
+            }
+            showToast('🎅 전 서버 산타 컷씬을 발동했습니다!');
+        }
+
+        function toggleClearedAchievementsOnly() {
+            showClearedAchievementsOnly = !showClearedAchievementsOnly;
+            const btn = document.getElementById('toggleClearedAchievementsBtn');
+            const label = document.getElementById('toggleClearedAchievementsLabel');
+            const box = document.getElementById('achievementsBox');
+            if (btn) btn.classList.toggle('active', showClearedAchievementsOnly);
+            if (label) {
+                label.textContent = showClearedAchievementsOnly ? '전체 업적 보기' : '클리어한 업적만 보기';
+            }
+            if (box) {
+                Array.from(box.children).forEach((chip) => {
+                    const isDone = chip.classList.contains('done');
+                    chip.style.display = showClearedAchievementsOnly && !isDone ? 'none' : '';
+                });
             }
         }
 
-        async function triggerGlobalAbuseCutscene() {
-            if (!gameState.adminUnlocked) {
-                showToast('관리자 인증 후 이용할 수 있습니다.');
-                return;
-            }
-            const shoutInput = document.getElementById('adminShoutInput');
-            const customMsg = (shoutInput && shoutInput.value.trim()) || '관리자가 서버 전체에 어드민 어뷰즈 컷씬을 발동했습니다! 😈🔥';
-            const payload = {
-                id: `ABUSE_CINE_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
-                type: 'abuse',
-                desc: customMsg,
-                createdAt: Date.now()
-            };
-            lastSeenCutsceneId = payload.id;
-            playCinematicCutscene('abuse', customMsg);
+        function renderAdminShout(shoutPayload, autoShow = true) {
+            const banner = document.getElementById('adminShoutBanner');
+            const textEl = document.getElementById('adminShoutText');
+            const metaEl = document.getElementById('adminShoutMeta');
+            const historyEl = document.getElementById('adminShoutHistory');
+            if (!shoutPayload || !shoutPayload.text) return;
 
-            if (typeof window.syncCloudCutscene === 'function' && window.cloudReady) {
-                const ok = await window.syncCloudCutscene(payload);
-                if (ok) {
-                    showToast('🎬 전 서버 접속 유저에게 어드민 어뷰즈 컷씬을 발동했습니다!');
-                } else {
-                    showToast('⚠️ 컷씬을 로컬에 재생했습니다. (서버 전송 실패)');
-                }
-            } else {
-                showToast('🎬 어드민 어뷰즈 컷씬 발동! (서버 연결 시 전체 유저에게 동시 표시)');
+            const safeText = censorBannedWords(String(shoutPayload.text));
+            if (textEl) textEl.textContent = safeText;
+            if (metaEl) metaEl.textContent = shoutPayload.updatedAt || '';
+
+            if (shoutPayload.id && !shoutHistoryList.some((x) => x.id === shoutPayload.id)) {
+                shoutHistoryList.unshift({
+                    id: shoutPayload.id,
+                    text: safeText,
+                    updatedAt: shoutPayload.updatedAt || ''
+                });
+                shoutHistoryList = shoutHistoryList.slice(0, 5);
+                window.shoutHistoryList = shoutHistoryList;
+            }
+
+            if (historyEl) {
+                historyEl.textContent = '';
+                shoutHistoryList.forEach((item) => {
+                    const row = document.createElement('div');
+                    row.textContent = `• ${item.text}${item.updatedAt ? ` (${item.updatedAt})` : ''}`;
+                    historyEl.appendChild(row);
+                });
+            }
+
+            if (autoShow && banner) {
+                banner.style.display = '';
+                if (shoutHideTimer) clearTimeout(shoutHideTimer);
+                shoutHideTimer = setTimeout(() => {
+                    if (banner) banner.style.display = 'none';
+                }, 12000);
             }
         }
 
@@ -5978,6 +5998,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     }
                 };
 
+                window.syncFullSaveToCloud = async (snapshot, customSlots = {}) => {
+                    const uid = window.currentUserId || currentUserId;
+                    if (!window.cloudReady || !uid || !snapshot) return false;
+                    try {
+                        await setDoc(getPlayerSaveDocRef(uid), {
+                            snapshot: JSON.stringify(snapshot),
+                            customSlots: JSON.stringify(customSlots || {}),
+                            updatedAt: Date.now()
+                        });
+                        return true;
+                    } catch (e) {
+                        console.error('전체 세이브 서버 저장 오류:', e);
+                        return false;
+                    }
+                };
+
                 window.pullFullSaveFromCloud = async () => {
                     const uid = window.currentUserId || currentUserId;
                     if (!window.cloudReady || !uid) return null;
@@ -6242,4 +6278,4 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         setupLiveMultiplayerSync();
     </script>
 
-<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797597012823" name="I0_1797597012823" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.ko.RTUH1ZiyuXI.O%2Fd%3D1%2Frs%3DAHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg%2Fm%3D__features__#id=I0_1797597012823&amp;_gfid=I0_1797597012823&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=16753663" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
+<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797597563500" name="I0_1797597563500" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.ko.RTUH1ZiyuXI.O%2Fd%3D1%2Frs%3DAHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg%2Fm%3D__features__#id=I0_1797597563500&amp;_gfid=I0_1797597563500&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=16465969" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
