@@ -3,7 +3,7 @@
         window.__firebase_config = firebaseConfig;
         window.__initial_auth_token = initialAuthToken;
         window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC0xOTQifSwiZXhwIjoxNzk3NjAxMTYyLCJpYXQiOjE3OTc1OTc1NjIsImFsZyI6IlJTMjU2In0.lLRBAvOU-QhHkB7apCAmncYz1-FSEDRoH_7UmfwIxx5O6rAOu-r13JGRTllIbgEw5JoZ7J7vMIFynoQM_uhr17eVNs2HDYMUmum3niRr0lkcQEMVVVLPCu2wcyjcgE6eGOlT9Gjv9bFZBI6135n6J_-xJDC-EOpH1AKaJYh-xyKm9lurHNqP63E2gf0vCSbhh1gTgnyyfk1G4A2Lwj7ZOgXByOPsML3ZNctNQCM1Qmx1s_cdvbryZBfHQqRa2mjhkdTSoS3yGOhM8NIjE6eLMNAx5B1Tr0b3b9CBAA9zV-IcZIk8OXOHCu1_wyoybBPvgzRSSXeU8v2R4S80eA4PsQ","c_760a28704882b0b1_index.html-194")</script><script data-bard-client-injected="true">
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC02NzAifSwiZXhwIjoxNzk3NjAxNDE4LCJpYXQiOjE3OTc1OTc4MTgsImFsZyI6IlJTMjU2In0.GZIpt7QRPhPeWbcgIdeIZR0Dd3PdWDLocqLWuKP6djXHn01RuRtbfJ4-pXeo-7lenXcEAVufZyiuX8lygHLcmvR1ZIrJ94Hi60yarqhbopSFZVZ3udt_bl4M93ZdiENKVbUlVQZh3xyxOhtTkynzFngsIggFP7GYNunaeBzdwyRO_VK0E0LHseRpJ88C_JoL1V65iRrnD-cwhemWWAkU_QeuAuSrlJK_N0uIOoAGzU5UM7nJ27pezBpEwuvrtJyQ7Qr9qPkVZYkRZbGlj1Hz1dUVUri4rHZF85C1RrpJ3X_rOhiUCvuAqb5SfcbgzjIZtJERWSh6q9BAN9nkm5G0dQ","c_760a28704882b0b1_index.html-670")</script><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -1889,11 +1889,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             animation: blinkTap 1.4s ease-in-out infinite;
         }
     </style>
-<script src="https://apis.google.com/js/api.js?onload=__iframefcb691091" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
+<script src="https://apis.google.com/js/api.js?onload=__iframefcb464920" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
 <body>
     <!-- 배경 눈 내리기 & 쿠키비 컨테이너 -->
-    <div id="snowfallLayer" class="weather-effect-layer" style="display:none;" aria-hidden="true"></div>
-    <div id="cookieRainLayer" class="weather-effect-layer cookie-rain-layer" style="display:none;" aria-hidden="true"></div>
+    <div id="snowfallLayer" class="weather-effect-layer" style="display: block;" aria-hidden="true"><span class="falling-flake" style="left: 0%; font-size: 14px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: 0s;">❄️</span><span class="falling-flake" style="left: 5.7%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -0.9s;">•</span><span class="falling-flake" style="left: 11.4%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: -1.8s;">•</span><span class="falling-flake" style="left: 17.1%; font-size: 23px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -2.7s;">❄️</span><span class="falling-flake" style="left: 22.8%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 11.6s; animation-delay: -3.6s;">•</span><span class="falling-flake" style="left: 18.5%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 13s; animation-delay: -4.5s;">•</span><span class="falling-flake" style="left: 24.2%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: -5.4s;">❄️</span><span class="falling-flake" style="left: 29.9%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -6.3s;">•</span><span class="falling-flake" style="left: 35.6%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: 0s;">•</span><span class="falling-flake" style="left: 41.3%; font-size: 17px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -0.9s;">❄️</span><span class="falling-flake" style="left: 37%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 11.6s; animation-delay: -1.8s;">•</span><span class="falling-flake" style="left: 42.7%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 13s; animation-delay: -2.7s;">•</span><span class="falling-flake" style="left: 48.4%; font-size: 14px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: -3.6s;">❄️</span><span class="falling-flake" style="left: 54.1%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -4.5s;">•</span><span class="falling-flake" style="left: 59.8%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: -5.4s;">•</span><span class="falling-flake" style="left: 55.5%; font-size: 23px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -6.3s;">❄️</span><span class="falling-flake" style="left: 61.2%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 11.6s; animation-delay: 0s;">•</span><span class="falling-flake" style="left: 66.9%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 13s; animation-delay: -0.9s;">•</span><span class="falling-flake" style="left: 72.6%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: -1.8s;">❄️</span><span class="falling-flake" style="left: 78.3%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -2.7s;">•</span><span class="falling-flake" style="left: 74%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: -3.6s;">•</span><span class="falling-flake" style="left: 79.7%; font-size: 17px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -4.5s;">❄️</span><span class="falling-flake" style="left: 85.4%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 11.6s; animation-delay: -5.4s;">•</span><span class="falling-flake" style="left: 91.1%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 13s; animation-delay: -6.3s;">•</span><span class="falling-flake" style="left: 96.8%; font-size: 14px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: 0s;">❄️</span><span class="falling-flake" style="left: 92.5%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -0.9s;">•</span><span class="falling-flake" style="left: 98.2%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: -1.8s;">•</span><span class="falling-flake" style="left: 3.9%; font-size: 23px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -2.7s;">❄️</span></div>
+    <div id="cookieRainLayer" class="weather-effect-layer cookie-rain-layer" style="display: block;" aria-hidden="true"><span class="falling-cookie" style="left: 0%; font-size: 20px; animation-duration: 3.2s; animation-delay: 0s;">🍪</span><span class="falling-cookie" style="left: 7.6%; font-size: 24px; animation-duration: 3.9s; animation-delay: -0.55s;">🍪</span><span class="falling-cookie" style="left: 15.2%; font-size: 28px; animation-duration: 4.6s; animation-delay: -1.1s;">🍪</span><span class="falling-cookie" style="left: 22.8%; font-size: 32px; animation-duration: 5.3s; animation-delay: -1.65s;">🍪</span><span class="falling-cookie" style="left: 18.4%; font-size: 20px; animation-duration: 6s; animation-delay: -2.2s;">🍪</span><span class="falling-cookie" style="left: 26%; font-size: 24px; animation-duration: 3.2s; animation-delay: -2.75s;">🍪</span><span class="falling-cookie" style="left: 33.6%; font-size: 28px; animation-duration: 3.9s; animation-delay: -3.3s;">🍪</span><span class="falling-cookie" style="left: 41.2%; font-size: 32px; animation-duration: 4.6s; animation-delay: 0s;">🍪</span><span class="falling-cookie" style="left: 36.8%; font-size: 20px; animation-duration: 5.3s; animation-delay: -0.55s;">🍪</span><span class="falling-cookie" style="left: 44.4%; font-size: 24px; animation-duration: 6s; animation-delay: -1.1s;">🍪</span><span class="falling-cookie" style="left: 52%; font-size: 28px; animation-duration: 3.2s; animation-delay: -1.65s;">🍪</span><span class="falling-cookie" style="left: 59.6%; font-size: 32px; animation-duration: 3.9s; animation-delay: -2.2s;">🍪</span><span class="falling-cookie" style="left: 55.2%; font-size: 20px; animation-duration: 4.6s; animation-delay: -2.75s;">🍪</span><span class="falling-cookie" style="left: 62.8%; font-size: 24px; animation-duration: 5.3s; animation-delay: -3.3s;">🍪</span><span class="falling-cookie" style="left: 70.4%; font-size: 28px; animation-duration: 6s; animation-delay: 0s;">🍪</span><span class="falling-cookie" style="left: 78%; font-size: 32px; animation-duration: 3.2s; animation-delay: -0.55s;">🍪</span><span class="falling-cookie" style="left: 73.6%; font-size: 20px; animation-duration: 3.9s; animation-delay: -1.1s;">🍪</span><span class="falling-cookie" style="left: 81.2%; font-size: 24px; animation-duration: 4.6s; animation-delay: -1.65s;">🍪</span><span class="falling-cookie" style="left: 88.8%; font-size: 28px; animation-duration: 5.3s; animation-delay: -2.2s;">🍪</span><span class="falling-cookie" style="left: 96.4%; font-size: 32px; animation-duration: 6s; animation-delay: -2.75s;">🍪</span><span class="falling-cookie" style="left: 92%; font-size: 20px; animation-duration: 3.2s; animation-delay: -3.3s;">🍪</span><span class="falling-cookie" style="left: 1.6%; font-size: 24px; animation-duration: 3.9s; animation-delay: 0s;">🍪</span></div>
 
     <div class="page-wrap">
         <!-- 최상단 관리자 공지사항 토글 버튼 & 펼침 패널 -->
@@ -1931,7 +1931,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             </div>
             <div class="stat-card">
                 <div class="stat-label">보유 쿠키</div>
-                <div id="cookieDisplay" class="stat-value">🍪 0개</div>
+                <div id="cookieDisplay" class="stat-value">🍪 34개</div>
             </div>
             <div class="stat-card">
                 <div class="stat-label">누적 당첨금</div>
@@ -1940,23 +1940,23 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </section>
 
         <!-- 활성화된 이벤트(어드민 어뷰즈) 남은 시간 배너 -->
-        <section id="activeBuffBanner" style="display:none;width:100%;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;" aria-label="진행 중인 이벤트 버프"></section>
+        <section id="activeBuffBanner" style="display: flex; width: 100%; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px;" aria-label="진행 중인 이벤트 버프"><span class="badge-pill">💸 돈 2배 (1439:42)</span><span class="badge-pill">🍪 쿠키 2배 (1439:42)</span><span class="badge-pill">🎟️ 복권 50% 할인 (1439:44)</span></section>
 
         <!-- 관리자 서버 외침(확성기) 실시간 고정 배너 -->
-        <section id="adminShoutBanner" class="admin-shout-sticky" style="display:none;" aria-label="관리자 서버 외침">
+        <section id="adminShoutBanner" class="admin-shout-sticky" style="" aria-label="관리자 서버 외침">
             <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px;">
                 <span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:900;color:#fde047;">📣 관리자 서버 외침!</span>
-                <span id="adminShoutMeta" style="font-size:10.5px;color:#fef3c7;font-weight:700;"></span>
+                <span id="adminShoutMeta" style="font-size:10.5px;color:#fef3c7;font-weight:700;">오후 9:44:25</span>
             </div>
-            <div id="adminShoutText" style="font-size:15px;font-weight:900;line-height:1.45;color:#ffffff;text-shadow:0 2px 8px rgba(0,0,0,0.35);word-break:keep-all;"></div>
+            <div id="adminShoutText" style="font-size:15px;font-weight:900;line-height:1.45;color:#ffffff;text-shadow:0 2px 8px rgba(0,0,0,0.35);word-break:keep-all;">하핳</div>
         </section>
 
         <section class="prize-table-strip" aria-label="등수별 상금 안내">
-            <div class="prize-chip"><strong>1등</strong><span id="prize1Label">10억원</span></div>
-            <div class="prize-chip"><strong>2등</strong><span id="prize2Label">1억원</span></div>
-            <div class="prize-chip"><strong>3등</strong><span id="prize3Label">100만원</span></div>
-            <div class="prize-chip"><strong>4등</strong><span id="prize4Label">5,000원</span></div>
-            <div class="prize-chip"><strong>5등</strong><span id="prize5Label">1,000원</span></div>
+            <div class="prize-chip"><strong>1등</strong><span id="prize1Label">20억원</span></div>
+            <div class="prize-chip"><strong>2등</strong><span id="prize2Label">2억원</span></div>
+            <div class="prize-chip"><strong>3등</strong><span id="prize3Label">200만원</span></div>
+            <div class="prize-chip"><strong>4등</strong><span id="prize4Label">1만원</span></div>
+            <div class="prize-chip"><strong>5등</strong><span id="prize5Label">2,000원</span></div>
             <div class="prize-chip"><strong>꽝</strong><span>0원</span></div>
             <div class="prize-table-corner-odds">
                 <span>일반: <strong>1등 0.15% · 2등 0.85% · 3등 4% · 4등 11% · 5등 23% · 꽝 61%</strong></span>
@@ -1990,7 +1990,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 </button>
                 <button type="button" id="buyTicketBtn" class="game-btn btn-primary" onclick="buyNewTicket()">
                     <span>🎟️</span>
-                    <span id="buyTicketBtnLabel">새 복권 구매 (₩1,000)</span>
+                    <span id="buyTicketBtnLabel">새 복권 구매 (₩500)</span>
                 </button>
             </div>
 
@@ -2004,7 +2004,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <div style="margin-top:10px;">
                 <button type="button" id="bulkScratchBtn" class="game-btn btn-secondary" style="width:100%;" onclick="runBulkScratchTickets(10)">
                     <span>⚡</span>
-                    <span id="bulkScratchBtnLabel">복권 10장 따다닥 연속 긁기 (₩10,000)</span>
+                    <span id="bulkScratchBtnLabel">복권 10장 따다닥 연속 긁기 (₩5,000)</span>
                 </button>
             </div>
 
@@ -2026,7 +2026,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         산타 복권을 긁을 때마다 <strong>10% 확률로 쿠키 1~100개</strong>가 랜덤 드롭됩니다!
                     </p>
                 </div>
-                <span id="santaCookieBadge" class="empire-tag built">보유 🍪 0개</span>
+                <span id="santaCookieBadge" class="empire-tag built">보유 🍪 34개</span>
             </div>
 
             <div class="santa-slots-grid">
@@ -2059,11 +2059,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <div class="action-row" style="margin-top:10px;">
                 <button type="button" id="santaSingleBtn" class="game-btn btn-santa" onclick="playSantaLottery(1)">
                     <span>🎅</span>
-                    <span id="santaSingleBtnLabel">산타 1장 (₩5,000)</span>
+                    <span id="santaSingleBtnLabel">산타 1장 (₩2,500)</span>
                 </button>
                 <button type="button" id="santaTenBtn" class="game-btn btn-primary" onclick="playSantaLottery(10)">
                     <span>🎁</span>
-                    <span id="santaTenBtnLabel">산타 10연차 (₩50,000)</span>
+                    <span id="santaTenBtnLabel">산타 10연차 (₩25,000)</span>
                 </button>
             </div>
 
@@ -2075,13 +2075,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             </div>
 
             <div class="action-row" style="margin-top:10px;">
-                <button type="button" id="sellOneCookieBtn" class="game-btn btn-primary" onclick="sellCookiesForCash(1)" disabled="">
+                <button type="button" id="sellOneCookieBtn" class="game-btn btn-primary" onclick="sellCookiesForCash(1)">
                     <span>🍪</span>
                     <span>쿠키 1개 팔기 (+₩1,000,000)</span>
                 </button>
-                <button type="button" id="sellAllCookiesBtn" class="game-btn btn-work" onclick="sellCookiesForCash('all')" disabled="">
+                <button type="button" id="sellAllCookiesBtn" class="game-btn btn-work" onclick="sellCookiesForCash('all')">
                     <span>💰</span>
-                    <span id="sellAllCookiesBtnLabel">쿠키 전부 팔기 (+0원)</span>
+                    <span id="sellAllCookiesBtnLabel">쿠키 전부 팔기 (+3,400만원)</span>
                 </button>
             </div>
 
@@ -2127,7 +2127,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <div>
                     <h2 class="empire-title">👷‍♂️ 공사장 막노동 현장의 길</h2>
                     <p class="empire-sub">
-                        잔액이 부족할 때 땀 흘려 일당을 벌어보세요! 현재 일당 <strong id="workRewardHint">₩10,000</strong> · 작업 시간 <strong id="workDurationHint">5.0초</strong>
+                        잔액이 부족할 때 땀 흘려 일당을 벌어보세요! 현재 일당 <strong id="workRewardHint">₩20,000</strong> · 작업 시간 <strong id="workDurationHint">5.0초</strong>
                     </p>
                 </div>
                 <span id="workTierBadge" class="empire-tag">노가다 Lv.1 견습 인부</span>
@@ -2238,16 +2238,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         30분마다 진열 상품이 새로고침됩니다! <strong>0.01% 확률</strong>로 [무량대수의 성배]가 입고됩니다.
                     </p>
                 </div>
-                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 29:48</span>
+                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 29:10</span>
             </div>
 
-            <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">👑 황금 왕관</div><div class="shop-item-desc">모든 복권 당첨금 영구 +100% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000억원)</button></div><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div></div>
+            <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">⚡ 초전도 착암기</div><div class="shop-item-desc">막노동 일당 영구 +50% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (🍪 50개)</button></div><div class="shop-item"><div><div class="shop-item-name">🔔 산타의 황금 방울</div><div class="shop-item-desc">산타 복권 쿠키 드롭 2배 (영구)</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (🍪 120개)</button></div><div class="shop-item"><div><div class="shop-item-name">🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 영구 +25% 보너스</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (5,000만원)</button></div></div>
 
             <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
                 <span id="mythicRelicStatus" style="font-size:11.5px;font-weight:800;color:#4f46e5;">✨ 0.01% 초희귀 유물 미보유</span>
-                <button type="button" id="rerollShopBtn" class="game-btn btn-secondary" style="padding: 10px 16px; font-size: 12.5px; touch-action: manipulation; opacity: 0.75;" onclick="manualRerollShop()">
+                <button type="button" id="rerollShopBtn" class="game-btn btn-secondary" style="padding: 10px 16px; font-size: 12.5px; touch-action: manipulation; opacity: 1;" onclick="manualRerollShop()">
                     <span>🔄</span>
-                    <span id="rerollShopBtnLabel">상점 즉시 새로고침 (🍪 30개 · 보유 0개)</span>
+                    <span id="rerollShopBtnLabel">상점 즉시 새로고침 (🍪 30개 · 보유 34개)</span>
                 </button>
             </div>
         </section>
@@ -2303,7 +2303,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">💾 나만의 저장 코드 만들기 &amp; 불러오기</h2>
                     <p class="empire-sub">원하는 저장 코드 이름(예: <strong>내세이브1</strong>)을 직접 만들어 저장하고, 나중에 그 코드 이름만 입력해 불러오세요!</p>
                 </div>
-                <span id="lastSavedBadge" class="empire-tag built">저장됨 21:39:30</span>
+                <span id="lastSavedBadge" class="empire-tag built">저장됨 21:44:11</span>
             </div>
 
             <div class="found-form">
@@ -2443,27 +2443,27 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <div class="company-actions" style="margin-top:8px;">
                         <button type="button" id="abuseMoney2xBtn" class="game-btn btn-emerald" onclick="toggleAdminAbuseBuff('money2x')">
                             <span>💸</span>
-                            <span id="abuseMoney2xLabel">돈 2배 OFF</span>
+                            <span id="abuseMoney2xLabel">돈 2배 ON (1439:42)</span>
                         </button>
                         <button type="button" id="abuseCookie2xBtn" class="game-btn btn-secondary" onclick="toggleAdminAbuseBuff('cookie2x')">
                             <span>🍪</span>
-                            <span id="abuseCookie2xLabel">쿠키 2배 OFF</span>
+                            <span id="abuseCookie2xLabel">쿠키 2배 ON (1439:42)</span>
                         </button>
                     </div>
                     <div class="company-actions" style="margin-top:8px;">
                         <button type="button" id="abuseDiscountBtn" class="game-btn btn-primary" style="grid-column:1 / -1;" onclick="toggleAdminAbuseBuff('ticketDiscount')">
                             <span>🎟️</span>
-                            <span id="abuseDiscountLabel">복권 50% 할인 OFF</span>
+                            <span id="abuseDiscountLabel">복권 50% 할인 ON (1439:44)</span>
                         </button>
                     </div>
                     <div class="company-actions" style="margin-top:8px;">
                         <button type="button" id="adminSnowToggleBtn" class="game-btn btn-secondary" onclick="toggleAdminSnowfall()">
                             <span>❄️</span>
-                            <span id="adminSnowToggleLabel">배경 눈 내리기 OFF</span>
+                            <span id="adminSnowToggleLabel">배경 눈 내리기 ON</span>
                         </button>
                         <button type="button" id="adminCookieRainToggleBtn" class="game-btn btn-primary" onclick="toggleAdminCookieRain()">
                             <span>🍪</span>
-                            <span id="adminCookieRainToggleLabel">쿠키비(초당 +1) OFF</span>
+                            <span id="adminCookieRainToggleLabel">쿠키비(초당 +1) ON</span>
                         </button>
                     </div>
                     <div class="company-actions" style="margin-top:8px;">
@@ -2484,6 +2484,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                             <span>전 서버 산타 컷씬 켜기</span>
                         </button>
                     </div>
+                    <div id="cloudSyncWarningHint" style="margin-top:6px;font-size:11px;font-weight:700;color:#991b1b;">✅ Firebase 서버 연결됨: 컷씬·날씨·버프가 접속 중인 모든 유저에게 실시간 전파됩니다.</div>
                     <div style="margin-top:10px;padding:10px;border-radius:12px;background:#fff7ed;border:1px solid #fdba74;">
                         <div style="font-size:12px;font-weight:900;color:#9a3412;margin-bottom:6px;">🎬 산타 컷씬 GIF 설정 (선택)</div>
                         <input type="file" id="santaCutsceneGifFile" accept="image/gif,image/png,image/jpeg,image/webp" onchange="handleSantaCutsceneGifUpload(event)" style="width:100%;font-size:11.5px;margin-bottom:6px;">
@@ -2521,7 +2522,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                             <span>서버에 외치기!</span>
                         </button>
                     </div>
-                    <div id="adminShoutHistory" style="margin-top:8px;display:flex;flex-direction:column;gap:4px;font-size:11px;font-weight:700;color:#881337;"></div>
+                    <div id="adminShoutHistory" style="margin-top:8px;display:flex;flex-direction:column;gap:4px;font-size:11px;font-weight:700;color:#881337;"><div>• 하핳 (오후 9:44:25)</div></div>
                 </div>
 
                 <div style="margin-top:14px;">
@@ -2554,7 +2555,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </div>
     </div>
 
-    <div id="toastNotice" class="toast-notice" role="status" aria-live="polite">🛡️ 관리자 패널이 잠금 해제되었습니다!</div>
+    <div id="toastNotice" class="toast-notice show" role="status" aria-live="polite">외칠 내용을 입력해 주세요!</div>
 
     <!-- 풀스크린 시네마틱 컷씬 오버레이 -->
     <div id="cineCutsceneOverlay" class="cine-cutscene-overlay" role="dialog" aria-modal="true" aria-label="시네마틱 컷씬">
@@ -2584,7 +2585,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </div>
         <div class="santa-cine-stage">
             <img id="santaEventCutsceneGif" class="santa-cine-gif" style="display:none;" alt="산타의 따뜻한 크리스마스 선물 이야기">
-            <svg id="santaEventSvgScene" class="santa-svg-scene" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <svg id="santaEventSvgScene" class="santa-svg-scene" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display: block;">
                 <defs>
                     <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
                         <stop offset="0%" stop-color="#fde047" stop-opacity="0.7"></stop>
@@ -3304,7 +3305,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     mythic_grail: false,
                     golden_ticket_pack: false,
                     tower_blueprint: false,
-                    overdrive_drill: false
+                    overdrive_drill: false,
+                    time_hourglass: false,
+                    golden_crown: false,
+                    santa_bell: false,
+                    abyss_diamond: false
                 }
             };
             rollRotatingShopOffers(true);
@@ -3476,7 +3481,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     if (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.santa_bell) {
                         cookies *= 2;
                     }
-                    if (gameState.adminBuffs && gameState.adminBuffs.cookie2x) {
+                    if (gameState.adminBuffs && gameState.adminBuffs.cookie2x && (!gameState.adminBuffEndsAt || gameState.adminBuffEndsAt.cookie2x > Date.now())) {
                         cookies *= 2;
                     }
                 }
@@ -4892,6 +4897,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             const endsAt = gameState.adminBuffEndsAt || { money2x: 0, cookie2x: 0, ticketDiscount: 0 };
             renderAdminAbuseBuffs(buffs, endsAt);
 
+            const cloudHint = document.getElementById('cloudSyncWarningHint');
+            if (cloudHint) {
+                cloudHint.textContent = window.cloudReady
+                    ? '✅ Firebase 서버 연결됨: 컷씬·날씨·버프가 접속 중인 모든 유저에게 실시간 전파됩니다.'
+                    : '⚠️ 오프라인/로컬 모드: Firebase 설정이 없어 내 화면에서만 컷씬·날씨·버프가 동작합니다.';
+            }
+
             renderRotatingShop();
             renderRelicInventory();
             renderCompanyRanking();
@@ -5348,6 +5360,28 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             }, 4500);
         }
 
+        async function triggerGlobalAbuseCutscene() {
+            if (!gameState.adminUnlocked) {
+                showToast('관리자 인증 후 이용할 수 있습니다.');
+                return;
+            }
+            const shoutInput = document.getElementById('adminShoutInput');
+            const customMsg = (shoutInput && shoutInput.value.trim()) || '관리자 어뷰즈 이벤트가 전 서버에 발동되었습니다!';
+            const payload = {
+                id: `CUTSCENE_ABUSE_${Date.now()}`,
+                type: 'abuse',
+                desc: customMsg,
+                imageUrl: '',
+                updatedAt: new Date().toLocaleTimeString('ko-KR')
+            };
+            lastSeenCutsceneId = payload.id;
+            playCinematicCutscene('abuse', customMsg);
+            if (typeof window.syncCloudCutscene === 'function' && window.cloudReady) {
+                await window.syncCloudCutscene(payload);
+            }
+            showToast('🎬 전 서버 어드민 어뷰즈 컷씬을 발동했습니다!');
+        }
+
         async function triggerGlobalSantaGiftCutscene() {
             if (!gameState.adminUnlocked) {
                 showToast('관리자 인증 후 이용할 수 있습니다.');
@@ -5504,6 +5538,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             if (changed) {
                 saveState();
                 updateUI();
+            } else {
+                renderAdminAbuseBuffs();
             }
         }
 
@@ -5816,6 +5852,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
         function initApp() {
             loadState();
+            checkAdminAbuseBuffTimers();
             renderAdminNotice();
             try {
                 const rawShout = window.localStorage.getItem(SHOUT_STORAGE_KEY);
@@ -6278,4 +6315,4 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         setupLiveMultiplayerSync();
     </script>
 
-<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797597563500" name="I0_1797597563500" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.ko.RTUH1ZiyuXI.O%2Fd%3D1%2Frs%3DAHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg%2Fm%3D__features__#id=I0_1797597563500&amp;_gfid=I0_1797597563500&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=16465969" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
+<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797597818682" name="I0_1797597818682" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.ko.RTUH1ZiyuXI.O%2Fd%3D1%2Frs%3DAHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg%2Fm%3D__features__#id=I0_1797597818682&amp;_gfid=I0_1797597818682&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=15591508" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
