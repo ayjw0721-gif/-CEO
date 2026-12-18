@@ -3,7 +3,7 @@
         window.__firebase_config = firebaseConfig;
         window.__initial_auth_token = initialAuthToken;
         window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC02MjQifSwiZXhwIjoxNzk3NjAwMjAwLCJpYXQiOjE3OTc1OTY2MDAsImFsZyI6IlJTMjU2In0.gutg6JpCInTWdJraAmLgdTSMvEocynbJmqc_kXG00voSAJEVJqxVs1yrr6-RybvQW9YkFf3398CviKla3No4C959aFLUvG14q9YgON6-dFUOOggnxPPTf_yvcVDZkIgP_SQ72aqj0Fr_9VR1r5ezd5xLR_VlbdpnqeZ12P7bceBEbF7ZffI0BuaGi_T77xJDzrfrhSIfTsxGPlW12vxFpVbnzUWi80HmBFn2qmnWbZuazEvVHovOqP0H_tRaUs7_dBTfn4Ng9dTXyEchzLSA2cwC9HNu8dpEgSmZgtRMuADGk6bTgn83oFsFu7nFXPYwgeEQR1DEiN0agUEp12dkTg","c_760a28704882b0b1_index.html-624")</script><script data-bard-client-injected="true">
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC00ODkifSwiZXhwIjoxNzk3NjAwNjEyLCJpYXQiOjE3OTc1OTcwMTIsImFsZyI6IlJTMjU2In0.QzZhh2SKegnx43ell8JrGF-w9c1eXbzwAsxYEbxMfTGAcpZrrPcNK6KYq1nCGAsavKDVwg177m3YMye9Ie00zuyh-KCBASsnU89i4esyQ5_xWz_0AsPk2zOsCgk4W1t4kduGt4CCD8d-GKy8xPj-yJlT5dIRYDlOAmHzpjOxIy30aFvmMusG_h9aj5Akl9V_LAk2usz3BUAjMn1htZxdeBNHDrsV4tIODRWN0lLeUgTTFIQ2bzVhHbYiHgZ2yVCIvnyd1HjAqcK_LcjOc-PwgjmdVyDyJqGel17ZRkT9X-pIHf0fuib9bTgNWRJyET--n1-k2O8WSybDS0mv9E631w","c_760a28704882b0b1_index.html-489")</script><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -1889,7 +1889,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             animation: blinkTap 1.4s ease-in-out infinite;
         }
     </style>
-<script src="https://apis.google.com/js/api.js?onload=__iframefcb914190" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
+<script src="https://apis.google.com/js/api.js?onload=__iframefcb844924" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
 <body>
     <!-- 배경 눈 내리기 & 쿠키비 컨테이너 -->
     <div id="snowfallLayer" class="weather-effect-layer" style="display:none;" aria-hidden="true"></div>
@@ -1952,11 +1952,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </section>
 
         <section class="prize-table-strip" aria-label="등수별 상금 안내">
-            <div class="prize-chip"><strong>1등</strong><span id="prize1Label">60억원</span></div>
-            <div class="prize-chip"><strong>2등</strong><span id="prize2Label">6억원</span></div>
-            <div class="prize-chip"><strong>3등</strong><span id="prize3Label">600만원</span></div>
-            <div class="prize-chip"><strong>4등</strong><span id="prize4Label">3만원</span></div>
-            <div class="prize-chip"><strong>5등</strong><span id="prize5Label">6,000원</span></div>
+            <div class="prize-chip"><strong>1등</strong><span id="prize1Label">10억원</span></div>
+            <div class="prize-chip"><strong>2등</strong><span id="prize2Label">1억원</span></div>
+            <div class="prize-chip"><strong>3등</strong><span id="prize3Label">100만원</span></div>
+            <div class="prize-chip"><strong>4등</strong><span id="prize4Label">5,000원</span></div>
+            <div class="prize-chip"><strong>5등</strong><span id="prize5Label">1,000원</span></div>
             <div class="prize-chip"><strong>꽝</strong><span>0원</span></div>
             <div class="prize-table-corner-odds">
                 <span>일반: <strong>1등 0.15% · 2등 0.85% · 3등 4% · 4등 11% · 5등 23% · 꽝 61%</strong></span>
@@ -2226,7 +2226,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 </button>
             </div>
 
-            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip ">🔒 첫 막노동 출근 (1회)</span><span class="achieve-chip ">🔒 성실한 현장 인부 (10회)</span><span class="achieve-chip ">🔒 건설 대기업 회장 (노가다 Lv.6)</span><span class="achieve-chip ">🔒 복권 강화 입문 (Lv.2)</span><span class="achieve-chip ">🔒 조 단위 복권 부자 (Lv.6)</span><span class="achieve-chip ">🔒 아승기 초월자 (Lv.17)</span><span class="achieve-chip ">🔒 무량대수 창조주 (Lv.22)</span><span class="achieve-chip ">🔒 누적 당첨 10억 원 돌파</span><span class="achieve-chip ">🔒 누적 당첨 1조 원 돌파</span><span class="achieve-chip ">🔒 쿠키 100개 수집</span><span class="achieve-chip ">🔒 산타 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 만물상점 장비 보유</span><span class="achieve-chip done">✅ 0.01% 무량대수의 성배 획득</span><span class="achieve-chip ">🔒 1조 원 회사 설립</span><span class="achieve-chip ">🔒 랜드마크 사옥 Lv.5 달성</span><span class="achieve-chip ">🔒 지하 비밀 카지노 입장</span></div>
+            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip ">🔒 첫 막노동 출근 (1회)</span><span class="achieve-chip ">🔒 성실한 현장 인부 (10회)</span><span class="achieve-chip ">🔒 건설 대기업 회장 (노가다 Lv.6)</span><span class="achieve-chip ">🔒 복권 강화 입문 (Lv.2)</span><span class="achieve-chip ">🔒 조 단위 복권 부자 (Lv.6)</span><span class="achieve-chip ">🔒 아승기 초월자 (Lv.17)</span><span class="achieve-chip ">🔒 무량대수 창조주 (Lv.22)</span><span class="achieve-chip ">🔒 누적 당첨 10억 원 돌파</span><span class="achieve-chip ">🔒 누적 당첨 1조 원 돌파</span><span class="achieve-chip ">🔒 쿠키 100개 수집</span><span class="achieve-chip ">🔒 산타 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 만물상점 장비 보유</span><span class="achieve-chip ">🔒 0.01% 무량대수의 성배 획득</span><span class="achieve-chip ">🔒 1조 원 회사 설립</span><span class="achieve-chip ">🔒 랜드마크 사옥 Lv.5 달성</span><span class="achieve-chip ">🔒 지하 비밀 카지노 입장</span></div>
         </section>
 
         <!-- 30분마다 새로고침되는 만물상점 (0.01% 초희귀 아이템 포함) -->
@@ -2238,13 +2238,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         30분마다 진열 상품이 새로고침됩니다! <strong>0.01% 확률</strong>로 [무량대수의 성배]가 입고됩니다.
                     </p>
                 </div>
-                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 29:41</span>
+                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 29:38</span>
             </div>
 
-            <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">💎 심연의 다이아몬드</div><div class="shop-item-desc">막노동 일당 영구 +100% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (🍪 150개)</button></div></div>
+            <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">⚡ 초전도 착암기</div><div class="shop-item-desc">막노동 일당 영구 +50% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (🍪 50개)</button></div><div class="shop-item"><div><div class="shop-item-name">🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 영구 +25% 보너스</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (5,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div></div>
 
             <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-                <span id="mythicRelicStatus" style="font-size:11.5px;font-weight:800;color:#4f46e5;">🌌 [무량대수의 성배] 보유 중! (당첨금 +500%)</span>
+                <span id="mythicRelicStatus" style="font-size:11.5px;font-weight:800;color:#4f46e5;">✨ 0.01% 초희귀 유물 미보유</span>
                 <button type="button" id="rerollShopBtn" class="game-btn btn-secondary" style="padding: 10px 16px; font-size: 12.5px; touch-action: manipulation; opacity: 0.75;" onclick="manualRerollShop()">
                     <span>🔄</span>
                     <span id="rerollShopBtnLabel">상점 즉시 새로고침 (🍪 30개 · 보유 0개)</span>
@@ -2259,9 +2259,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">🏛️ 유물 보관함</h2>
                     <p class="empire-sub">지금까지 모은 희귀 유물과 영구 보너스 효과를 한눈에 확인하세요!</p>
                 </div>
-                <span id="relicCountBadge" class="empire-tag built">보유 1/8</span>
+                <span id="relicCountBadge" class="empire-tag">보유 0/8</span>
             </div>
-            <div id="relicInventoryGrid" class="shop-grid"><div class="shop-item" style="opacity: 1; border-color: rgb(16, 185, 129); background: rgb(236, 253, 245);"><div class="shop-item-name">✅ 🌌 무량대수의 성배</div><div class="shop-item-desc">모든 복권 당첨금 +500% 영구 증가 (0.01% 초희귀)</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 +25% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 👑 황금 왕관</div><div class="shop-item-desc">모든 복권 당첨금 +100% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 📐 초고층 사옥 설계도</div><div class="shop-item-desc">회사 자동 수익 +35% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 ⏳ 시간의 모래시계</div><div class="shop-item-desc">회사 자동 수익 +50% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 ⚡ 초전도 착암기</div><div class="shop-item-desc">막노동 일당 +50% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 💎 심연의 다이아몬드</div><div class="shop-item-desc">막노동 일당 +100% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 🔔 산타의 황금 방울</div><div class="shop-item-desc">산타 복권 쿠키 드롭 2배 (영구)</div></div></div>
+            <div id="relicInventoryGrid" class="shop-grid"><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 🌌 무량대수의 성배</div><div class="shop-item-desc">모든 복권 당첨금 +500% 영구 증가 (0.01% 초희귀)</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 +25% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 👑 황금 왕관</div><div class="shop-item-desc">모든 복권 당첨금 +100% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 📐 초고층 사옥 설계도</div><div class="shop-item-desc">회사 자동 수익 +35% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 ⏳ 시간의 모래시계</div><div class="shop-item-desc">회사 자동 수익 +50% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 ⚡ 초전도 착암기</div><div class="shop-item-desc">막노동 일당 +50% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 💎 심연의 다이아몬드</div><div class="shop-item-desc">막노동 일당 +100% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 🔔 산타의 황금 방울</div><div class="shop-item-desc">산타 복권 쿠키 드롭 2배 (영구)</div></div></div>
         </section>
 
         <!-- 글로벌 회사 가치 랭킹 -->
@@ -2303,7 +2303,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">💾 나만의 저장 코드 만들기 &amp; 불러오기</h2>
                     <p class="empire-sub">원하는 저장 코드 이름(예: <strong>내세이브1</strong>)을 직접 만들어 저장하고, 나중에 그 코드 이름만 입력해 불러오세요!</p>
                 </div>
-                <span id="lastSavedBadge" class="empire-tag built">저장됨 21:23:29</span>
+                <span id="lastSavedBadge" class="empire-tag built">저장됨 21:30:22</span>
             </div>
 
             <div class="found-form">
@@ -2436,6 +2436,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                             <span>만물상점 즉시 리롤 &amp; 전품목 0원</span>
                         </button>
                     </div>
+                    <div style="margin-top:8px;display:flex;align-items:center;gap:8px;">
+                        <label for="adminBuffMinutesInput" style="font-size:11.5px;font-weight:800;color:#991b1b;white-space:nowrap;">⏱️ 버프 지속 시간(분):</label>
+                        <input type="number" id="adminBuffMinutesInput" min="1" max="1440" value="5" class="company-input" style="padding:7px 10px;font-size:12px;">
+                    </div>
                     <div class="company-actions" style="margin-top:8px;">
                         <button type="button" id="abuseMoney2xBtn" class="game-btn btn-emerald" onclick="toggleAdminAbuseBuff('money2x')">
                             <span>💸</span>
@@ -2550,16 +2554,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </div>
     </div>
 
-    <div id="toastNotice" class="toast-notice" role="status" aria-live="polite">🎅 전 서버 접속 유저에게 산타 컷씬을 발동했습니다!</div>
+    <div id="toastNotice" class="toast-notice" role="status" aria-live="polite">🛡️ 관리자 패널이 잠금 해제되었습니다!</div>
 
     <!-- 풀스크린 시네마틱 컷씬 오버레이 -->
     <div id="cineCutsceneOverlay" class="cine-cutscene-overlay" role="dialog" aria-modal="true" aria-label="시네마틱 컷씬">
         <div class="cine-rays" aria-hidden="true"></div>
         <div class="cine-card">
-            <div id="cineBadge" class="cine-badge">🌌 0.01% MYTHIC RELIC CUTSCENE</div>
-            <div><span id="cineEmoji" class="cine-emoji">🌌🏆⚡</span></div>
-            <h2 id="cineTitle" class="cine-title">무량대수의 성배 강림!</h2>
-            <p id="cineDesc" class="cine-desc">관리자 권한으로 무량대수의 성배를 획득했습니다!</p>
+            <div id="cineBadge" class="cine-badge">🎬 SPECIAL CUTSCENE</div>
+            <div><span id="cineEmoji" class="cine-emoji">🎉</span></div>
+            <h2 id="cineTitle" class="cine-title">대박 당첨!!</h2>
+            <p id="cineDesc" class="cine-desc">축하합니다! 엄청난 행운이 찾아왔습니다!</p>
             <button type="button" class="game-btn btn-primary" style="width:100%;" onclick="closeCinematicCutscene()">
                 <span>✨</span>
                 <span>확인하고 계속하기</span>
@@ -2580,7 +2584,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </div>
         <div class="santa-cine-stage">
             <img id="santaEventCutsceneGif" class="santa-cine-gif" style="display:none;" alt="산타의 따뜻한 크리스마스 선물 이야기">
-            <svg id="santaEventSvgScene" class="santa-svg-scene" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display: block;">
+            <svg id="santaEventSvgScene" class="santa-svg-scene" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <defs>
                     <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
                         <stop offset="0%" stop-color="#fde047" stop-opacity="0.7"></stop>
@@ -3369,17 +3373,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             const hourglassMult = (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.time_hourglass) ? 1.5 : 1;
             const abuseMult = (gameState.adminBuffs && gameState.adminBuffs.money2x) ? 2 : 1;
             return Math.floor(base * scarfMult * bpMult * hourglassMult * abuseMult);
-        }
-
-        function getCompanyTickIncome() {
-            if (!gameState.company) return 0;
-            const lvl = Math.max(1, Number(gameState.company.level) || 1);
-            // 1조 원 사옥 설립/강화 비용에 걸맞게 기본 500억 원 + 레벨당 1,500억 원씩 폭발적 수익 증가
-            const base = 50000000000 + (lvl - 1) * 150000000000;
-            const scarfMult = gameState.cookieItems.scarf ? 1.3 : 1;
-            const bpMult = (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.tower_blueprint) ? 1.35 : 1;
-            const abuseMult = (gameState.adminBuffs && gameState.adminBuffs.money2x) ? 2 : 1;
-            return Math.floor(base * scarfMult * bpMult * abuseMult);
         }
 
         function getCompanyTickIntervalMs() {
@@ -5068,7 +5061,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             adminSnowEnabled = !adminSnowEnabled;
             renderSnowfallLayer();
             syncAdminWeatherButtons();
-            showToast(adminSnowEnabled ? '❄️ 배경 눈 내리기 ON!' : '❄️ 배경 눈 내리기 OFF');
+            if (typeof window.syncGlobalWeather === 'function' && window.cloudReady) {
+                window.syncGlobalWeather({ snow: adminSnowEnabled, cookieRain: adminCookieRainEnabled });
+            }
+            showToast(adminSnowEnabled ? '❄️ 전 서버 배경 눈 내리기 ON!' : '❄️ 전 서버 배경 눈 내리기 OFF');
         }
 
         function toggleAdminCookieRain() {
@@ -5077,6 +5073,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 return;
             }
             adminCookieRainEnabled = !adminCookieRainEnabled;
+            applyCookieRainState(adminCookieRainEnabled);
+            syncAdminWeatherButtons();
+            if (typeof window.syncGlobalWeather === 'function' && window.cloudReady) {
+                window.syncGlobalWeather({ snow: adminSnowEnabled, cookieRain: adminCookieRainEnabled });
+            }
+            showToast(adminCookieRainEnabled ? '🍪 전 서버 쿠키비 ON! 초당 쿠키 +1 획득!' : '🍪 전 서버 쿠키비 OFF');
+        }
+
+        function applyCookieRainState(enabled) {
+            adminCookieRainEnabled = Boolean(enabled);
             renderCookieRainLayer();
             if (cookieRainPerSecTimer) {
                 clearInterval(cookieRainPerSecTimer);
@@ -5088,47 +5094,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     gameState.cookies += 1;
                     updateUI();
                 }, 1000);
-            }
-            syncAdminWeatherButtons();
-            showToast(adminCookieRainEnabled ? '🍪 쿠키비 ON! 초당 쿠키 +1 획득!' : '🍪 쿠키비 OFF');
-        }
-
-        function toggleClearedAchievementsOnly() {
-            showClearedAchievementsOnly = !showClearedAchievementsOnly;
-            const label = document.getElementById('toggleClearedAchievementsLabel');
-            if (label) {
-                label.textContent = showClearedAchievementsOnly ? '전체 업적 보기' : '클리어한 업적만 보기';
-            }
-            renderAchievements();
-        }
-
-        function renderAdminShout(shout, isNew = false) {
-            const banner = document.getElementById('adminShoutBanner');
-            const textEl = document.getElementById('adminShoutText');
-            const metaEl = document.getElementById('adminShoutMeta');
-            if (!banner || !shout || !shout.text) return;
-
-            if (textEl) textEl.textContent = shout.text;
-            if (metaEl) metaEl.textContent = shout.updatedAt || '';
-            banner.style.display = 'block';
-
-            if (shoutHideTimer) clearTimeout(shoutHideTimer);
-            shoutHideTimer = setTimeout(() => {
-                banner.style.display = 'none';
-            }, 5000);
-
-            if (isNew) {
-                shoutHistoryList.unshift({ text: shout.text, updatedAt: shout.updatedAt || '' });
-                shoutHistoryList = shoutHistoryList.slice(0, 5);
-                const histEl = document.getElementById('adminShoutHistory');
-                if (histEl) {
-                    histEl.textContent = '';
-                    shoutHistoryList.forEach((h) => {
-                        const row = document.createElement('div');
-                        row.textContent = `📣 [${h.updatedAt}] ${h.text}`;
-                        histEl.appendChild(row);
-                    });
-                }
             }
         }
 
@@ -5800,14 +5765,17 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         function toggleAdminAbuseBuff(key) {
             if (!gameState.adminUnlocked) return;
             const nextState = !gameState.adminBuffs[key];
+            const minInput = document.getElementById('adminBuffMinutesInput');
+            const minutes = Math.max(1, Math.min(1440, Math.floor(Number(minInput ? minInput.value : 5) || 5)));
+            const durationMs = minutes * 60 * 1000;
             gameState.adminBuffs[key] = nextState;
-            gameState.adminBuffEndsAt[key] = nextState ? Date.now() + ABUSE_BUFF_DURATION_MS : 0;
+            gameState.adminBuffEndsAt[key] = nextState ? Date.now() + durationMs : 0;
             if (typeof window.syncGlobalAbuseBuffs === 'function' && window.cloudReady) {
                 window.syncGlobalAbuseBuffs(gameState.adminBuffs, gameState.adminBuffEndsAt);
             }
             saveState();
             updateUI();
-            showToast(nextState ? `😈 [${key}] 5분 버프 ON!` : `😈 [${key}] 버프 OFF`);
+            showToast(nextState ? `😈 [${key}] 전 서버 ${minutes}분 버프 ON!` : `😈 [${key}] 전 서버 버프 OFF`);
         }
 
         function copyFullHtmlCode() {
@@ -5914,6 +5882,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 const shoutDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'global_shouts', 'latest_shout');
                 const cutsceneDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'global_cutscenes', 'latest_cutscene');
                 const globalBuffDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'global_abuse_buffs', 'active_buffs');
+                const globalWeatherDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'global_weather', 'active_weather');
                 const getPlayerSaveDocRef = (uid) => doc(db, 'artifacts', appId, 'users', uid, 'full_game_save', 'current');
 
                 window.pushMyCompanyRanking = async (force = false) => {
@@ -6104,6 +6073,69 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     }
                 );
 
+                // 실시간 전 서버 날씨(배경 눈 내리기, 쿠키비) 동기화
+                window.syncGlobalWeather = async (weather) => {
+                    const uid = window.currentUserId || currentUserId;
+                    if (!window.cloudReady || !uid) return false;
+                    try {
+                        await setDoc(globalWeatherDocRef, {
+                            snow: Boolean(weather && weather.snow),
+                            cookieRain: Boolean(weather && weather.cookieRain),
+                            updatedBy: uid,
+                            updatedAt: Date.now()
+                        });
+                        return true;
+                    } catch (e) {
+                        console.error('서버 전체 날씨 동기화 오류:', e);
+                        return false;
+                    }
+                };
+
+                onSnapshot(
+                    globalWeatherDocRef,
+                    (docSnap) => {
+                        if (!docSnap.exists()) return;
+                        const data = docSnap.data();
+                        if (!data) return;
+                        adminSnowEnabled = Boolean(data.snow);
+                        renderSnowfallLayer();
+                        if (typeof applyCookieRainState === 'function') {
+                            applyCookieRainState(Boolean(data.cookieRain));
+                        }
+                        if (typeof syncAdminWeatherButtons === 'function') {
+                            syncAdminWeatherButtons();
+                        }
+                    },
+                    (err) => {
+                        console.error('전 서버 날씨 구독 오류:', err);
+                    }
+                );
+
+                // 실시간 전 서버 버프(돈 2배, 쿠키 2배, 복권 50% 할인) 구독
+                onSnapshot(
+                    globalBuffDocRef,
+                    (docSnap) => {
+                        if (!docSnap.exists()) return;
+                        const data = docSnap.data();
+                        if (!data) return;
+                        const now = Date.now();
+                        gameState.adminBuffs = {
+                            money2x: Boolean(data.money2x) && (!data.money2xEndsAt || Number(data.money2xEndsAt) > now),
+                            cookie2x: Boolean(data.cookie2x) && (!data.cookie2xEndsAt || Number(data.cookie2xEndsAt) > now),
+                            ticketDiscount: Boolean(data.ticketDiscount) && (!data.ticketDiscountEndsAt || Number(data.ticketDiscountEndsAt) > now)
+                        };
+                        gameState.adminBuffEndsAt = {
+                            money2x: Number(data.money2xEndsAt) || 0,
+                            cookie2x: Number(data.cookie2xEndsAt) || 0,
+                            ticketDiscount: Number(data.ticketDiscountEndsAt) || 0
+                        };
+                        updateUI();
+                    },
+                    (err) => {
+                        console.error('전 서버 버프 구독 오류:', err);
+                    }
+                );
+
                 window.syncGlobalAbuseBuffs = async (buffs, endsAt) => {
                     const uid = window.currentUserId || currentUserId;
                     if (!window.cloudReady || !uid) return false;
@@ -6210,4 +6242,4 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         setupLiveMultiplayerSync();
     </script>
 
-<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797596600817" name="I0_1797596600817" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.ko.RTUH1ZiyuXI.O%2Fd%3D1%2Frs%3DAHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg%2Fm%3D__features__#id=I0_1797596600817&amp;_gfid=I0_1797596600817&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=25895622" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
+<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797597012823" name="I0_1797597012823" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.ko.RTUH1ZiyuXI.O%2Fd%3D1%2Frs%3DAHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg%2Fm%3D__features__#id=I0_1797597012823&amp;_gfid=I0_1797597012823&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=16753663" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
