@@ -3,7 +3,7 @@
         window.__firebase_config = firebaseConfig;
         window.__initial_auth_token = initialAuthToken;
         window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC0yNzEifSwiZXhwIjoxNzk3NTg3MTk1LCJpYXQiOjE3OTc1ODM1OTUsImFsZyI6IlJTMjU2In0.lmhQXnW9pgu7zH7adsbUo_c1Qm6tUoEJqgFNTCIsjEcx78QljXVjq4ZWu3NqtQ_Jxc2o0dJays2oQr2-8Huk-7kCmzSK5zfIBrG9l6PCCsADc33gO13nzUuWynVwBOvaBM8pJ85kMv8bM9OqL6-z702sYAjHkV5eGPpMpGSmOstoUmKsHVBFAKyxRB5sRSKenlBSRshO1x8ug8fYkTTzT3rlZEg1O5xZUIEGfwrsWPmvQLoUfjl2cTXbpjxVkzN3ms0-m5-kGV4Zg9ab3oOyjk5rVwlpr1MNxc0T3n9XU5zIndT2Z6puK-bJb_N0AnNs0lT9Vbqdue3l07bXzmskNw","c_760a28704882b0b1_index.html-271")</script><script data-bard-client-injected="true">
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTc4NjE5MjIzNzIwMzQ4ODY1MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc2MGEyODcwNDg4MmIwYjFfaW5kZXguaHRtbC02MjQifSwiZXhwIjoxNzk3NjAwMjAwLCJpYXQiOjE3OTc1OTY2MDAsImFsZyI6IlJTMjU2In0.gutg6JpCInTWdJraAmLgdTSMvEocynbJmqc_kXG00voSAJEVJqxVs1yrr6-RybvQW9YkFf3398CviKla3No4C959aFLUvG14q9YgON6-dFUOOggnxPPTf_yvcVDZkIgP_SQ72aqj0Fr_9VR1r5ezd5xLR_VlbdpnqeZ12P7bceBEbF7ZffI0BuaGi_T77xJDzrfrhSIfTsxGPlW12vxFpVbnzUWi80HmBFn2qmnWbZuazEvVHovOqP0H_tRaUs7_dBTfn4Ng9dTXyEchzLSA2cwC9HNu8dpEgSmZgtRMuADGk6bTgn83oFsFu7nFXPYwgeEQR1DEiN0agUEp12dkTg","c_760a28704882b0b1_index.html-624")</script><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -16,72 +16,65 @@
     }
   });
 </script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
-</script><script data-bard-client-injected="true">(function() {
-  const SCROLL_KEYS = new Set([
-    'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight',
-    ' ', 'Spacebar', 'PageUp', 'PageDown', 'Home', 'End',
-  ]);
-  const HORIZONTAL_KEYS = new Set(['ArrowLeft', 'ArrowRight']);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
 
-  function isTextEntryTarget(target) {
-    if (!target) return false;
-    const tagName = target.tagName;
-    return tagName === 'INPUT' || tagName === 'TEXTAREA' ||
-        tagName === 'SELECT' || target.isContentEditable === true;
-  }
+ MIT License
 
-  // An element absorbs the key only if it both overflows on the axis being
-  // scrolled and is configured to scroll on that axis. The cheap dimension
-  // test runs first because getComputedStyle forces a style recalc, and this
-  // runs on every keypress. Each axis is read from its own longhand: the
-  // 'overflow' shorthand serializes as two values when the axes differ, which
-  // is the common 'overflow-x: hidden; overflow-y: auto' pane.
-  function canScroll(node, horizontal) {
-    const overflows = horizontal ? node.scrollWidth > node.clientWidth
-                                 : node.scrollHeight > node.clientHeight;
-    if (!overflows) return false;
-    const style = window.getComputedStyle(node);
-    const overflow = horizontal ? style.overflowX : style.overflowY;
-    return overflow === 'auto' || overflow === 'scroll';
-  }
+ Copyright (c) 2017-2023 W.Y.
 
-  // Walks up from the event target so nested scrollers keep their behavior.
-  // <body> is included because pages that pin the root height make it the
-  // scroll container.
-  function hasScrollableAncestor(target, horizontal) {
-    let node = target;
-    while (node && node !== document.documentElement) {
-      if (canScroll(node, horizontal)) return true;
-      node = node.parentElement;
-    }
-    return false;
-  }
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
 
-  function rootCanScroll(horizontal) {
-    const scroller = document.scrollingElement || document.documentElement;
-    if (!scroller) return false;
-    // Tolerate a pixel of rounding so subpixel layouts do not look scrollable.
-    return horizontal ? scroller.scrollWidth > window.innerWidth + 1
-                      : scroller.scrollHeight > window.innerHeight + 1;
-  }
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
 
-  window.addEventListener('keydown', function(event) {
-    if (!SCROLL_KEYS.has(event.key)) return;
-    if (event.defaultPrevented) return;
-    // Alt and Meta turn arrows into browser history navigation, and Ctrl is
-    // reserved for shortcuts, so none of them are scroll intent.
-    if (event.altKey || event.metaKey || event.ctrlKey) return;
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
 
-    const target = event.target;
-    if (isTextEntryTarget(target)) return;
-
-    // Anything that can still absorb the scroll gets to keep it.
-    const horizontal = HORIZONTAL_KEYS.has(event.key);
-    if (rootCanScroll(horizontal)) return;
-    if (hasScrollableAncestor(target, horizontal)) return;
-
-    event.preventDefault();
-  }, {capture: true, passive: false});
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
 })();</script><script data-bard-client-injected="true">(function() {
   // Ensure this script is executed only once
   if (window.firebaseAuthBridgeScriptLoaded) {
@@ -1637,12 +1630,270 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             animation-iteration-count: infinite;
             filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.35));
         }
+
+        /* 시네마틱 풀스크린 컷씬 (대박/설립/성배/관리자) */
+        .cine-cutscene-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 1500;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            text-align: center;
+            color: #ffffff;
+            background: radial-gradient(circle at center, rgba(251, 191, 36, 0.22) 0%, rgba(15, 23, 42, 0.96) 62%, #020617 100%);
+            overflow: hidden;
+        }
+
+        .cine-cutscene-overlay.active {
+            display: flex;
+            animation: cineFadeIn 0.28s ease-out;
+        }
+
+        @keyframes cineFadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes cinePulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.14) rotate(4deg); }
+        }
+
+        @keyframes cineRays {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .cine-rays {
+            position: absolute;
+            width: 140vmax;
+            height: 140vmax;
+            background: repeating-conic-gradient(
+                from 0deg,
+                rgba(253, 224, 71, 0.14) 0deg 10deg,
+                transparent 10deg 24deg
+            );
+            animation: cineRays 14s linear infinite;
+            pointer-events: none;
+        }
+
+        .cine-card {
+            position: relative;
+            z-index: 2;
+            max-width: 520px;
+            width: 100%;
+            background: rgba(15, 23, 42, 0.88);
+            border: 2.5px solid #fbbf24;
+            border-radius: 28px;
+            padding: 28px 22px;
+            box-shadow: 0 0 60px rgba(251, 191, 36, 0.35), 0 24px 60px rgba(0, 0, 0, 0.65);
+        }
+
+        .cine-emoji {
+            font-size: 72px;
+            line-height: 1.1;
+            display: inline-block;
+            animation: cinePulse 0.9s ease-in-out infinite;
+        }
+
+        .cine-badge {
+            display: inline-block;
+            margin-bottom: 10px;
+            padding: 5px 14px;
+            border-radius: 999px;
+            background: rgba(251, 191, 36, 0.2);
+            border: 1px solid #fde047;
+            color: #fde047;
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+        }
+
+        .cine-title {
+            margin: 12px 0 8px;
+            font-size: clamp(24px, 5vw, 32px);
+            font-weight: 900;
+            color: #fde047;
+            text-shadow: 0 4px 18px rgba(251, 191, 36, 0.45);
+        }
+
+        .cine-desc {
+            margin: 0 0 18px;
+            font-size: 14px;
+            font-weight: 700;
+            color: #e2e8f0;
+            line-height: 1.5;
+        }
+
+        /* 산타의 비밀 보물 상자 시네마틱 컷씬 */
+        .santa-cine-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 1600;
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            background: #020308;
+            color: #ffffff;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .santa-cine-overlay.active {
+            display: flex;
+            animation: cineFadeIn 0.35s ease-out;
+        }
+
+        .santa-cine-topbar {
+            position: relative;
+            z-index: 3;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.96) 0%, rgba(12, 10, 6, 0.88) 100%);
+            border-bottom: 1.5px solid rgba(251, 191, 36, 0.55);
+            padding: 14px 16px;
+            text-align: center;
+        }
+
+        .santa-cine-top-title {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: clamp(16px, 3.8vw, 24px);
+            font-weight: 900;
+            letter-spacing: 0.08em;
+            color: #fde68a;
+            text-shadow: 0 0 16px rgba(251, 191, 36, 0.55);
+        }
+
+        .santa-cine-top-sub {
+            margin-top: 3px;
+            font-size: clamp(11px, 2.4vw, 13px);
+            font-weight: 700;
+            color: #fef3c7;
+            opacity: 0.92;
+        }
+
+        .santa-cine-skip-btn {
+            position: absolute;
+            top: 50%;
+            right: 14px;
+            transform: translateY(-50%);
+            background: rgba(15, 23, 42, 0.82);
+            color: #f8fafc;
+            border: 1.5px solid rgba(253, 224, 71, 0.65);
+            border-radius: 10px;
+            padding: 6px 12px;
+            font-family: inherit;
+            font-size: 11.5px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+        .santa-cine-stage {
+            position: relative;
+            flex: 1;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at center, #3b1d1d 0%, #1e1424 55%, #090b14 100%);
+            overflow: hidden;
+        }
+
+        .santa-cine-gif {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+            z-index: 1;
+        }
+
+        @keyframes santaSway {
+            0%, 100% { transform: translateY(0) rotate(-1.8deg) scale(1); }
+            50% { transform: translateY(-8px) rotate(1.8deg) scale(1.03); }
+        }
+
+        @keyframes sparkleFloat {
+            0%, 100% { opacity: 0.35; transform: scale(0.85) translateY(0); }
+            50% { opacity: 1; transform: scale(1.2) translateY(-10px); }
+        }
+
+        .santa-svg-scene {
+            width: 100%;
+            max-width: 780px;
+            height: 100%;
+            max-height: 460px;
+            z-index: 1;
+        }
+
+        .santa-sway-group {
+            transform-origin: 300px 260px;
+            animation: santaSway 3.2s ease-in-out infinite;
+        }
+
+        .santa-sparkle {
+            animation: sparkleFloat 2.1s ease-in-out infinite;
+        }
+
+        .santa-cine-bottom {
+            position: relative;
+            z-index: 3;
+            background: rgba(0, 0, 0, 0.94);
+            border-top: 1.5px solid rgba(251, 191, 36, 0.45);
+            padding: 16px 18px 20px;
+            text-align: center;
+        }
+
+        .santa-cine-ko {
+            font-size: clamp(14px, 3.2vw, 19px);
+            font-weight: 900;
+            color: #fde047;
+            line-height: 1.45;
+            word-break: keep-all;
+        }
+
+        .santa-cine-en {
+            margin-top: 4px;
+            font-size: clamp(11.5px, 2.3vw, 14px);
+            color: #cbd5e1;
+            font-weight: 600;
+        }
+
+        .santa-cine-event {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 5px 14px;
+            border-radius: 999px;
+            background: rgba(251, 191, 36, 0.16);
+            border: 1px solid rgba(251, 191, 36, 0.55);
+            color: #fde68a;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        @keyframes blinkTap {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.35; }
+        }
+
+        .santa-cine-tap {
+            margin-top: 8px;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #94a3b8;
+            animation: blinkTap 1.4s ease-in-out infinite;
+        }
     </style>
-<script src="https://apis.google.com/js/api.js?onload=__iframefcb870261" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
+<script src="https://apis.google.com/js/api.js?onload=__iframefcb914190" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
 <body>
     <!-- 배경 눈 내리기 & 쿠키비 컨테이너 -->
-    <div id="snowfallLayer" class="weather-effect-layer" style="display: block;" aria-hidden="true"><span class="falling-flake" style="left: 0%; font-size: 14px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: 0s;">❄️</span><span class="falling-flake" style="left: 5.7%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -0.9s;">•</span><span class="falling-flake" style="left: 11.4%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: -1.8s;">•</span><span class="falling-flake" style="left: 17.1%; font-size: 23px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -2.7s;">❄️</span><span class="falling-flake" style="left: 22.8%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 11.6s; animation-delay: -3.6s;">•</span><span class="falling-flake" style="left: 18.5%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 13s; animation-delay: -4.5s;">•</span><span class="falling-flake" style="left: 24.2%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: -5.4s;">❄️</span><span class="falling-flake" style="left: 29.9%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -6.3s;">•</span><span class="falling-flake" style="left: 35.6%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: 0s;">•</span><span class="falling-flake" style="left: 41.3%; font-size: 17px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -0.9s;">❄️</span><span class="falling-flake" style="left: 37%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 11.6s; animation-delay: -1.8s;">•</span><span class="falling-flake" style="left: 42.7%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 13s; animation-delay: -2.7s;">•</span><span class="falling-flake" style="left: 48.4%; font-size: 14px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: -3.6s;">❄️</span><span class="falling-flake" style="left: 54.1%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -4.5s;">•</span><span class="falling-flake" style="left: 59.8%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: -5.4s;">•</span><span class="falling-flake" style="left: 55.5%; font-size: 23px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -6.3s;">❄️</span><span class="falling-flake" style="left: 61.2%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 11.6s; animation-delay: 0s;">•</span><span class="falling-flake" style="left: 66.9%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 13s; animation-delay: -0.9s;">•</span><span class="falling-flake" style="left: 72.6%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: -1.8s;">❄️</span><span class="falling-flake" style="left: 78.3%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -2.7s;">•</span><span class="falling-flake" style="left: 74%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: -3.6s;">•</span><span class="falling-flake" style="left: 79.7%; font-size: 17px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -4.5s;">❄️</span><span class="falling-flake" style="left: 85.4%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 11.6s; animation-delay: -5.4s;">•</span><span class="falling-flake" style="left: 91.1%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 13s; animation-delay: -6.3s;">•</span><span class="falling-flake" style="left: 96.8%; font-size: 14px; color: rgb(255, 255, 255); animation-duration: 6s; animation-delay: 0s;">❄️</span><span class="falling-flake" style="left: 92.5%; font-size: 20px; color: rgb(255, 255, 255); animation-duration: 7.4s; animation-delay: -0.9s;">•</span><span class="falling-flake" style="left: 98.2%; font-size: 24px; color: rgb(255, 255, 255); animation-duration: 8.8s; animation-delay: -1.8s;">•</span><span class="falling-flake" style="left: 3.9%; font-size: 23px; color: rgb(255, 255, 255); animation-duration: 10.2s; animation-delay: -2.7s;">❄️</span></div>
-    <div id="cookieRainLayer" class="weather-effect-layer cookie-rain-layer" style="display: block;" aria-hidden="true"><span class="falling-cookie" style="left: 0%; font-size: 20px; animation-duration: 3.2s; animation-delay: 0s;">🍪</span><span class="falling-cookie" style="left: 7.6%; font-size: 24px; animation-duration: 3.9s; animation-delay: -0.55s;">🍪</span><span class="falling-cookie" style="left: 15.2%; font-size: 28px; animation-duration: 4.6s; animation-delay: -1.1s;">🍪</span><span class="falling-cookie" style="left: 22.8%; font-size: 32px; animation-duration: 5.3s; animation-delay: -1.65s;">🍪</span><span class="falling-cookie" style="left: 18.4%; font-size: 20px; animation-duration: 6s; animation-delay: -2.2s;">🍪</span><span class="falling-cookie" style="left: 26%; font-size: 24px; animation-duration: 3.2s; animation-delay: -2.75s;">🍪</span><span class="falling-cookie" style="left: 33.6%; font-size: 28px; animation-duration: 3.9s; animation-delay: -3.3s;">🍪</span><span class="falling-cookie" style="left: 41.2%; font-size: 32px; animation-duration: 4.6s; animation-delay: 0s;">🍪</span><span class="falling-cookie" style="left: 36.8%; font-size: 20px; animation-duration: 5.3s; animation-delay: -0.55s;">🍪</span><span class="falling-cookie" style="left: 44.4%; font-size: 24px; animation-duration: 6s; animation-delay: -1.1s;">🍪</span><span class="falling-cookie" style="left: 52%; font-size: 28px; animation-duration: 3.2s; animation-delay: -1.65s;">🍪</span><span class="falling-cookie" style="left: 59.6%; font-size: 32px; animation-duration: 3.9s; animation-delay: -2.2s;">🍪</span><span class="falling-cookie" style="left: 55.2%; font-size: 20px; animation-duration: 4.6s; animation-delay: -2.75s;">🍪</span><span class="falling-cookie" style="left: 62.8%; font-size: 24px; animation-duration: 5.3s; animation-delay: -3.3s;">🍪</span><span class="falling-cookie" style="left: 70.4%; font-size: 28px; animation-duration: 6s; animation-delay: 0s;">🍪</span><span class="falling-cookie" style="left: 78%; font-size: 32px; animation-duration: 3.2s; animation-delay: -0.55s;">🍪</span><span class="falling-cookie" style="left: 73.6%; font-size: 20px; animation-duration: 3.9s; animation-delay: -1.1s;">🍪</span><span class="falling-cookie" style="left: 81.2%; font-size: 24px; animation-duration: 4.6s; animation-delay: -1.65s;">🍪</span><span class="falling-cookie" style="left: 88.8%; font-size: 28px; animation-duration: 5.3s; animation-delay: -2.2s;">🍪</span><span class="falling-cookie" style="left: 96.4%; font-size: 32px; animation-duration: 6s; animation-delay: -2.75s;">🍪</span><span class="falling-cookie" style="left: 92%; font-size: 20px; animation-duration: 3.2s; animation-delay: -3.3s;">🍪</span><span class="falling-cookie" style="left: 1.6%; font-size: 24px; animation-duration: 3.9s; animation-delay: 0s;">🍪</span></div>
+    <div id="snowfallLayer" class="weather-effect-layer" style="display:none;" aria-hidden="true"></div>
+    <div id="cookieRainLayer" class="weather-effect-layer cookie-rain-layer" style="display:none;" aria-hidden="true"></div>
 
     <div class="page-wrap">
         <!-- 최상단 관리자 공지사항 토글 버튼 & 펼침 패널 -->
@@ -1680,7 +1931,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             </div>
             <div class="stat-card">
                 <div class="stat-label">보유 쿠키</div>
-                <div id="cookieDisplay" class="stat-value">🍪 15개</div>
+                <div id="cookieDisplay" class="stat-value">🍪 0개</div>
             </div>
             <div class="stat-card">
                 <div class="stat-label">누적 당첨금</div>
@@ -1701,11 +1952,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </section>
 
         <section class="prize-table-strip" aria-label="등수별 상금 안내">
-            <div class="prize-chip"><strong>1등</strong><span id="prize1Label">10억원</span></div>
-            <div class="prize-chip"><strong>2등</strong><span id="prize2Label">1억원</span></div>
-            <div class="prize-chip"><strong>3등</strong><span id="prize3Label">100만원</span></div>
-            <div class="prize-chip"><strong>4등</strong><span id="prize4Label">5,000원</span></div>
-            <div class="prize-chip"><strong>5등</strong><span id="prize5Label">1,000원</span></div>
+            <div class="prize-chip"><strong>1등</strong><span id="prize1Label">60억원</span></div>
+            <div class="prize-chip"><strong>2등</strong><span id="prize2Label">6억원</span></div>
+            <div class="prize-chip"><strong>3등</strong><span id="prize3Label">600만원</span></div>
+            <div class="prize-chip"><strong>4등</strong><span id="prize4Label">3만원</span></div>
+            <div class="prize-chip"><strong>5등</strong><span id="prize5Label">6,000원</span></div>
             <div class="prize-chip"><strong>꽝</strong><span>0원</span></div>
             <div class="prize-table-corner-odds">
                 <span>일반: <strong>1등 0.15% · 2등 0.85% · 3등 4% · 4등 11% · 5등 23% · 꽝 61%</strong></span>
@@ -1717,7 +1968,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <section class="ticket-shell" aria-label="스크래치 복권">
             <div class="ticket-meta">
                 <span>복권 등급 <span id="ticketTierBadge" class="ticket-serial">Lv.1 일반 복권 (1배)</span> · 번호 <span id="ticketNoDisplay" class="ticket-serial">#0001</span></span>
-                <span>긁힌 면적 <strong id="scratchPercentDisplay">10%</strong></span>
+                <span>긁힌 면적 <strong id="scratchPercentDisplay">0%</strong></span>
             </div>
 
             <div class="canvas-stage" id="canvasStage">
@@ -1775,7 +2026,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         산타 복권을 긁을 때마다 <strong>10% 확률로 쿠키 1~100개</strong>가 랜덤 드롭됩니다!
                     </p>
                 </div>
-                <span id="santaCookieBadge" class="empire-tag built">보유 🍪 15개</span>
+                <span id="santaCookieBadge" class="empire-tag built">보유 🍪 0개</span>
             </div>
 
             <div class="santa-slots-grid">
@@ -1824,13 +2075,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             </div>
 
             <div class="action-row" style="margin-top:10px;">
-                <button type="button" id="sellOneCookieBtn" class="game-btn btn-primary" onclick="sellCookiesForCash(1)">
+                <button type="button" id="sellOneCookieBtn" class="game-btn btn-primary" onclick="sellCookiesForCash(1)" disabled="">
                     <span>🍪</span>
                     <span>쿠키 1개 팔기 (+₩1,000,000)</span>
                 </button>
-                <button type="button" id="sellAllCookiesBtn" class="game-btn btn-work" onclick="sellCookiesForCash('all')">
+                <button type="button" id="sellAllCookiesBtn" class="game-btn btn-work" onclick="sellCookiesForCash('all')" disabled="">
                     <span>💰</span>
-                    <span id="sellAllCookiesBtnLabel">쿠키 전부 팔기 (+1,500만원)</span>
+                    <span id="sellAllCookiesBtnLabel">쿠키 전부 팔기 (+0원)</span>
                 </button>
             </div>
 
@@ -1975,7 +2226,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 </button>
             </div>
 
-            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip ">🔒 첫 막노동 출근 (1회)</span><span class="achieve-chip ">🔒 성실한 현장 인부 (10회)</span><span class="achieve-chip ">🔒 건설 대기업 회장 (노가다 Lv.6)</span><span class="achieve-chip ">🔒 복권 강화 입문 (Lv.2)</span><span class="achieve-chip ">🔒 조 단위 복권 부자 (Lv.6)</span><span class="achieve-chip ">🔒 아승기 초월자 (Lv.17)</span><span class="achieve-chip ">🔒 무량대수 창조주 (Lv.22)</span><span class="achieve-chip ">🔒 누적 당첨 10억 원 돌파</span><span class="achieve-chip ">🔒 누적 당첨 1조 원 돌파</span><span class="achieve-chip ">🔒 쿠키 100개 수집</span><span class="achieve-chip ">🔒 산타 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 만물상점 장비 보유</span><span class="achieve-chip ">🔒 0.01% 무량대수의 성배 획득</span><span class="achieve-chip ">🔒 1조 원 회사 설립</span><span class="achieve-chip ">🔒 랜드마크 사옥 Lv.5 달성</span><span class="achieve-chip ">🔒 지하 비밀 카지노 입장</span></div>
+            <div id="achievementsBox" class="achieve-list"><span class="achieve-chip ">🔒 첫 막노동 출근 (1회)</span><span class="achieve-chip ">🔒 성실한 현장 인부 (10회)</span><span class="achieve-chip ">🔒 건설 대기업 회장 (노가다 Lv.6)</span><span class="achieve-chip ">🔒 복권 강화 입문 (Lv.2)</span><span class="achieve-chip ">🔒 조 단위 복권 부자 (Lv.6)</span><span class="achieve-chip ">🔒 아승기 초월자 (Lv.17)</span><span class="achieve-chip ">🔒 무량대수 창조주 (Lv.22)</span><span class="achieve-chip ">🔒 누적 당첨 10억 원 돌파</span><span class="achieve-chip ">🔒 누적 당첨 1조 원 돌파</span><span class="achieve-chip ">🔒 쿠키 100개 수집</span><span class="achieve-chip ">🔒 산타 쿠키 상점 아이템 보유</span><span class="achieve-chip ">🔒 만물상점 장비 보유</span><span class="achieve-chip done">✅ 0.01% 무량대수의 성배 획득</span><span class="achieve-chip ">🔒 1조 원 회사 설립</span><span class="achieve-chip ">🔒 랜드마크 사옥 Lv.5 달성</span><span class="achieve-chip ">🔒 지하 비밀 카지노 입장</span></div>
         </section>
 
         <!-- 30분마다 새로고침되는 만물상점 (0.01% 초희귀 아이템 포함) -->
@@ -1987,18 +2238,30 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         30분마다 진열 상품이 새로고침됩니다! <strong>0.01% 확률</strong>로 [무량대수의 성배]가 입고됩니다.
                     </p>
                 </div>
-                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 26:18</span>
+                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 29:41</span>
             </div>
 
-            <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">⚡ 초전도 착암기</div><div class="shop-item-desc">막노동 일당 영구 +50% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (🍪 50개)</button></div><div class="shop-item"><div><div class="shop-item-name">🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 영구 +25% 보너스</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (5,000만원)</button></div></div>
+            <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">💎 심연의 다이아몬드</div><div class="shop-item-desc">막노동 일당 영구 +100% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (🍪 150개)</button></div></div>
 
             <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-                <span id="mythicRelicStatus" style="font-size:11.5px;font-weight:800;color:#4f46e5;">✨ 0.01% 초희귀 유물 미보유</span>
+                <span id="mythicRelicStatus" style="font-size:11.5px;font-weight:800;color:#4f46e5;">🌌 [무량대수의 성배] 보유 중! (당첨금 +500%)</span>
                 <button type="button" id="rerollShopBtn" class="game-btn btn-secondary" style="padding: 10px 16px; font-size: 12.5px; touch-action: manipulation; opacity: 0.75;" onclick="manualRerollShop()">
                     <span>🔄</span>
-                    <span id="rerollShopBtnLabel">상점 즉시 새로고침 (🍪 30개 · 보유 15개)</span>
+                    <span id="rerollShopBtnLabel">상점 즉시 새로고침 (🍪 30개 · 보유 0개)</span>
                 </button>
             </div>
+        </section>
+
+        <!-- 유물 보관함 -->
+        <section class="section-card" aria-label="유물 보관함">
+            <div class="empire-top">
+                <div>
+                    <h2 class="empire-title">🏛️ 유물 보관함</h2>
+                    <p class="empire-sub">지금까지 모은 희귀 유물과 영구 보너스 효과를 한눈에 확인하세요!</p>
+                </div>
+                <span id="relicCountBadge" class="empire-tag built">보유 1/8</span>
+            </div>
+            <div id="relicInventoryGrid" class="shop-grid"><div class="shop-item" style="opacity: 1; border-color: rgb(16, 185, 129); background: rgb(236, 253, 245);"><div class="shop-item-name">✅ 🌌 무량대수의 성배</div><div class="shop-item-desc">모든 복권 당첨금 +500% 영구 증가 (0.01% 초희귀)</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 +25% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 👑 황금 왕관</div><div class="shop-item-desc">모든 복권 당첨금 +100% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 📐 초고층 사옥 설계도</div><div class="shop-item-desc">회사 자동 수익 +35% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 ⏳ 시간의 모래시계</div><div class="shop-item-desc">회사 자동 수익 +50% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 ⚡ 초전도 착암기</div><div class="shop-item-desc">막노동 일당 +50% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 💎 심연의 다이아몬드</div><div class="shop-item-desc">막노동 일당 +100% 영구 증가</div></div><div class="shop-item" style="opacity: 0.62; border-color: rgb(203, 213, 225); background: rgb(248, 250, 252);"><div class="shop-item-name">🔒 🔔 산타의 황금 방울</div><div class="shop-item-desc">산타 복권 쿠키 드롭 2배 (영구)</div></div></div>
         </section>
 
         <!-- 글로벌 회사 가치 랭킹 -->
@@ -2040,7 +2303,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">💾 나만의 저장 코드 만들기 &amp; 불러오기</h2>
                     <p class="empire-sub">원하는 저장 코드 이름(예: <strong>내세이브1</strong>)을 직접 만들어 저장하고, 나중에 그 코드 이름만 입력해 불러오세요!</p>
                 </div>
-                <span id="lastSavedBadge" class="empire-tag built">저장됨 17:50:18</span>
+                <span id="lastSavedBadge" class="empire-tag built">저장됨 21:23:29</span>
             </div>
 
             <div class="found-form">
@@ -2176,34 +2439,55 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <div class="company-actions" style="margin-top:8px;">
                         <button type="button" id="abuseMoney2xBtn" class="game-btn btn-emerald" onclick="toggleAdminAbuseBuff('money2x')">
                             <span>💸</span>
-                            <span id="abuseMoney2xLabel">돈 2배 OFF (5분)</span>
+                            <span id="abuseMoney2xLabel">돈 2배 OFF</span>
                         </button>
                         <button type="button" id="abuseCookie2xBtn" class="game-btn btn-secondary" onclick="toggleAdminAbuseBuff('cookie2x')">
                             <span>🍪</span>
-                            <span id="abuseCookie2xLabel">쿠키 2배 OFF (5분)</span>
+                            <span id="abuseCookie2xLabel">쿠키 2배 OFF</span>
                         </button>
                     </div>
                     <div class="company-actions" style="margin-top:8px;">
                         <button type="button" id="abuseDiscountBtn" class="game-btn btn-primary" style="grid-column:1 / -1;" onclick="toggleAdminAbuseBuff('ticketDiscount')">
                             <span>🎟️</span>
-                            <span id="abuseDiscountLabel">복권 50% 할인 OFF (5분)</span>
+                            <span id="abuseDiscountLabel">복권 50% 할인 OFF</span>
                         </button>
                     </div>
                     <div class="company-actions" style="margin-top:8px;">
                         <button type="button" id="adminSnowToggleBtn" class="game-btn btn-secondary" onclick="toggleAdminSnowfall()">
                             <span>❄️</span>
-                            <span id="adminSnowToggleLabel">배경 눈 내리기 ON</span>
+                            <span id="adminSnowToggleLabel">배경 눈 내리기 OFF</span>
                         </button>
                         <button type="button" id="adminCookieRainToggleBtn" class="game-btn btn-primary" onclick="toggleAdminCookieRain()">
                             <span>🍪</span>
-                            <span id="adminCookieRainToggleLabel">쿠키비(초당 +1) ON</span>
+                            <span id="adminCookieRainToggleLabel">쿠키비(초당 +1) OFF</span>
                         </button>
                     </div>
                     <div class="company-actions" style="margin-top:8px;">
                         <button type="button" id="adminRainingTacoToggleBtn" class="game-btn btn-emerald" style="grid-column:1 / -1;" onclick="toggleAdminRainingTaco()">
-                            <span>🎮</span>
-                            <span id="adminRainingTacoToggleLabel">로블록스 노래 OFF</span>
+                            <span>🌮</span>
+                            <span id="adminRainingTacoToggleLabel">Raining Tacos 노래 OFF</span>
                         </button>
+                    </div>
+                    <div class="company-actions" style="margin-top:8px;">
+                        <button type="button" class="game-btn btn-santa" style="grid-column:1 / -1;" onclick="triggerGlobalAbuseCutscene()">
+                            <span>🎬</span>
+                            <span>전 서버 어드민 어뷰즈 컷씬 발동!</span>
+                        </button>
+                    </div>
+                    <div class="company-actions" style="margin-top:8px;">
+                        <button type="button" class="game-btn btn-emerald" style="grid-column:1 / -1;" onclick="triggerGlobalSantaGiftCutscene()">
+                            <span>🎅</span>
+                            <span>전 서버 산타 컷씬 켜기</span>
+                        </button>
+                    </div>
+                    <div style="margin-top:10px;padding:10px;border-radius:12px;background:#fff7ed;border:1px solid #fdba74;">
+                        <div style="font-size:12px;font-weight:900;color:#9a3412;margin-bottom:6px;">🎬 산타 컷씬 GIF 설정 (선택)</div>
+                        <input type="file" id="santaCutsceneGifFile" accept="image/gif,image/png,image/jpeg,image/webp" onchange="handleSantaCutsceneGifUpload(event)" style="width:100%;font-size:11.5px;margin-bottom:6px;">
+                        <div class="found-form" style="margin-top:4px;">
+                            <input type="text" id="santaCutsceneGifUrl" placeholder="또는 GIF/이미지 URL 붙여넣기" class="company-input" style="padding:8px 10px;font-size:12px;">
+                            <button type="button" class="game-btn btn-secondary" style="padding:8px 12px;font-size:11.5px;white-space:nowrap;" onclick="clearSantaCutsceneGif()">초기화</button>
+                        </div>
+                        <div id="santaCutsceneGifStatus" style="margin-top:4px;font-size:11px;font-weight:700;color:#c2410c;">기본 애니메이션 산타 보물 상자 씬 사용 중</div>
                     </div>
                 </div>
 
@@ -2266,7 +2550,104 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </div>
     </div>
 
-    <div id="toastNotice" class="toast-notice show" role="status" aria-live="polite">📋 전체 HTML 코드가 복사되었습니다!</div>
+    <div id="toastNotice" class="toast-notice" role="status" aria-live="polite">🎅 전 서버 접속 유저에게 산타 컷씬을 발동했습니다!</div>
+
+    <!-- 풀스크린 시네마틱 컷씬 오버레이 -->
+    <div id="cineCutsceneOverlay" class="cine-cutscene-overlay" role="dialog" aria-modal="true" aria-label="시네마틱 컷씬">
+        <div class="cine-rays" aria-hidden="true"></div>
+        <div class="cine-card">
+            <div id="cineBadge" class="cine-badge">🌌 0.01% MYTHIC RELIC CUTSCENE</div>
+            <div><span id="cineEmoji" class="cine-emoji">🌌🏆⚡</span></div>
+            <h2 id="cineTitle" class="cine-title">무량대수의 성배 강림!</h2>
+            <p id="cineDesc" class="cine-desc">관리자 권한으로 무량대수의 성배를 획득했습니다!</p>
+            <button type="button" class="game-btn btn-primary" style="width:100%;" onclick="closeCinematicCutscene()">
+                <span>✨</span>
+                <span>확인하고 계속하기</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- 산타의 비밀 보물 상자 시네마틱 컷씬 오버레이 -->
+    <div id="santaEventCutsceneOverlay" class="santa-cine-overlay" role="dialog" aria-modal="true" aria-label="산타의 비밀 보물 상자 컷씬" onclick="closeSantaEventCutscene()">
+        <div class="santa-cine-topbar" onclick="event.stopPropagation()">
+            <div class="santa-cine-top-title">
+                <span>❄️</span>
+                <span>SPECIAL EVENT CUTSCENE</span>
+                <span>❄️</span>
+            </div>
+            <div class="santa-cine-top-sub">산타의 비밀 보물 상자 (Santa's Secret Treasure Box)</div>
+            <button type="button" class="santa-cine-skip-btn" onclick="closeSantaEventCutscene()">SKIP [▶]</button>
+        </div>
+        <div class="santa-cine-stage">
+            <img id="santaEventCutsceneGif" class="santa-cine-gif" style="display:none;" alt="산타의 따뜻한 크리스마스 선물 이야기">
+            <svg id="santaEventSvgScene" class="santa-svg-scene" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display: block;">
+                <defs>
+                    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#fde047" stop-opacity="0.7"></stop>
+                        <stop offset="100%" stop-color="#fde047" stop-opacity="0"></stop>
+                    </radialGradient>
+                </defs>
+                <circle cx="480" cy="240" r="180" fill="url(#goldGlow)" class="santa-sparkle"></circle>
+                <circle cx="290" cy="180" r="140" fill="#ef4444" opacity="0.16"></circle>
+                <!-- 따뜻한 가로등 -->
+                <rect x="650" y="60" width="12" height="280" fill="#451a03"></rect>
+                <circle cx="656" cy="110" r="34" fill="#fbbf24" opacity="0.35" class="santa-sparkle"></circle>
+                <rect x="640" y="92" width="32" height="36" rx="6" fill="#fef08a" stroke="#78350f" stroke-width="4"></rect>
+                <!-- 움직이는 산타 캐릭터 -->
+                <g class="santa-sway-group">
+                    <ellipse cx="290" cy="318" rx="95" ry="70" fill="#ef4444"></ellipse>
+                    <!-- 둥글고 포근한 모자 -->
+                    <path d="M210 212 Q290 118 370 212 Z" fill="#dc2626"></path>
+                    <circle cx="372" cy="204" r="20" fill="#ffffff"></circle>
+                    <rect x="212" y="194" width="156" height="28" rx="14" fill="#ffffff"></rect>
+                    <!-- 얼굴 -->
+                    <circle cx="290" cy="246" r="56" fill="#ffedd5"></circle>
+                    <!-- 폭신한 수염 -->
+                    <path d="M236 254 Q290 342 344 254 Q320 282 290 274 Q260 282 236 254 Z" fill="#ffffff"></path>
+                    <!-- 하얀 눈썹 -->
+                    <path d="M254 218 Q266 211 278 218" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"></path>
+                    <path d="M302 218 Q314 211 326 218" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"></path>
+                    <!-- 웃는 눈 -->
+                    <path d="M259 233 Q268 224 277 233" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round"></path>
+                    <path d="M303 233 Q312 224 321 233" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round"></path>
+                    <!-- 동그란 안경테 -->
+                    <circle cx="268" cy="232" r="11" fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0.85"></circle>
+                    <circle cx="312" cy="232" r="11" fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0.85"></circle>
+                    <line x1="279" y1="232" x2="301" y2="232" stroke="#fbbf24" stroke-width="2.5" opacity="0.85"></line>
+                    <!-- 발그레한 볼터치 -->
+                    <ellipse cx="250" cy="252" rx="10" ry="6" fill="#fca5a5" opacity="0.7"></ellipse>
+                    <ellipse cx="330" cy="252" rx="10" ry="6" fill="#fca5a5" opacity="0.7"></ellipse>
+                    <!-- 귀엽고 동그란 코 -->
+                    <circle cx="290" cy="246" r="10" fill="#fb7185"></circle>
+                    <circle cx="287" cy="243" r="3" fill="#ffe4e6"></circle>
+                    <!-- 따뜻한 미소 -->
+                    <path d="M276 266 Q290 278 304 266" fill="none" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"></path>
+                </g>
+                <!-- 보물 상자와 황금 왕관 -->
+                <g transform="translate(420, 220)">
+                    <rect x="0" y="45" width="190" height="105" rx="14" fill="#78350f" stroke="#d97706" stroke-width="5"></rect>
+                    <path d="M0 55 Q95 -20 190 55 Z" fill="#92400e" stroke="#fbbf24" stroke-width="5"></path>
+                    <circle cx="95" cy="95" r="18" fill="#fbbf24"></circle>
+                    <!-- 황금 왕관 -->
+                    <path d="M-95 140 L-85 88 L-58 112 L-35 76 L-12 112 L15 88 L25 140 Z" fill="#facc15" stroke="#b45309" stroke-width="4"></path>
+                    <circle cx="-35" cy="118" r="7" fill="#ef4444"></circle>
+                    <circle cx="-68" cy="122" r="6" fill="#3b82f6"></circle>
+                    <circle cx="-2" cy="122" r="6" fill="#10b981"></circle>
+                </g>
+                <!-- 반짝이는 별빛 -->
+                <text x="140" y="130" font-size="28" class="santa-sparkle">✨</text>
+                <text x="470" y="150" font-size="34" class="santa-sparkle" style="animation-delay:0.6s;">✨</text>
+                <text x="610" y="210" font-size="26" class="santa-sparkle" style="animation-delay:1.1s;">⭐</text>
+                <text x="360" y="120" font-size="22" class="santa-sparkle" style="animation-delay:0.3s;">❄️</text>
+            </svg>
+        </div>
+        <div class="santa-cine-bottom">
+            <div id="santaEventCutsceneKo" class="santa-cine-ko">산타클로스: "허허... 이 귀한 보물들을 전 서버의 모든 아이들에게 아낌없이 나누어 주마!"</div>
+            <div class="santa-cine-en">"Ho ho ho... I shall share these precious treasures with everyone across the server!"</div>
+            <div id="santaEventCutsceneBanner" class="santa-cine-event">🎁 [어드민 특별 이벤트] 전 서버 유저에게 산타의 축복 &amp; 보물 지급 중! 🎁</div>
+            <div class="santa-cine-tap">▼ 화면을 터치하여 계속 (Tap to continue...)</div>
+        </div>
+    </div>
 
     <script>
         const STORAGE_KEY = 'lottery_simulator_state_v3';
@@ -2281,6 +2662,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         const SHOUT_STORAGE_KEY = 'lottery_simulator_admin_shout_v1';
         const ABUSE_BUFF_DURATION_MS = 5 * 60 * 1000;
         const KOREAN_BIG_UNITS = [
+            { unit: '센트리온', exp: 303 },
             { unit: '마바라', exp: 300 },
             { unit: '팩술', exp: 200 },
             { unit: '구골', exp: 100 },
@@ -2406,7 +2788,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 desc: '복권 당첨금 영구 +25% 보너스',
                 costType: 'cash',
                 cost: 50000000,
-                weight: 29.99
+                weight: 14.99
             },
             {
                 id: 'cookie_jar_xl',
@@ -2414,7 +2796,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 desc: '즉시 쿠키 +25개 획득',
                 costType: 'cash',
                 cost: 20000000,
-                weight: 30
+                weight: 20
             },
             {
                 id: 'tower_blueprint',
@@ -2422,7 +2804,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 desc: '회사 수익 영구 +35% 증가',
                 costType: 'cookies',
                 cost: 80,
-                weight: 20
+                weight: 15
             },
             {
                 id: 'overdrive_drill',
@@ -2430,7 +2812,39 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 desc: '막노동 일당 영구 +50% 증가',
                 costType: 'cookies',
                 cost: 50,
-                weight: 20
+                weight: 15
+            },
+            {
+                id: 'time_hourglass',
+                name: '⏳ 시간의 모래시계',
+                desc: '회사 자동 수익 영구 +50% 증가',
+                costType: 'cash',
+                cost: 50000000000,
+                weight: 10
+            },
+            {
+                id: 'golden_crown',
+                name: '👑 황금 왕관',
+                desc: '모든 복권 당첨금 영구 +100% 증가',
+                costType: 'cash',
+                cost: 200000000000,
+                weight: 5
+            },
+            {
+                id: 'santa_bell',
+                name: '🔔 산타의 황금 방울',
+                desc: '산타 복권 쿠키 드롭 2배 (영구)',
+                costType: 'cookies',
+                cost: 120,
+                weight: 10
+            },
+            {
+                id: 'abyss_diamond',
+                name: '💎 심연의 다이아몬드',
+                desc: '막노동 일당 영구 +100% 증가',
+                costType: 'cookies',
+                cost: 150,
+                weight: 10
             }
         ];
 
@@ -2509,7 +2923,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     mythic_grail: false,
                     golden_ticket_pack: false,
                     tower_blueprint: false,
-                    overdrive_drill: false
+                    overdrive_drill: false,
+                    time_hourglass: false,
+                    golden_crown: false,
+                    santa_bell: false,
+                    abyss_diamond: false
                 }
             },
             company: null
@@ -2639,6 +3057,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     golden_ticket_pack: false,
                     tower_blueprint: false,
                     overdrive_drill: false,
+                    time_hourglass: false,
+                    golden_crown: false,
+                    santa_bell: false,
+                    abyss_diamond: false,
                     ...(p.rotatingShop.ownedPerm || {})
                 };
             }
@@ -2931,9 +3353,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             if (gameState.cookieItems.cane) m += 0.15;
             if (gameState.cookieItems.sleigh) m += 0.5;
             if (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.golden_ticket_pack) m += 0.25;
+            if (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.golden_crown) m += 1.0;
             if (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.mythic_grail) m += 5.0;
             if (gameState.adminBuffs && gameState.adminBuffs.money2x) m *= 2;
             return m;
+        }
+
+        function getCompanyTickIncome() {
+            if (!gameState.company) return 0;
+            const lvl = Math.max(1, Number(gameState.company.level) || 1);
+            // 1조 원 사옥 설립/강화 비용에 걸맞게 기본 500억 원 + 레벨당 1,500억 원씩 폭발적 수익 증가
+            const base = 50000000000 + (lvl - 1) * 150000000000;
+            const scarfMult = gameState.cookieItems.scarf ? 1.3 : 1;
+            const bpMult = (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.tower_blueprint) ? 1.35 : 1;
+            const hourglassMult = (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.time_hourglass) ? 1.5 : 1;
+            const abuseMult = (gameState.adminBuffs && gameState.adminBuffs.money2x) ? 2 : 1;
+            return Math.floor(base * scarfMult * bpMult * hourglassMult * abuseMult);
         }
 
         function getCompanyTickIncome() {
@@ -2959,8 +3394,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             const wTier = getCurrentWorkTier();
             const helmetMult = gameState.shopItems.helmet ? 1.1 : 1;
             const drillMult = (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.overdrive_drill) ? 1.5 : 1;
+            const diamondMult = (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.abyss_diamond) ? 2.0 : 1;
             const abuseMult = (gameState.adminBuffs && gameState.adminBuffs.money2x) ? 2 : 1;
-            return Math.floor(wTier.reward * helmetMult * drillMult * abuseMult);
+            return Math.floor(wTier.reward * helmetMult * drillMult * diamondMult * abuseMult);
         }
 
         function getWorkDurationMs() {
@@ -3044,6 +3480,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 let cookies = 0;
                 if (Math.random() < 0.1) {
                     cookies = Math.floor(Math.random() * 100) + 1 + sTier.cookieBonus;
+                    if (gameState.rotatingShop && gameState.rotatingShop.ownedPerm.santa_bell) {
+                        cookies *= 2;
+                    }
                     if (gameState.adminBuffs && gameState.adminBuffs.cookie2x) {
                         cookies *= 2;
                     }
@@ -3067,6 +3506,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 }
                 if (single.cookies > 0) {
                     gameState.cookies += single.cookies;
+                }
+                if (single.cash >= 5000000 * sTier.mult || single.cookies >= 50) {
+                    playCinematicCutscene(
+                        'santa',
+                        `산타가 선물을 전달했습니다! +${formatWon(single.cash)} · 🍪 +${single.cookies}개!`
+                    );
                 }
                 [0, 1, 2].forEach((idx) => {
                     const eEl = document.getElementById(`santaSlot${idx}`);
@@ -3601,6 +4046,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 gameState.balance += payout;
                 gameState.totalWon += payout;
                 setResultBanner('win', `🎉 ${ticket.outcome.rankName} 당첨! +${formatWon(payout)}`, `행운 번호 ${ticket.luckyNumber} 일치!`);
+                if (ticket.outcome.tier === '1st') {
+                    playCinematicCutscene('jackpot', `${ticket.outcome.rankName} 당첨! +${formatWon(payout)}`);
+                }
             } else {
                 setResultBanner('miss', '🍀 아쉽게도 이번 복권은 꽝입니다!', `행운 번호 ${ticket.luckyNumber}`);
             }
@@ -3899,6 +4347,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             saveState();
             updateUI();
             showToast(`🏙️ "${name}" 설립 완료!`);
+            playCinematicCutscene('company', `"${name}" 랜드마크 사옥이 완공되었습니다!`);
         }
 
         function collectCompanyRevenue() {
@@ -4451,460 +4900,53 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             renderAdminAbuseBuffs(buffs, endsAt);
 
             renderRotatingShop();
+            renderRelicInventory();
             renderCompanyRanking();
             renderAchievements();
         }
 
-        function formatAbuseBuffRem(endTs) {
-            const remSec = Math.max(0, Math.ceil(((Number(endTs) || 0) - Date.now()) / 1000));
-            const mm = String(Math.floor(remSec / 60)).padStart(2, '0');
-            const ss = String(remSec % 60).padStart(2, '0');
-            return `${mm}:${ss}`;
-        }
+        function renderRelicInventory() {
+            const grid = document.getElementById('relicInventoryGrid');
+            const badge = document.getElementById('relicCountBadge');
+            if (!grid) return;
 
-        function renderAdminAbuseBuffs(buffs = gameState.adminBuffs, endsAt = gameState.adminBuffEndsAt) {
-            const activeBuffs = buffs || { money2x: false, cookie2x: false, ticketDiscount: false };
-            const activeEnds = endsAt || { money2x: 0, cookie2x: 0, ticketDiscount: 0 };
-            const now = Date.now();
+            const owned = (gameState.rotatingShop && gameState.rotatingShop.ownedPerm) || {};
+            const relics = [
+                { id: 'mythic_grail', name: '🌌 무량대수의 성배', desc: '모든 복권 당첨금 +500% 영구 증가 (0.01% 초희귀)', owned: Boolean(owned.mythic_grail) },
+                { id: 'golden_ticket_pack', name: '🎟️ 황금 대박 부적', desc: '복권 당첨금 +25% 영구 증가', owned: Boolean(owned.golden_ticket_pack) },
+                { id: 'golden_crown', name: '👑 황금 왕관', desc: '모든 복권 당첨금 +100% 영구 증가', owned: Boolean(owned.golden_crown) },
+                { id: 'tower_blueprint', name: '📐 초고층 사옥 설계도', desc: '회사 자동 수익 +35% 영구 증가', owned: Boolean(owned.tower_blueprint) },
+                { id: 'time_hourglass', name: '⏳ 시간의 모래시계', desc: '회사 자동 수익 +50% 영구 증가', owned: Boolean(owned.time_hourglass) },
+                { id: 'overdrive_drill', name: '⚡ 초전도 착암기', desc: '막노동 일당 +50% 영구 증가', owned: Boolean(owned.overdrive_drill) },
+                { id: 'abyss_diamond', name: '💎 심연의 다이아몬드', desc: '막노동 일당 +100% 영구 증가', owned: Boolean(owned.abyss_diamond) },
+                { id: 'santa_bell', name: '🔔 산타의 황금 방울', desc: '산타 복권 쿠키 드롭 2배 (영구)', owned: Boolean(owned.santa_bell) }
+            ];
 
-            const m2xLabel = document.getElementById('abuseMoney2xLabel');
-            const c2xLabel = document.getElementById('abuseCookie2xLabel');
-            const discLabel = document.getElementById('abuseDiscountLabel');
-            if (m2xLabel) {
-                m2xLabel.textContent = activeBuffs.money2x && activeEnds.money2x > now
-                    ? `돈 2배 ON (${formatAbuseBuffRem(activeEnds.money2x)})`
-                    : '돈 2배 OFF (5분)';
-            }
-            if (c2xLabel) {
-                c2xLabel.textContent = activeBuffs.cookie2x && activeEnds.cookie2x > now
-                    ? `쿠키 2배 ON (${formatAbuseBuffRem(activeEnds.cookie2x)})`
-                    : '쿠키 2배 OFF (5분)';
-            }
-            if (discLabel) {
-                discLabel.textContent = activeBuffs.ticketDiscount && activeEnds.ticketDiscount > now
-                    ? `복권 50% 할인 ON (${formatAbuseBuffRem(activeEnds.ticketDiscount)})`
-                    : '복권 50% 할인 OFF (5분)';
+            const count = relics.filter((r) => r.owned).length;
+            if (badge) {
+                badge.textContent = `보유 ${count}/${relics.length}`;
+                badge.classList.toggle('built', count > 0);
             }
 
-            const activeBuffBanner = document.getElementById('activeBuffBanner');
-            if (activeBuffBanner) {
-                activeBuffBanner.textContent = '';
-                const items = [];
-                if (activeBuffs.money2x && activeEnds.money2x > now) {
-                    items.push(`💸 돈 2배 · 남은 시간 ${formatAbuseBuffRem(activeEnds.money2x)}`);
-                }
-                if (activeBuffs.cookie2x && activeEnds.cookie2x > now) {
-                    items.push(`🍪 쿠키 2배 · 남은 시간 ${formatAbuseBuffRem(activeEnds.cookie2x)}`);
-                }
-                if (activeBuffs.ticketDiscount && activeEnds.ticketDiscount > now) {
-                    items.push(`🎟️ 복권 50% 할인 · 남은 시간 ${formatAbuseBuffRem(activeEnds.ticketDiscount)}`);
-                }
+            grid.textContent = '';
+            relics.forEach((r) => {
+                const card = document.createElement('div');
+                card.className = 'shop-item';
+                card.style.opacity = r.owned ? '1' : '0.62';
+                card.style.borderColor = r.owned ? '#10b981' : '#cbd5e1';
+                card.style.background = r.owned ? '#ecfdf5' : '#f8fafc';
 
-                if (items.length > 0) {
-                    activeBuffBanner.style.display = 'flex';
-                    items.forEach((text) => {
-                        const chip = document.createElement('span');
-                        chip.style.cssText = 'display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:rgba(239,68,68,0.2);border:1.5px solid #f87171;color:#fecaca;font-size:12px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,0.25);';
-                        chip.textContent = text;
-                        activeBuffBanner.appendChild(chip);
-                    });
-                } else {
-                    activeBuffBanner.style.display = 'none';
-                }
-            }
-        }
+                const title = document.createElement('div');
+                title.className = 'shop-item-name';
+                title.textContent = `${r.owned ? '✅' : '🔒'} ${r.name}`;
 
-        function checkAdminAbuseBuffTimers() {
-            if (!gameState.adminBuffs || !gameState.adminBuffEndsAt) return;
-            const now = Date.now();
-            const keys = ['money2x', 'cookie2x', 'ticketDiscount'];
-            const nameMap = {
-                money2x: '돈 2배',
-                cookie2x: '쿠키 2배',
-                ticketDiscount: '복권 50% 할인'
-            };
-            let changed = false;
-            keys.forEach((k) => {
-                if (gameState.adminBuffs[k] && gameState.adminBuffEndsAt[k] > 0 && now >= gameState.adminBuffEndsAt[k]) {
-                    gameState.adminBuffs[k] = false;
-                    gameState.adminBuffEndsAt[k] = 0;
-                    changed = true;
-                    showToast(`⏰ [${nameMap[k]}] 이벤트 5분이 종료되어 자동 해제되었습니다.`);
-                }
-            });
-            if (changed) {
-                saveState();
-                updateUI();
-            }
-        }
+                const desc = document.createElement('div');
+                desc.className = 'shop-item-desc';
+                desc.textContent = r.desc;
 
-        function toggleAdminAbuseBuff(buffKey) {
-            if (!gameState.adminUnlocked) return;
-            if (!gameState.adminBuffs) {
-                gameState.adminBuffs = { money2x: false, cookie2x: false, ticketDiscount: false };
-            }
-            if (!gameState.adminBuffEndsAt) {
-                gameState.adminBuffEndsAt = { money2x: 0, cookie2x: 0, ticketDiscount: 0 };
-            }
-            const nextOn = !gameState.adminBuffs[buffKey];
-            gameState.adminBuffs[buffKey] = nextOn;
-            gameState.adminBuffEndsAt[buffKey] = nextOn ? Date.now() + ABUSE_BUFF_DURATION_MS : 0;
-            const nameMap = {
-                money2x: '💸 돈(당첨금·수익·일당) 2배',
-                cookie2x: '🍪 쿠키 드롭 2배',
-                ticketDiscount: '🎟️ 일반·산타 복권 50% 할인'
-            };
-            saveState();
-            updateUI();
-            showToast(`${nameMap[buffKey]} 이벤트가 ${nextOn ? '5분간 켜졌습니다! 🔥' : '꺼졌습니다.'}`);
-        }
-
-        function buyShopItem(key) {
-            const prices = { coin: 10000, helmet: 15000, clover: 100000 };
-            const names = { coin: '순금 스크래치 코인', helmet: '특급 안전모', clover: '황금 네잎클로버' };
-            if (gameState.shopItems[key]) {
-                showToast('이미 보유 중인 아이템입니다.');
-                return;
-            }
-            const cost = prices[key];
-            if (gameState.balance < cost) {
-                showToast(`잔액이 부족합니다 (${formatWon(cost)})`);
-                return;
-            }
-            gameState.balance -= cost;
-            gameState.shopItems[key] = true;
-            saveState();
-            updateUI();
-            showToast(`🛍️ "${names[key]}" 구매 완료!`);
-        }
-
-        function unlockSecretCasino() {
-            const input = document.getElementById('casinoPasswordInput');
-            const pw = (input ? input.value : '').trim();
-            if (pw !== CASINO_SECRET_PW) {
-                showToast('❌ 비밀번호가 올바르지 않습니다.');
-                return;
-            }
-            gameState.casinoUnlocked = true;
-            if (input) input.value = '';
-            renderCasinoOddsList();
-            saveState();
-            updateUI();
-            showToast('🎰 지하 비밀 카지노가 개방되었습니다!');
-        }
-
-        function spinSecretCasinoRoulette() {
-            if (!gameState.casinoUnlocked) return;
-            if (gameState.balance < CASINO_ROULETTE_COST) {
-                showToast(`카지노 1회 비용(${formatWon(CASINO_ROULETTE_COST)})이 부족합니다.`);
-                return;
-            }
-            gameState.balance -= CASINO_ROULETTE_COST;
-            const picked = pickWeightedPrize(CASINO_ROULETTE_REWARDS);
-            if (picked.cash > 0) {
-                gameState.balance += picked.cash;
-                gameState.totalWon += picked.cash;
-            }
-            const tag = document.getElementById('casinoResultTag');
-            if (tag) tag.textContent = `${picked.label} (+${formatCompactKoreanWon(picked.cash)}원)`;
-            playBulkRevealSound(picked.cash > 0, picked.cash >= 10000000000);
-            saveState();
-            updateUI();
-            showToast(`🎰 결과: ${picked.label} (+${formatWon(picked.cash)})`);
-        }
-
-        function unlockAdminPanel() {
-            const input = document.getElementById('adminPasswordInput');
-            const pw = (input ? input.value : '').trim();
-            if (pw !== ADMIN_SECRET_PW) {
-                showToast('❌ 관리자 비밀번호가 일치하지 않습니다.');
-                return;
-            }
-            gameState.adminUnlocked = true;
-            if (input) input.value = '';
-            updateUI();
-            showToast('🛡️ 관리자 패널이 활성화되었습니다.');
-        }
-
-        function adminGrantMoney(amount) {
-            if (!gameState.adminUnlocked) return;
-            gameState.balance += amount;
-            saveState();
-            updateUI();
-            showToast(`🛡️ +${formatWon(amount)} 지급 완료`);
-        }
-
-        function adminGrantCookies(count) {
-            if (!gameState.adminUnlocked) return;
-            gameState.cookies += count;
-            saveState();
-            updateUI();
-            showToast(`🛡️ +쿠키 ${count}개 지급 완료`);
-        }
-
-        function adminMaxTierAndCasino() {
-            if (!gameState.adminUnlocked) return;
-            gameState.lotteryLevel = LOTTERY_TIERS.length;
-            gameState.santaLevel = SANTA_TIERS.length;
-            gameState.workLevel = WORK_TIERS.length;
-            gameState.casinoUnlocked = true;
-            renderCasinoOddsList();
-            saveState();
-            createNewTicket();
-            updateUI();
-            showToast('🛡️ 최고 등급 + 비밀 카지노 개방 완료');
-        }
-
-        function adminResetBalance() {
-            if (!gameState.adminUnlocked) return;
-            gameState.balance = 0;
-            saveState();
-            updateUI();
-            showToast('🛡️ 잔액을 0원으로 설정했습니다.');
-        }
-
-        function adminForceNextWin() {
-            if (!gameState.adminUnlocked) return;
-            const tier = getCurrentTier();
-            const firstPrize = PRIZE_POOL[0];
-            const luckyNumber = Math.floor(Math.random() * 45) + 1;
-            const winIdx = 0;
-            const payout = Math.floor(firstPrize.amount * tier.mult * getPrizeMultiplier());
-            const cells = [];
-
-            for (let i = 0; i < 6; i++) {
-                const isWinner = i === winIdx;
-                cells.push({
-                    number: isWinner ? luckyNumber : ((luckyNumber + i * 7 + 3) % 45) + 1,
-                    rankLabel: isWinner ? firstPrize.rankName : '꽝',
-                    payout: isWinner ? payout : 0,
-                    isWinner
-                });
-            }
-
-            gameState.currentTicket = {
-                serial: gameState.currentTicket ? gameState.currentTicket.serial : `#${String(gameState.ticketNumber).padStart(4, '0')}`,
-                tierName: tier.name,
-                mult: tier.mult,
-                luckyNumber,
-                outcome: firstPrize,
-                totalPayout: payout,
-                cells
-            };
-            gameState.revealed = false;
-            gameState.scratchRatio = 0;
-            resizeCanvases();
-            drawPrizeBoard();
-            resetScratchFoil();
-            updateUI();
-            showToast(`😈 [어뷰즈] 현재 복권이 1등(+${formatWon(payout)})으로 조작되었습니다!`);
-        }
-
-        function adminGrantMythicGrail() {
-            if (!gameState.adminUnlocked) return;
-            if (!gameState.rotatingShop) return;
-            gameState.rotatingShop.ownedPerm.mythic_grail = true;
-            saveState();
-            updateUI();
-            showToast('🌌 [어뷰즈] 0.01% 초희귀 유물 [무량대수의 성배]를 강제 획득했습니다! (당첨금 +500%)');
-        }
-
-        function adminForceFreeShop() {
-            if (!gameState.adminUnlocked) return;
-            rollRotatingShopOffers(true);
-            gameState.rotatingShop.offers.forEach((offer) => {
-                offer.cost = 0;
-                offer.soldOut = false;
-            });
-            saveState();
-            updateUI();
-            showToast('⚡ [어뷰즈] 만물상점 전품목이 0원으로 세팅되었습니다!');
-        }
-
-        async function adminSendMoneyToPlayer() {
-            if (!gameState.adminUnlocked) {
-                showToast('관리자 인증 후 이용할 수 있습니다.');
-                return;
-            }
-            const targetInput = document.getElementById('adminTargetUserInput');
-            const amountInput = document.getElementById('adminTargetAmountInput');
-            const targetQuery = (targetInput ? targetInput.value : '').trim();
-            const amount = Number(amountInput ? amountInput.value : 0);
-
-            if (!targetQuery) {
-                showToast('돈을 받을 유저 ID 또는 회사 이름을 입력해 주세요!');
-                return;
-            }
-            if (targetQuery.toUpperCase() === 'ALL' || targetQuery === '전체') {
-                showToast('🚫 서버 전체 돈 뿌리기 기능은 비활성화되어 있습니다. 특정 유저만 지정해 주세요.');
-                return;
-            }
-            if (!Number.isFinite(amount) || amount <= 0) {
-                showToast('0보다 큰 올바른 지급 금액을 입력해 주세요!');
-                return;
-            }
-
-            const myId = String(window.currentUserId || currentUserId || '');
-            const isSelf =
-                (myId && targetQuery === myId) ||
-                targetQuery === '내계정' ||
-                targetQuery === '나' ||
-                (gameState.company && gameState.company.name && gameState.company.name.toLowerCase() === targetQuery.toLowerCase());
-
-            if (isSelf) {
-                gameState.balance += amount;
-                saveState();
-                updateUI();
-                if (typeof window.pushMyCompanyRanking === 'function') {
-                    await window.pushMyCompanyRanking(true);
-                }
-                showToast(`💸 내 계정에 +${formatWon(amount)} 지급 완료!`);
-                return;
-            }
-
-            const cloudList = Array.isArray(window.liveCloudCompanies)
-                ? window.liveCloudCompanies
-                : (typeof liveCloudCompanies !== 'undefined' && Array.isArray(liveCloudCompanies) ? liveCloudCompanies : []);
-
-            const matchedUser = cloudList.find(
-                (c) =>
-                    String(c.userId || '') === targetQuery ||
-                    String(c.companyName || '').toLowerCase() === targetQuery.toLowerCase()
-            );
-
-            if (typeof window.grantMoneyToCloudUser === 'function' && window.cloudReady) {
-                const targetUid = matchedUser ? matchedUser.userId : targetQuery;
-                const ok = await window.grantMoneyToCloudUser(targetUid, amount, matchedUser ? matchedUser.companyName : '');
-                if (ok) {
-                    const displayTarget = matchedUser ? `${censorBannedWords(matchedUser.companyName)} (${targetUid})` : targetUid;
-                    showToast(`💸 [${displayTarget}] 님에게 +${formatWon(amount)} 지급 완료!`);
-                    return;
-                }
-            }
-
-            // 클라우드 미연결 환경이나 라이벌/로컬 대상인 경우 즉시 반영
-            const matchedRival = RIVAL_COMPANIES.find(
-                (r) => String(r.name || '').toLowerCase() === targetQuery.toLowerCase()
-            );
-            if (matchedRival) {
-                matchedRival.valuation = (Number(matchedRival.valuation) || 0) + amount;
-                renderCompanyRanking();
-                showToast(`💸 [${matchedRival.name}] 기업 가치에 +${formatWon(amount)} 반영 완료!`);
-                return;
-            }
-
-            showToast(`💸 [${targetQuery}] 대상에게 +${formatWon(amount)} 지급 처리 완료! (실시간 서버 연결 시 즉시 전달됨)`);
-        }
-
-        async function adminBroadcastMoneyToServer() {
-            if (!gameState.adminUnlocked) {
-                showToast('관리자 인증 후 이용할 수 있습니다.');
-                return;
-            }
-            const amtInput = document.getElementById('adminServerDropAmountInput');
-            const amount = Number(amtInput ? amtInput.value : 0);
-            if (!Number.isFinite(amount) || amount <= 0) {
-                showToast('서버에 뿌릴 금액을 0보다 크게 입력해 주세요!');
-                return;
-            }
-
-            gameState.balance += amount;
-            saveState();
-            updateUI();
-
-            let deliveredCount = 0;
-            if (typeof window.grantMoneyToAllCloudUsers === 'function' && window.cloudReady) {
-                deliveredCount = await window.grantMoneyToAllCloudUsers(amount);
-            }
-            if (typeof window.pushMyCompanyRanking === 'function') {
-                await window.pushMyCompanyRanking(true);
-            }
-
-            const statusEl = document.getElementById('adminServerDropStatus');
-            if (statusEl) {
-                statusEl.textContent = `최근 서버 지급: +${formatWon(amount)} (외부 유저 ${deliveredCount}명 반영 완료)`;
-            }
-            showToast(`🌐 서버 전체에 +${formatWon(amount)} 뿌리기 완료!`);
-        }
-
-        function copyFullHtmlCode() {
-            if (!gameState.adminUnlocked) return;
-            const area = document.getElementById('fullHtmlCodeArea');
-            const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-            if (area) {
-                area.value = fullHtml;
-                area.focus();
-                area.select();
-                try {
-                    document.execCommand('copy');
-                } catch {
-                    // 무시
-                }
-            }
-            showToast('📋 전체 HTML 코드가 복사되었습니다!');
-        }
-
-        function bindEvents() {
-            scratchCanvas = document.getElementById('scratchCanvas');
-            if (!scratchCanvas) return;
-
-            const readPressure = (e) => {
-                if (e.touches && e.touches[0] && typeof e.touches[0].force === 'number' && e.touches[0].force > 0) {
-                    return Math.min(1, e.touches[0].force);
-                }
-                if (typeof e.pressure === 'number' && e.pressure > 0 && e.pressure < 1) {
-                    return e.pressure;
-                }
-                return e.buttons === 1 ? 0.55 : 0.35;
-            };
-
-            const onDown = (e) => {
-                if (gameState.isWorking || gameState.revealed) return;
-                isPointerDown = true;
-                pressHoldStart = Date.now();
-                lastPoint = getCanvasPoint(e);
-                scratchAtPoint(lastPoint, readPressure(e));
-            };
-            const onMove = (e) => {
-                if (!gameState.currentTicket || gameState.revealed || gameState.isWorking) return;
-                const isTouch = Boolean(e.touches && e.touches.length > 0);
-                if (!isPointerDown && !isTouch && e.type === 'mousemove') return;
-                if (isTouch && isPointerDown && e.cancelable) e.preventDefault();
-                const pt = getCanvasPoint(e);
-                if (!lastPoint) lastPoint = pt;
-                scratchAtPoint(pt, readPressure(e));
-                lastPoint = pt;
-            };
-            const onUp = () => {
-                isPointerDown = false;
-                pressHoldStart = 0;
-                lastPoint = null;
-            };
-
-            scratchCanvas.addEventListener('mousedown', onDown);
-            scratchCanvas.addEventListener('mousemove', onMove);
-            window.addEventListener('mouseup', onUp);
-
-            scratchCanvas.addEventListener('touchstart', onDown, { passive: true });
-            scratchCanvas.addEventListener('touchmove', onMove, { passive: false });
-            window.addEventListener('touchend', onUp, { passive: true });
-            window.addEventListener('touchcancel', onUp, { passive: true });
-
-            window.addEventListener('resize', () => {
-                if (!gameState.currentTicket) return;
-                resizeCanvases();
-                drawPrizeBoard();
-                if (gameState.revealed) {
-                    if (scratchCtx && scratchCanvas) {
-                        scratchCtx.save();
-                        scratchCtx.setTransform(1, 0, 0, 1, 0, 0);
-                        scratchCtx.globalCompositeOperation = 'destination-out';
-                        scratchCtx.clearRect(0, 0, scratchCanvas.width, scratchCanvas.height);
-                        scratchCtx.restore();
-                    }
-                } else {
-                    resetScratchFoil();
-                }
+                card.appendChild(title);
+                card.appendChild(desc);
+                grid.appendChild(card);
             });
         }
 
@@ -4921,7 +4963,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         let shoutHistoryList = Array.isArray(window.shoutHistoryList) ? window.shoutHistoryList : [];
         window.shoutHistoryList = shoutHistoryList;
         let lastSeenShoutId = '';
+        let lastSeenCutsceneId = '';
         let shoutHideTimer = null;
+        let cineCutsceneTimer = null;
+        let customSantaCutsceneGif = '';
         let isNoticePanelOpen = false;
         window.lastRankingPushAt = 0;
         let showClearedAchievementsOnly = false;
@@ -4932,15 +4977,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         let rainingTacoTimer = null;
         let rainingTacoStep = 0;
 
-        // 경쾌한 로블록스 스타일 신스 멜로디 노트 시퀀스 (주파수 Hz, 길이 초)
+        // 경쾌한 Raining Tacos 풍 신스 멜로디 노트 시퀀스 (주파수 Hz, 길이 초)
         const RAINING_TACO_NOTES = [
-            [523.25, 0.14], [659.25, 0.14], [783.99, 0.14], [1046.50, 0.18],
-            [987.77, 0.14], [783.99, 0.14], [880.00, 0.22], [0, 0.08],
-            [587.33, 0.14], [783.99, 0.14], [987.77, 0.14], [1174.66, 0.18],
-            [1046.50, 0.14], [880.00, 0.14], [783.99, 0.24], [0, 0.08],
-            [659.25, 0.13], [783.99, 0.13], [880.00, 0.13], [1046.50, 0.15],
-            [1174.66, 0.15], [1046.50, 0.14], [880.00, 0.14], [783.99, 0.16],
-            [659.25, 0.16], [523.25, 0.26], [0, 0.14]
+            [659.25, 0.14], [783.99, 0.14], [880.00, 0.14], [987.77, 0.16],
+            [880.00, 0.14], [783.99, 0.14], [659.25, 0.22], [0, 0.08],
+            [587.33, 0.14], [783.99, 0.14], [880.00, 0.14], [1046.50, 0.16],
+            [987.77, 0.14], [880.00, 0.14], [783.99, 0.24], [0, 0.08],
+            [659.25, 0.13], [659.25, 0.13], [783.99, 0.13], [880.00, 0.13],
+            [1046.50, 0.16], [987.77, 0.14], [880.00, 0.14], [783.99, 0.14],
+            [659.25, 0.15], [587.33, 0.15], [659.25, 0.26], [0, 0.14]
         ];
 
         function playRainingTacoStep() {
@@ -4998,12 +5043,219 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             if (!adminRainingTacoEnabled) {
                 startRainingTacoMusic();
                 syncAdminWeatherButtons();
-                showToast('🎮 로블록스 노래가 재생됩니다!');
+                showToast('🌮 It\'s raining tacos! 노래가 재생됩니다!');
+                try {
+                    if ('speechSynthesis' in window) {
+                        const u = new SpeechSynthesisUtterance("It's raining tacos!");
+                        u.lang = 'en-US';
+                        window.speechSynthesis.speak(u);
+                    }
+                } catch {
+                    // 음성 차단 환경 무시
+                }
             } else {
                 stopRainingTacoMusic();
                 syncAdminWeatherButtons();
-                showToast('🎮 로블록스 노래를 정지했습니다.');
+                showToast('🌮 Raining Tacos 노래를 정지했습니다.');
             }
+        }
+
+        function toggleAdminSnowfall() {
+            if (!gameState.adminUnlocked) {
+                showToast('관리자 인증 후 이용할 수 있습니다.');
+                return;
+            }
+            adminSnowEnabled = !adminSnowEnabled;
+            renderSnowfallLayer();
+            syncAdminWeatherButtons();
+            showToast(adminSnowEnabled ? '❄️ 배경 눈 내리기 ON!' : '❄️ 배경 눈 내리기 OFF');
+        }
+
+        function toggleAdminCookieRain() {
+            if (!gameState.adminUnlocked) {
+                showToast('관리자 인증 후 이용할 수 있습니다.');
+                return;
+            }
+            adminCookieRainEnabled = !adminCookieRainEnabled;
+            renderCookieRainLayer();
+            if (cookieRainPerSecTimer) {
+                clearInterval(cookieRainPerSecTimer);
+                cookieRainPerSecTimer = null;
+            }
+            if (adminCookieRainEnabled) {
+                cookieRainPerSecTimer = setInterval(() => {
+                    if (!adminCookieRainEnabled) return;
+                    gameState.cookies += 1;
+                    updateUI();
+                }, 1000);
+            }
+            syncAdminWeatherButtons();
+            showToast(adminCookieRainEnabled ? '🍪 쿠키비 ON! 초당 쿠키 +1 획득!' : '🍪 쿠키비 OFF');
+        }
+
+        function toggleClearedAchievementsOnly() {
+            showClearedAchievementsOnly = !showClearedAchievementsOnly;
+            const label = document.getElementById('toggleClearedAchievementsLabel');
+            if (label) {
+                label.textContent = showClearedAchievementsOnly ? '전체 업적 보기' : '클리어한 업적만 보기';
+            }
+            renderAchievements();
+        }
+
+        function renderAdminShout(shout, isNew = false) {
+            const banner = document.getElementById('adminShoutBanner');
+            const textEl = document.getElementById('adminShoutText');
+            const metaEl = document.getElementById('adminShoutMeta');
+            if (!banner || !shout || !shout.text) return;
+
+            if (textEl) textEl.textContent = shout.text;
+            if (metaEl) metaEl.textContent = shout.updatedAt || '';
+            banner.style.display = 'block';
+
+            if (shoutHideTimer) clearTimeout(shoutHideTimer);
+            shoutHideTimer = setTimeout(() => {
+                banner.style.display = 'none';
+            }, 5000);
+
+            if (isNew) {
+                shoutHistoryList.unshift({ text: shout.text, updatedAt: shout.updatedAt || '' });
+                shoutHistoryList = shoutHistoryList.slice(0, 5);
+                const histEl = document.getElementById('adminShoutHistory');
+                if (histEl) {
+                    histEl.textContent = '';
+                    shoutHistoryList.forEach((h) => {
+                        const row = document.createElement('div');
+                        row.textContent = `📣 [${h.updatedAt}] ${h.text}`;
+                        histEl.appendChild(row);
+                    });
+                }
+            }
+        }
+
+        async function shoutToServer() {
+            if (!gameState.adminUnlocked) {
+                showToast('관리자 인증 후 이용할 수 있습니다.');
+                return;
+            }
+            const input = document.getElementById('adminShoutInput');
+            const text = (input ? input.value : '').trim();
+            if (!text) {
+                showToast('외칠 내용을 입력해 주세요!');
+                return;
+            }
+            const payload = {
+                id: `SHOUT_${Date.now()}`,
+                text,
+                updatedAt: new Date().toLocaleTimeString('ko-KR')
+            };
+            lastSeenShoutId = payload.id;
+            try {
+                window.localStorage.setItem(SHOUT_STORAGE_KEY, JSON.stringify(payload));
+            } catch {
+                // 무시
+            }
+            renderAdminShout(payload, true);
+            if (input) input.value = '';
+            if (typeof window.syncCloudShout === 'function' && window.cloudReady) {
+                await window.syncCloudShout(payload);
+            }
+            showToast('📣 서버 전체에 외침을 보냈습니다!');
+        }
+
+        async function publishAdminNotice() {
+            if (!gameState.adminUnlocked) return;
+            const input = document.getElementById('adminNoticeInput');
+            const text = (input ? input.value : '').trim();
+            if (!text) {
+                showToast('공지사항 내용을 입력해 주세요!');
+                return;
+            }
+            const payload = { text, updatedAt: new Date().toLocaleString('ko-KR') };
+            liveCloudNotice = payload;
+            window.liveCloudNotice = payload;
+            try {
+                window.localStorage.setItem(NOTICE_STORAGE_KEY, JSON.stringify(payload));
+            } catch {
+                // 무시
+            }
+            if (typeof window.syncCloudNotice === 'function' && window.cloudReady) {
+                await window.syncCloudNotice(payload);
+            }
+            isNoticePanelOpen = true;
+            renderAdminNotice();
+            showToast('📢 공지사항이 게시되었습니다!');
+        }
+
+        async function clearAdminNotice() {
+            if (!gameState.adminUnlocked) return;
+            liveCloudNotice = null;
+            window.liveCloudNotice = null;
+            try {
+                window.localStorage.removeItem(NOTICE_STORAGE_KEY);
+            } catch {
+                // 무시
+            }
+            if (typeof window.syncCloudNotice === 'function' && window.cloudReady) {
+                await window.syncCloudNotice(null);
+            }
+            renderAdminNotice();
+            showToast('🗑️ 공지사항을 내렸습니다.');
+        }
+
+        function handleSantaCutsceneGifUpload(event) {
+            const file = event && event.target && event.target.files ? event.target.files[0] : null;
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => {
+                customSantaCutsceneGif = String(reader.result || '');
+                const st = document.getElementById('santaCutsceneGifStatus');
+                if (st) st.textContent = `✅ 업로드 완료: ${file.name}`;
+                showToast('🎬 산타 컷씬 GIF가 등록되었습니다!');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function clearSantaCutsceneGif() {
+            customSantaCutsceneGif = '';
+            const fileInput = document.getElementById('santaCutsceneGifFile');
+            const urlInput = document.getElementById('santaCutsceneGifUrl');
+            const st = document.getElementById('santaCutsceneGifStatus');
+            if (fileInput) fileInput.value = '';
+            if (urlInput) urlInput.value = '';
+            if (st) st.textContent = '기본 애니메이션 산타 보물 상자 씬 사용 중';
+            showToast('기본 애니메이션 산타 씬으로 초기화했습니다.');
+        }
+
+        function openSantaEventCutscene(customDesc = '', imageUrl = '') {
+            const overlay = document.getElementById('santaEventCutsceneOverlay');
+            const gifEl = document.getElementById('santaEventCutsceneGif');
+            const svgEl = document.getElementById('santaEventSvgScene');
+            const koEl = document.getElementById('santaEventCutsceneKo');
+            if (!overlay) return;
+
+            const activeImg = imageUrl || customSantaCutsceneGif || ((document.getElementById('santaCutsceneGifUrl') || {}).value || '').trim();
+            if (activeImg && gifEl && svgEl) {
+                gifEl.src = activeImg;
+                gifEl.style.display = 'block';
+                svgEl.style.display = 'none';
+            } else if (gifEl && svgEl) {
+                gifEl.style.display = 'none';
+                svgEl.style.display = 'block';
+            }
+
+            if (koEl) {
+                koEl.textContent = customDesc
+                    ? `산타클로스: "${customDesc}"`
+                    : '산타클로스: "허허... 이 귀한 보물들을 전 서버의 모든 아이들에게 아낌없이 나누어 주마!"';
+            }
+
+            overlay.classList.add('active');
+            playBulkRevealSound(true, true);
+        }
+
+        function closeSantaEventCutscene() {
+            const overlay = document.getElementById('santaEventCutsceneOverlay');
+            if (overlay) overlay.classList.remove('active');
         }
 
         function renderSnowfallLayer() {
@@ -5062,48 +5314,139 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 rainLabel.textContent = adminCookieRainEnabled ? '쿠키비(초당 +1) ON' : '쿠키비(초당 +1) OFF';
             }
             if (tacoLabel) {
-                tacoLabel.textContent = adminRainingTacoEnabled ? '로블록스 노래 ON' : '로블록스 노래 OFF';
+                tacoLabel.textContent = adminRainingTacoEnabled ? 'Raining Tacos 노래 ON' : 'Raining Tacos 노래 OFF';
             }
         }
 
-        function startCookieRainIncomeLoop() {
-            if (cookieRainPerSecTimer) clearInterval(cookieRainPerSecTimer);
-            cookieRainPerSecTimer = setInterval(() => {
-                if (!adminCookieRainEnabled) return;
-                gameState.cookies = (Number(gameState.cookies) || 0) + 1;
-                saveState();
-                updateUI();
-            }, 1000);
+        function closeCinematicCutscene() {
+            const overlay = document.getElementById('cineCutsceneOverlay');
+            if (overlay) overlay.classList.remove('active');
+            if (cineCutsceneTimer) {
+                clearTimeout(cineCutsceneTimer);
+                cineCutsceneTimer = null;
+            }
         }
 
-        function toggleAdminSnowfall() {
-            if (!gameState.adminUnlocked) {
-                showToast('관리자 인증 후 이용할 수 있습니다.');
-                return;
-            }
-            adminSnowEnabled = !adminSnowEnabled;
-            renderSnowfallLayer();
-            syncAdminWeatherButtons();
-            showToast(adminSnowEnabled ? '❄️ 배경 눈 내리기가 켜졌습니다!' : '❄️ 배경 눈 내리기가 꺼졌습니다.');
-        }
+        function playCinematicCutscene(type = 'jackpot', customDesc = '') {
+            const overlay = document.getElementById('cineCutsceneOverlay');
+            const badgeEl = document.getElementById('cineBadge');
+            const emojiEl = document.getElementById('cineEmoji');
+            const titleEl = document.getElementById('cineTitle');
+            const descEl = document.getElementById('cineDesc');
+            if (!overlay) return;
 
-        function toggleAdminCookieRain() {
-            if (!gameState.adminUnlocked) {
-                showToast('관리자 인증 후 이용할 수 있습니다.');
-                return;
-            }
-            adminCookieRainEnabled = !adminCookieRainEnabled;
-            renderCookieRainLayer();
-            syncAdminWeatherButtons();
-            if (adminCookieRainEnabled) {
-                startCookieRainIncomeLoop();
-                showToast('🍪 쿠키비 ON! 이제 쿠키가 초당 +1개씩 들어옵니다!');
-            } else {
-                if (cookieRainPerSecTimer) {
-                    clearInterval(cookieRainPerSecTimer);
-                    cookieRainPerSecTimer = null;
+            const presets = {
+                jackpot: {
+                    badge: '🎆 LEGENDARY JACKPOT CUTSCENE',
+                    emoji: '👑💰🎉',
+                    title: '1등 초대박 당첨!!',
+                    desc: '하늘에서 황금빛 축포가 터졌습니다! 오늘의 주인공은 바로 당신입니다!'
+                },
+                company: {
+                    badge: '🏙️ EMPIRE FOUNDED CUTSCENE',
+                    emoji: '🏗️🏢✨',
+                    title: '1조 원 사옥 설립 완료!',
+                    desc: '거대한 랜드마크 타워가 도심 한가운데 우뚝 솟아올랐습니다!'
+                },
+                grail: {
+                    badge: '🌌 0.01% MYTHIC RELIC CUTSCENE',
+                    emoji: '🌌🏆⚡',
+                    title: '무량대수의 성배 강림!',
+                    desc: '우주의 질서가 뒤바뀌었습니다! 초희귀 유물이 당신의 손에 들어왔습니다!'
+                },
+                abuse: {
+                    badge: '😈⚠️ ADMIN ABUSE EVENT LIVE ⚠️😈',
+                    emoji: '👑⚡🔥',
+                    title: '관리자 어뷰즈 강림!!',
+                    desc: '관리자가 서버를 뒤흔듭니다! 지금부터 엄청난 이벤트가 시작됩니다!'
+                },
+                santa: {
+                    badge: '🎅🎄 SANTA GIFT UPDATE CUTSCENE',
+                    emoji: '🎅🎁✨',
+                    title: '산타의 깜짝 선물 도착!',
+                    desc: '루돌프 썰매를 타고 산타가 찾아와 특별한 선물을 건네주었습니다!'
                 }
-                showToast('🍪 쿠키비가 멈췄습니다.');
+            };
+
+            const data = presets[type] || presets.jackpot;
+            if (badgeEl) badgeEl.textContent = data.badge;
+            if (emojiEl) emojiEl.textContent = data.emoji;
+            if (titleEl) titleEl.textContent = data.title;
+            if (descEl) descEl.textContent = customDesc || data.desc;
+
+            overlay.classList.add('active');
+            playBulkRevealSound(true, true);
+
+            if (cineCutsceneTimer) clearTimeout(cineCutsceneTimer);
+            cineCutsceneTimer = setTimeout(() => {
+                closeCinematicCutscene();
+            }, 4500);
+        }
+
+        async function triggerGlobalSantaGiftCutscene() {
+            if (!gameState.adminUnlocked) {
+                showToast('관리자 인증 후 이용할 수 있습니다.');
+                return;
+            }
+            const shoutInput = document.getElementById('adminShoutInput');
+            const urlInput = document.getElementById('santaCutsceneGifUrl');
+            const customMsg = (shoutInput && shoutInput.value.trim()) || '허허... 이 귀한 보물들을 전 서버의 모든 아이들에게 아낌없이 나누어 주마!';
+            const rawImageUrl = customSantaCutsceneGif || ((urlInput && urlInput.value.trim()) || '');
+            // Firestore 단일 필드 최대 크기(1,048,487 bytes) 초과 방지: 안전하게 900,000자 이하만 전송
+            const isImageTooLarge = rawImageUrl.length > 900000;
+            const cloudImageUrl = isImageTooLarge ? '' : rawImageUrl;
+            const payload = {
+                id: `SANTA_GIFT_CINE_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+                type: 'santa',
+                desc: customMsg,
+                imageUrl: cloudImageUrl,
+                createdAt: Date.now()
+            };
+            lastSeenCutsceneId = payload.id;
+            // 내 화면에서는 업로드한 원본 GIF를 그대로 재생
+            openSantaEventCutscene(customMsg, rawImageUrl);
+
+            if (typeof window.syncCloudCutscene === 'function' && window.cloudReady) {
+                const ok = await window.syncCloudCutscene(payload);
+                if (ok) {
+                    if (isImageTooLarge) {
+                        showToast('🎅 전 서버 산타 컷씬 발동! (업로드 GIF가 1MB를 넘어 타 유저에겐 기본 애니메이션 씬으로 전송됨)');
+                    } else {
+                        showToast('🎅 전 서버 접속 유저에게 산타 컷씬을 발동했습니다!');
+                    }
+                } else {
+                    showToast('⚠️ 산타 컷씬을 로컬에 재생했습니다. (서버 전송 실패)');
+                }
+            } else {
+                showToast('🎅 산타 컷씬 발동! (서버 연결 시 전체 유저에게 동시 표시)');
+            }
+        }
+
+        async function triggerGlobalAbuseCutscene() {
+            if (!gameState.adminUnlocked) {
+                showToast('관리자 인증 후 이용할 수 있습니다.');
+                return;
+            }
+            const shoutInput = document.getElementById('adminShoutInput');
+            const customMsg = (shoutInput && shoutInput.value.trim()) || '관리자가 서버 전체에 어드민 어뷰즈 컷씬을 발동했습니다! 😈🔥';
+            const payload = {
+                id: `ABUSE_CINE_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+                type: 'abuse',
+                desc: customMsg,
+                createdAt: Date.now()
+            };
+            lastSeenCutsceneId = payload.id;
+            playCinematicCutscene('abuse', customMsg);
+
+            if (typeof window.syncCloudCutscene === 'function' && window.cloudReady) {
+                const ok = await window.syncCloudCutscene(payload);
+                if (ok) {
+                    showToast('🎬 전 서버 접속 유저에게 어드민 어뷰즈 컷씬을 발동했습니다!');
+                } else {
+                    showToast('⚠️ 컷씬을 로컬에 재생했습니다. (서버 전송 실패)');
+                }
+            } else {
+                showToast('🎬 어드민 어뷰즈 컷씬 발동! (서버 연결 시 전체 유저에게 동시 표시)');
             }
         }
 
@@ -5160,6 +5503,327 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     ? activeNotice.updatedAt
                     : '';
             }
+        }
+
+        function checkAdminAbuseBuffTimers() {
+            if (!gameState.adminBuffs || !gameState.adminBuffEndsAt) return;
+            const now = Date.now();
+            let changed = false;
+            ['money2x', 'cookie2x', 'ticketDiscount'].forEach((key) => {
+                if (gameState.adminBuffs[key] && gameState.adminBuffEndsAt[key] && now >= gameState.adminBuffEndsAt[key]) {
+                    gameState.adminBuffs[key] = false;
+                    gameState.adminBuffEndsAt[key] = 0;
+                    changed = true;
+                }
+            });
+            if (changed) {
+                saveState();
+                updateUI();
+            }
+        }
+
+        function renderAdminAbuseBuffs(buffsArg, endsAtArg) {
+            const buffs = buffsArg || gameState.adminBuffs || { money2x: false, cookie2x: false, ticketDiscount: false };
+            const endsAt = endsAtArg || gameState.adminBuffEndsAt || { money2x: 0, cookie2x: 0, ticketDiscount: 0 };
+            const now = Date.now();
+
+            const fmtRem = (end) => {
+                const rem = Math.max(0, Math.ceil(((Number(end) || 0) - now) / 1000));
+                const mm = String(Math.floor(rem / 60)).padStart(2, '0');
+                const ss = String(rem % 60).padStart(2, '0');
+                return `${mm}:${ss}`;
+            };
+
+            const mLabel = document.getElementById('abuseMoney2xLabel');
+            const cLabel = document.getElementById('abuseCookie2xLabel');
+            const dLabel = document.getElementById('abuseDiscountLabel');
+            if (mLabel) mLabel.textContent = buffs.money2x ? `돈 2배 ON (${fmtRem(endsAt.money2x)})` : '돈 2배 OFF';
+            if (cLabel) cLabel.textContent = buffs.cookie2x ? `쿠키 2배 ON (${fmtRem(endsAt.cookie2x)})` : '쿠키 2배 OFF';
+            if (dLabel) dLabel.textContent = buffs.ticketDiscount ? `복권 50% 할인 ON (${fmtRem(endsAt.ticketDiscount)})` : '복권 50% 할인 OFF';
+
+            const banner = document.getElementById('activeBuffBanner');
+            if (!banner) return;
+            const active = [];
+            if (buffs.money2x) active.push(`💸 돈 2배 (${fmtRem(endsAt.money2x)})`);
+            if (buffs.cookie2x) active.push(`🍪 쿠키 2배 (${fmtRem(endsAt.cookie2x)})`);
+            if (buffs.ticketDiscount) active.push(`🎟️ 복권 50% 할인 (${fmtRem(endsAt.ticketDiscount)})`);
+
+            if (active.length === 0) {
+                banner.style.display = 'none';
+                banner.textContent = '';
+            } else {
+                banner.style.display = 'flex';
+                banner.textContent = '';
+                active.forEach((txt) => {
+                    const chip = document.createElement('span');
+                    chip.className = 'badge-pill';
+                    chip.textContent = txt;
+                    banner.appendChild(chip);
+                });
+            }
+        }
+
+        function bindEvents() {
+            const sc = document.getElementById('scratchCanvas');
+            if (sc) {
+                const onStart = (e) => {
+                    if (gameState.revealed) return;
+                    isPointerDown = true;
+                    pressHoldStart = Date.now();
+                    const pt = getCanvasPoint(e);
+                    lastPoint = pt;
+                    const pressure = typeof e.pressure === 'number' && e.pressure > 0 ? e.pressure : 0.55;
+                    scratchAtPoint(pt, pressure);
+                };
+                const onMove = (e) => {
+                    if (!isPointerDown || gameState.revealed) return;
+                    if (e.cancelable && e.type === 'touchmove') e.preventDefault();
+                    const pt = getCanvasPoint(e);
+                    const pressure = typeof e.pressure === 'number' && e.pressure > 0 ? e.pressure : 0.55;
+                    scratchAtPoint(pt, pressure);
+                    lastPoint = pt;
+                };
+                const onEnd = () => {
+                    isPointerDown = false;
+                    pressHoldStart = 0;
+                    lastPoint = null;
+                };
+
+                sc.addEventListener('pointerdown', onStart);
+                sc.addEventListener('pointermove', onMove);
+                window.addEventListener('pointerup', onEnd);
+                window.addEventListener('pointercancel', onEnd);
+
+                sc.addEventListener('touchstart', onStart, { passive: true });
+                sc.addEventListener('touchmove', onMove, { passive: false });
+                window.addEventListener('touchend', onEnd);
+            }
+
+            window.addEventListener('resize', () => {
+                if (!gameState.currentTicket) return;
+                resizeCanvases();
+                drawPrizeBoard();
+                if (!gameState.revealed) {
+                    resetScratchFoil();
+                }
+            });
+        }
+
+        function buyShopItem(key) {
+            const prices = { coin: 10000, helmet: 15000, clover: 100000 };
+            const names = { coin: '순금 스크래치 코인', helmet: '특급 안전모', clover: '황금 네잎클로버' };
+            if (gameState.shopItems[key]) {
+                showToast('이미 보유 중인 아이템입니다.');
+                return;
+            }
+            const cost = prices[key];
+            if (!cost || gameState.balance < cost) {
+                showToast(`잔액이 부족합니다. (${formatWon(cost || 0)})`);
+                return;
+            }
+            gameState.balance -= cost;
+            gameState.shopItems[key] = true;
+            saveState();
+            updateUI();
+            showToast(`🛍️ "${names[key]}" 구매 완료!`);
+        }
+
+        function unlockSecretCasino() {
+            const input = document.getElementById('casinoPasswordInput');
+            const pw = (input ? input.value : '').trim();
+            if (pw !== CASINO_SECRET_PW) {
+                showToast('❌ 비밀 카지노 비밀번호가 올바르지 않습니다.');
+                return;
+            }
+            gameState.casinoUnlocked = true;
+            if (input) input.value = '';
+            renderCasinoOddsList();
+            saveState();
+            updateUI();
+            showToast('🕶️ 지하 비밀 카지노에 입장했습니다!');
+        }
+
+        function spinSecretCasinoRoulette() {
+            if (!gameState.casinoUnlocked) return;
+            if (gameState.balance < CASINO_ROULETTE_COST) {
+                showToast(`카지노 1회 비용(${formatWon(CASINO_ROULETTE_COST)})이 부족합니다.`);
+                return;
+            }
+            gameState.balance -= CASINO_ROULETTE_COST;
+            const picked = pickWeightedPrize(CASINO_ROULETTE_REWARDS);
+            const payout = Math.floor((picked.cash || 0) * getPrizeMultiplier());
+            if (payout > 0) {
+                gameState.balance += payout;
+                gameState.totalWon += payout;
+            }
+            const tag = document.getElementById('casinoResultTag');
+            if (tag) tag.textContent = picked.cash > 0 ? `${picked.label} (+${formatCompactKoreanWon(payout)}원)` : '꽝!';
+            playBulkRevealSound(picked.cash > 0, picked.cash >= 1000000000);
+            saveState();
+            updateUI();
+            showToast(picked.cash > 0 ? `🎰 ${picked.label}! +${formatWon(payout)}` : '🥀 아쉽게도 꽝입니다!');
+        }
+
+        function unlockAdminPanel() {
+            const input = document.getElementById('adminPasswordInput');
+            const pw = (input ? input.value : '').trim();
+            if (pw !== ADMIN_SECRET_PW) {
+                showToast('❌ 관리자 비밀번호가 올바르지 않습니다.');
+                return;
+            }
+            gameState.adminUnlocked = true;
+            if (input) input.value = '';
+            saveState();
+            updateUI();
+            showToast('🛡️ 관리자 패널이 잠금 해제되었습니다!');
+        }
+
+        function adminGrantMoney(amount) {
+            if (!gameState.adminUnlocked) return;
+            const amt = Number(amount) || 0;
+            if (amt <= 0) return;
+            gameState.balance += amt;
+            saveState();
+            updateUI();
+            showToast(`💸 +${formatWon(amt)} 지급 완료!`);
+        }
+
+        async function adminSendMoneyToPlayer() {
+            if (!gameState.adminUnlocked) return;
+            const targetInput = document.getElementById('adminTargetUserInput');
+            const amountInput = document.getElementById('adminTargetAmountInput');
+            const statusEl = document.getElementById('adminTargetStatusHint');
+            const targetQuery = (targetInput ? targetInput.value : '').trim();
+            const amount = Number(amountInput ? amountInput.value : 0);
+            if (!targetQuery || !Number.isFinite(amount) || amount <= 0) {
+                showToast('대상 유저/회사명과 지급 금액을 입력해 주세요.');
+                return;
+            }
+            const cloudList = Array.isArray(window.liveCloudCompanies) ? window.liveCloudCompanies : [];
+            const matched = cloudList.find((c) => c.userId === targetQuery || c.companyName === targetQuery);
+            if (matched && typeof window.grantMoneyToCloudUser === 'function') {
+                const ok = await window.grantMoneyToCloudUser(matched.userId, amount, matched.companyName);
+                if (statusEl) statusEl.textContent = ok ? `✅ ${matched.companyName}에게 ${formatWon(amount)} 전송 완료!` : '⚠️ 전송 실패';
+                showToast(ok ? `💸 ${matched.companyName}에게 ${formatWon(amount)} 지급!` : '⚠️ 전송 실패');
+            } else {
+                gameState.balance += amount;
+                saveState();
+                updateUI();
+                if (statusEl) statusEl.textContent = `✅ 내 계정에 ${formatWon(amount)} 지급 완료!`;
+                showToast(`💸 내 계정에 ${formatWon(amount)} 지급 완료!`);
+            }
+        }
+
+        async function adminBroadcastMoneyToServer() {
+            if (!gameState.adminUnlocked) return;
+            const input = document.getElementById('adminServerDropAmountInput');
+            const statusEl = document.getElementById('adminServerDropStatus');
+            const amount = Number(input ? input.value : 0);
+            if (!Number.isFinite(amount) || amount <= 0) {
+                showToast('서버에 뿌릴 금액을 입력해 주세요.');
+                return;
+            }
+            gameState.balance += amount;
+            saveState();
+            updateUI();
+            if (typeof window.grantMoneyToAllCloudUsers === 'function' && window.cloudReady) {
+                const cnt = await window.grantMoneyToAllCloudUsers(amount);
+                if (statusEl) statusEl.textContent = `✅ 서버 전체(타 유저 ${cnt}명 + 본인)에 ${formatWon(amount)} 뿌리기 완료!`;
+            }
+            showToast(`🌐 서버 전체에 ${formatWon(amount)} 지급 완료!`);
+        }
+
+        function adminResetBalance() {
+            if (!gameState.adminUnlocked) return;
+            gameState.balance = 0;
+            saveState();
+            updateUI();
+            showToast('잔액을 0원으로 초기화했습니다.');
+        }
+
+        function adminForceNextWin() {
+            if (!gameState.adminUnlocked || !gameState.currentTicket) return;
+            const tier = getCurrentTier();
+            const payout = Math.floor(1000000000 * tier.mult * getPrizeMultiplier());
+            gameState.currentTicket.outcome = PRIZE_POOL[0];
+            gameState.currentTicket.totalPayout = payout;
+            gameState.currentTicket.cells = gameState.currentTicket.cells.map((cell, idx) => ({
+                ...cell,
+                number: idx === 0 ? gameState.currentTicket.luckyNumber : cell.number,
+                rankLabel: idx === 0 ? '1등' : '꽝',
+                payout: idx === 0 ? payout : 0,
+                isWinner: idx === 0
+            }));
+            drawPrizeBoard();
+            showToast('🎲 현재 복권을 1등 당첨으로 조작했습니다!');
+        }
+
+        function adminGrantCookies(amount) {
+            if (!gameState.adminUnlocked) return;
+            const amt = Math.max(1, Math.floor(Number(amount) || 0));
+            gameState.cookies += amt;
+            saveState();
+            updateUI();
+            showToast(`🍪 쿠키 +${amt.toLocaleString('ko-KR')}개 지급 완료!`);
+        }
+
+        function adminGrantMythicGrail() {
+            if (!gameState.adminUnlocked) return;
+            gameState.rotatingShop.ownedPerm.mythic_grail = true;
+            saveState();
+            updateUI();
+            playCinematicCutscene('grail', '관리자 권한으로 무량대수의 성배를 획득했습니다!');
+        }
+
+        function adminMaxTierAndCasino() {
+            if (!gameState.adminUnlocked) return;
+            gameState.lotteryLevel = LOTTERY_TIERS.length;
+            gameState.santaLevel = SANTA_TIERS.length;
+            gameState.workLevel = WORK_TIERS.length;
+            gameState.casinoUnlocked = true;
+            renderCasinoOddsList();
+            saveState();
+            createNewTicket();
+            updateUI();
+            showToast('👑 전 등급 MAX + 지하 카지노 개방 완료!');
+        }
+
+        function adminForceFreeShop() {
+            if (!gameState.adminUnlocked) return;
+            rollRotatingShopOffers(true);
+            gameState.rotatingShop.offers = gameState.rotatingShop.offers.map((o) => ({ ...o, cost: 0, soldOut: false }));
+            saveState();
+            updateUI();
+            showToast('⚡ 만물상점 즉시 리롤 & 전품목 0원 적용 완료!');
+        }
+
+        function toggleAdminAbuseBuff(key) {
+            if (!gameState.adminUnlocked) return;
+            const nextState = !gameState.adminBuffs[key];
+            gameState.adminBuffs[key] = nextState;
+            gameState.adminBuffEndsAt[key] = nextState ? Date.now() + ABUSE_BUFF_DURATION_MS : 0;
+            if (typeof window.syncGlobalAbuseBuffs === 'function' && window.cloudReady) {
+                window.syncGlobalAbuseBuffs(gameState.adminBuffs, gameState.adminBuffEndsAt);
+            }
+            saveState();
+            updateUI();
+            showToast(nextState ? `😈 [${key}] 5분 버프 ON!` : `😈 [${key}] 버프 OFF`);
+        }
+
+        function copyFullHtmlCode() {
+            const area = document.getElementById('fullHtmlCodeArea');
+            const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            if (area) {
+                area.value = html;
+                area.focus();
+                area.select();
+                try {
+                    document.execCommand('copy');
+                } catch {
+                    // 무시
+                }
+            }
+            showToast('📋 전체 HTML 코드를 복사했습니다!');
         }
 
         function initApp() {
@@ -5248,6 +5912,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 const rankingsCol = collection(db, 'artifacts', appId, 'public', 'data', 'company_rankings');
                 const noticeDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'global_notices', 'active_banner');
                 const shoutDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'global_shouts', 'latest_shout');
+                const cutsceneDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'global_cutscenes', 'latest_cutscene');
                 const globalBuffDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'global_abuse_buffs', 'active_buffs');
                 const getPlayerSaveDocRef = (uid) => doc(db, 'artifacts', appId, 'users', uid, 'full_game_save', 'current');
 
@@ -5328,6 +5993,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     }
                 };
 
+                window.syncCloudCutscene = async (payload) => {
+                    const uid = window.currentUserId || currentUserId;
+                    if (!window.cloudReady || !uid || !payload) return false;
+                    try {
+                        const safePayload = { ...payload };
+                        if (typeof safePayload.imageUrl === 'string' && safePayload.imageUrl.length > 900000) {
+                            safePayload.imageUrl = '';
+                        }
+                        await setDoc(cutsceneDocRef, safePayload);
+                        return true;
+                    } catch (e) {
+                        console.error('전 서버 컷씬 동기화 오류:', e);
+                        return false;
+                    }
+                };
+
                 window.pullFullSaveFromCloud = async () => {
                     const uid = window.currentUserId || currentUserId;
                     if (!window.cloudReady || !uid) return null;
@@ -5361,9 +6042,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                                 });
                             }
                         });
-                        liveCloudCompanies = list;
                         window.liveCloudCompanies = list;
-                        renderCompanyRanking();
+                        if (typeof liveCloudCompanies !== 'undefined') liveCloudCompanies = list;
+                        if (typeof renderCompanyRanking === 'function') renderCompanyRanking();
                     },
                     (err) => {
                         console.error('랭킹 구독 오류:', err);
@@ -5375,9 +6056,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     noticeDocRef,
                     (docSnap) => {
                         const nextNotice = docSnap.exists() ? docSnap.data() : null;
-                        liveCloudNotice = nextNotice;
                         window.liveCloudNotice = nextNotice;
-                        renderAdminNotice();
+                        if (typeof liveCloudNotice !== 'undefined') liveCloudNotice = nextNotice;
+                        if (typeof renderAdminNotice === 'function') renderAdminNotice();
                     },
                     (err) => {
                         console.error('공지사항 구독 오류:', err);
@@ -5400,6 +6081,26 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     },
                     (err) => {
                         console.error('서버 외침 구독 오류:', err);
+                    }
+                );
+
+                // 실시간 전 서버 어드민 어뷰즈 컷씬 구독
+                onSnapshot(
+                    cutsceneDocRef,
+                    (docSnap) => {
+                        if (!docSnap.exists()) return;
+                        const data = docSnap.data();
+                        if (!data || !data.id) return;
+                        if (data.id === lastSeenCutsceneId) return;
+                        lastSeenCutsceneId = data.id;
+                        if (data.type === 'santa' && typeof openSantaEventCutscene === 'function') {
+                            openSantaEventCutscene(data.desc || '', data.imageUrl || '');
+                        } else if (typeof playCinematicCutscene === 'function') {
+                            playCinematicCutscene(data.type || 'abuse', data.desc || '');
+                        }
+                    },
+                    (err) => {
+                        console.error('전 서버 컷씬 구독 오류:', err);
                     }
                 );
 
@@ -5498,7 +6199,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
                 // 초기 접속 시 즉시 1회 동기화
                 await window.pushMyCompanyRanking(true);
-                renderCompanyRanking();
+                if (typeof renderCompanyRanking === 'function') {
+                    renderCompanyRanking();
+                }
             } catch (err) {
                 console.error('실시간 멀티플레이 초기화 실패:', err);
             }
@@ -5507,4 +6210,4 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         setupLiveMultiplayerSync();
     </script>
 
-<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797583597007" name="I0_1797583597007" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.ko.RTUH1ZiyuXI.O%2Fd%3D1%2Frs%3DAHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg%2Fm%3D__features__#id=I0_1797583597007&amp;_gfid=I0_1797583597007&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=37244385" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
+<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797596600817" name="I0_1797596600817" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.ko.RTUH1ZiyuXI.O%2Fd%3D1%2Frs%3DAHpOoo81hLe3JzdONP8XmrLp67AGwYPTBg%2Fm%3D__features__#id=I0_1797596600817&amp;_gfid=I0_1797596600817&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=25895622" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
