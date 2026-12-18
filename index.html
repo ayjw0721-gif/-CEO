@@ -1680,7 +1680,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             </div>
             <div class="stat-card">
                 <div class="stat-label">보유 쿠키</div>
-                <div id="cookieDisplay" class="stat-value">🍪 5개</div>
+                <div id="cookieDisplay" class="stat-value">🍪 15개</div>
             </div>
             <div class="stat-card">
                 <div class="stat-label">누적 당첨금</div>
@@ -1775,7 +1775,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         산타 복권을 긁을 때마다 <strong>10% 확률로 쿠키 1~100개</strong>가 랜덤 드롭됩니다!
                     </p>
                 </div>
-                <span id="santaCookieBadge" class="empire-tag built">보유 🍪 5개</span>
+                <span id="santaCookieBadge" class="empire-tag built">보유 🍪 15개</span>
             </div>
 
             <div class="santa-slots-grid">
@@ -1830,7 +1830,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 </button>
                 <button type="button" id="sellAllCookiesBtn" class="game-btn btn-work" onclick="sellCookiesForCash('all')">
                     <span>💰</span>
-                    <span id="sellAllCookiesBtnLabel">쿠키 전부 팔기 (+500만원)</span>
+                    <span id="sellAllCookiesBtnLabel">쿠키 전부 팔기 (+1,500만원)</span>
                 </button>
             </div>
 
@@ -1987,7 +1987,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                         30분마다 진열 상품이 새로고침됩니다! <strong>0.01% 확률</strong>로 [무량대수의 성배]가 입고됩니다.
                     </p>
                 </div>
-                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 29:39</span>
+                <span id="rotatingShopTimerBadge" class="empire-tag">갱신까지 26:18</span>
             </div>
 
             <div id="rotatingShopGrid" class="shop-grid"><div class="shop-item"><div><div class="shop-item-name">🍪 산타 특대 쿠키 항아리</div><div class="shop-item-desc">즉시 쿠키 +25개 획득</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (2,000만원)</button></div><div class="shop-item"><div><div class="shop-item-name">⚡ 초전도 착암기</div><div class="shop-item-desc">막노동 일당 영구 +50% 증가</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (🍪 50개)</button></div><div class="shop-item"><div><div class="shop-item-name">🎟️ 황금 대박 부적</div><div class="shop-item-desc">복권 당첨금 영구 +25% 보너스</div></div><button type="button" class="game-btn btn-secondary" disabled="">구매 (5,000만원)</button></div></div>
@@ -1996,7 +1996,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <span id="mythicRelicStatus" style="font-size:11.5px;font-weight:800;color:#4f46e5;">✨ 0.01% 초희귀 유물 미보유</span>
                 <button type="button" id="rerollShopBtn" class="game-btn btn-secondary" style="padding: 10px 16px; font-size: 12.5px; touch-action: manipulation; opacity: 0.75;" onclick="manualRerollShop()">
                     <span>🔄</span>
-                    <span id="rerollShopBtnLabel">상점 즉시 새로고침 (🍪 30개 · 보유 5개)</span>
+                    <span id="rerollShopBtnLabel">상점 즉시 새로고침 (🍪 30개 · 보유 15개)</span>
                 </button>
             </div>
         </section>
@@ -2040,7 +2040,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <h2 class="empire-title">💾 나만의 저장 코드 만들기 &amp; 불러오기</h2>
                     <p class="empire-sub">원하는 저장 코드 이름(예: <strong>내세이브1</strong>)을 직접 만들어 저장하고, 나중에 그 코드 이름만 입력해 불러오세요!</p>
                 </div>
-                <span id="lastSavedBadge" class="empire-tag built">저장됨 17:46:57</span>
+                <span id="lastSavedBadge" class="empire-tag built">저장됨 17:50:18</span>
             </div>
 
             <div class="found-form">
@@ -2266,7 +2266,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </div>
     </div>
 
-    <div id="toastNotice" class="toast-notice" role="status" aria-live="polite">❄️ 배경 눈 내리기가 켜졌습니다!</div>
+    <div id="toastNotice" class="toast-notice show" role="status" aria-live="polite">📋 전체 HTML 코드가 복사되었습니다!</div>
 
     <script>
         const STORAGE_KEY = 'lottery_simulator_state_v3';
